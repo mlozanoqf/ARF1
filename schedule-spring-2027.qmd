@@ -2,11 +2,11 @@
 
 ARF1, Spring 2027. Monday & Thursday, 16:00.
 
-This calendar is under review. Additional activity details and deadlines will be added as they are confirmed. For reference, see the [Fall 2026 schedule](schedule.qmd#sec-schedule).
+This calendar is under review. Additional activity details and deadlines will be added as they are confirmed.
 
 **Reading categories.** Required readings are mandatory course preparation. Materials labeled Supplementary are optional resources intended to reinforce or extend the session.
 
-**Course activities.** The six activities, A1 through A6, replace the two homework assignments for Spring 2027.
+**Course activities.** A1 through A6 are completed and graded individually. See [Evaluation](evaluation.qmd#sec-evaluation) for how these marks count toward your final grade.
 
 **Coevaluation.** For Spring 2027, coevaluation applies only to the two partial exams, $E_1$ and $E_2$.
 
@@ -190,4 +190,4 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Final exam, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Date and time to be announced.**
 
-- Graded. Instructions for $E_F$ will be available on Blackboard.
+- Graded. Complete the Written component of $E_F$ individually. Instructions will be available on Blackboard.

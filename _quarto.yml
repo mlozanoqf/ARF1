@@ -9,12 +9,8 @@ project:
 course:
   code: ARF1
   title: Administración de riesgos financieros ARF1.
-  term: Fall 2026
-  status: Final version
-  room: 1309
-  meeting-days: Monday & Thursday
-  meeting-time: "16:00 – 17:30"
-  zoom: https://us02web.zoom.us/j/89528073415
+  term: Spring 2027
+  status: Under review
 
 book:
   title: "{{< meta course.title >}}"
@@ -44,7 +40,6 @@ book:
         - rubrics.qmd
         - course-policies.qmd
         - checklist.qmd
-    - schedule.qmd
     - schedule-spring-2027.qmd
     - part: "References"
       chapters:

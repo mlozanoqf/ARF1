@@ -6,11 +6,13 @@ function initSidebarAccordion() {
     return;
   }
 
+  var schedulePage = "schedule-spring-2027.html";
+
   function addScheduleSection() {
     var scheduleLink = Array.prototype.slice.call(
       sidebar.querySelectorAll("a.sidebar-link[href]")
     ).find(function (link) {
-      return pageNameFromUrl(link.getAttribute("href")) === "schedule.html";
+      return pageNameFromUrl(link.getAttribute("href")) === schedulePage;
     });
 
     if (!scheduleLink) {
@@ -67,9 +69,9 @@ function initSidebarAccordion() {
     section.setAttribute("data-schedule-section", "true");
 
     [
-      { href: "./schedule.html#part-1", text: "Part 1" },
-      { href: "./schedule.html#part-2", text: "Part 2" },
-      { href: "./schedule.html#part-3", text: "Part 3" }
+      { href: "./" + schedulePage + "#part-1", text: "Part 1" },
+      { href: "./" + schedulePage + "#part-2", text: "Part 2" },
+      { href: "./" + schedulePage + "#part-3", text: "Part 3" }
     ].forEach(function (part) {
       var item = document.createElement("li");
       item.className = "sidebar-item";
@@ -212,7 +214,7 @@ function initSidebarAccordion() {
   }
 
   function syncActiveSchedulePart() {
-    var isSchedulePage = pageNameFromUrl(window.location.href) === "schedule.html";
+    var isSchedulePage = pageNameFromUrl(window.location.href) === schedulePage;
     var currentPart = isSchedulePage ? currentSchedulePartId() : "";
 
     sidebar.querySelectorAll("[data-schedule-part]").forEach(function (link) {
@@ -259,7 +261,7 @@ function initSidebarAccordion() {
   var scheduleScrollFrame = null;
 
   window.addEventListener("scroll", function () {
-    if (scheduleScrollFrame || pageNameFromUrl(window.location.href) !== "schedule.html") {
+    if (scheduleScrollFrame || pageNameFromUrl(window.location.href) !== schedulePage) {
       return;
     }
 

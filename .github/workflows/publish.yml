@@ -49,7 +49,7 @@ jobs:
             "docs/course-overview.html",
             "docs/course-activities.html",
             "docs/course-policies.html",
-            "docs/schedule.html",
+            "docs/schedule-spring-2027.html",
             "docs/references.html",
             "docs/search.json",
             "docs/.nojekyll"

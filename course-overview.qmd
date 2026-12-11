@@ -42,7 +42,7 @@ The main textbooks recommended for this course are @Hull11 and @HullRM5, which c
 
 This <span class="bi bi-spotify content-icon" aria-hidden="true"></span> [Spotify podcast](https://open.spotify.com/episode/7hrOh0tvDH3lioOfXtRqsT?si=8142007bc6ab4f56) provides additional context on financial risk.
 
-For the specific sequence of topics, activities, deadlines, and required readings, refer to the course calendar: @sec-schedule.
+For the specific sequence of topics, activities, deadlines, and required readings, refer to the course calendar: [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027).
 
 
 <!-- IF. <span class="bi bi-gear-wide-connected content-icon" aria-hidden="true"></span> Engineering is a field of science and technology that focuses on the design, construction, and utilization of engines, machines, and structures. Similarly, financial engineering involves the design, modeling, and utilization of various financial techniques and instruments to develop strategies that modify or mitigate specific risk exposures. In this course, you will learn how to create quantitative financial strategies, understand financial instruments like options, and become familiar with tools and techniques used to measure risk in finance, such as value at risk and GARCH models.
@@ -98,11 +98,11 @@ The course operates on the assumption that students will approach it with enthus
 
 2. **Understanding and application.** Students are expected to study the material thoroughly, understand the underlying concepts, and apply them in relevant financial contexts.
 
-3. **Course calendar.** The course calendar, provided in @sec-schedule, is the roadmap for the semester. It lists lecture topics, required readings, course activities, deadlines, and exams. Students are responsible for consulting it regularly and following its timeline.
+3. **Course calendar.** The course calendar, provided in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), is the roadmap for the semester. It lists lecture topics, required readings, course activities, deadlines, and exams. Students are responsible for consulting it regularly and following its timeline.
 
 4. **Time management.** Some tasks may require more than a week to complete. Students must plan ahead and allocate enough time to fulfill their course responsibilities effectively.
 
-**Class time and independent study.** The course includes more material than can be explained, discussed, or practiced fully during scheduled class time. Class sessions are intended to guide learning, clarify difficult concepts, and apply selected parts of the material; they do not replace independent study. Completing the required readings and studying outside class are essential course responsibilities, not optional recommendations. Students are responsible for the required material listed in [Schedule](schedule.qmd#sec-schedule), including material that may not be discussed in full during class. Consistent independent study is critical for achieving the course objectives and learning outcomes.
+**Class time and independent study.** The course includes more material than can be explained, discussed, or practiced fully during scheduled class time. Class sessions are intended to guide learning, clarify difficult concepts, and apply selected parts of the material; they do not replace independent study. Completing the required readings and studying outside class are essential course responsibilities, not optional recommendations. Students are responsible for the required material listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), including material that may not be discussed in full during class. Consistent independent study is critical for achieving the course objectives and learning outcomes.
 
 Students are expected to approach the required material proactively and conscientiously. This means studying in advance and engaging in independent practice. Doing so creates the conditions for meaningful class participation, useful comments, and thoughtful questions.
 

@@ -37,7 +37,7 @@ Main source chapters:
 - `rubrics.qmd`
 - `course-policies.qmd`
 - `checklist.qmd`
-- `schedule.qmd`
+- `schedule-spring-2027.qmd`
 - `learning-resources.qmd`
 - `internet-resources.qmd`
 - `references.qmd`
@@ -51,10 +51,10 @@ in the `course` block near the top of `_quarto.yml`:
 
 - course code and title
 - academic term and review status
-- room, meeting days, meeting time, and class Zoom information
 
-Quarto reuses those values in the book title, subtitle, footer, and schedule.
+Quarto reuses these values in the book title, subtitle, and footer. The active
+schedule lists the class meeting details for the current semester.
 When adapting this repository for another course, update that block first.
 Then revise the course-specific material in `course-overview.qmd`,
-`schedule.qmd`, and the bibliography entries used by that course. Do not edit
+the active schedule, and the bibliography entries used by that course. Do not edit
 the generated files in `docs/`.

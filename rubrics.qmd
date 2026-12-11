@@ -1,8 +1,8 @@
 # Rubrics {#sec-rubrics}
 
-This section provides the common rubric for the Oral component of homework assignments and partial exams. Each homework or exam question defines the specific requirements and evaluation criteria for its Written component. The Written component is graded according to those question-specific instructions and required outputs. Written work must also follow [Activity rules and consequences](course-policies.qmd#sec-ap).
+This section provides the common rubric for partial-exam Oral defenses. Each Written exam question specifies the requirements, expected outputs, and grading criteria for that question. The instructions for each individual activity specify how it is graded. See [Activity rules and consequences](course-policies.qmd#sec-ap) for the rules that apply.
 
-The $H_1$ mark combines a team Written component mark and an individual Oral component mark for each student. For $H_2$, $E_1$, and $E_2$, the Written and Oral component marks are initially team marks. The complete calculations are stated in [Evaluation](evaluation.qmd#sec-evaluation). The final exam has only a Written component.
+Both components of $E_1$ and $E_2$ are initially graded as team marks. The final exam $E_F$ is completed individually and has only a Written component. See [Evaluation](evaluation.qmd#sec-evaluation) for the grade calculations.
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
 Team marks for homework assignments and partial exams combine the Written and Oral components as stated in [Evaluation](evaluation.qmd#sec-evaluation). The final exam has only a Written component.
@@ -10,13 +10,13 @@ Team marks for homework assignments and partial exams combine the Written and Or
 
 ## Oral component rubric
 
-The same Oral component criteria apply to homework presentations and partial-exam defenses. The rubric evaluates demonstrated understanding of the complete Written component version submitted by the team, not a separate presentation document or corrected version. For $H_1$, the rubric is applied separately to each student and produces an individual Oral component mark based on the understanding that student demonstrates during the presentation. For $H_2$, $E_1$, and $E_2$, the rubric produces an initial team Oral component mark even if the team decides that only one or some members speak during the presentation or defense. A student or team may earn a strong Oral component mark even if the complete Written component contains mistakes, provided that the mistakes are identified and precise corrections or improvements are explained. Conversely, a strong Written component does not guarantee a strong Oral component mark when the submitted work cannot be explained clearly.
+The rubric evaluates how well the team understands and explains the Written component it submitted. It produces an initial team Oral component mark even if only one or some team members speak. A team can earn a strong Oral component mark by identifying mistakes in its complete Written component and explaining precise corrections. A strong written submission can still be followed by a low Oral component mark if the team cannot explain it clearly.
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
 The same Oral component rubric applies to homework presentations and partial-exam defenses. It evaluates demonstrated understanding of the complete Written component version submitted by the team, not a separate presentation document or corrected version. The rubric produces an initial team Oral component mark, even if the team decides that only one or some members speak during the presentation or defense. A team may earn a strong Oral component mark even if the complete Written component contains mistakes, provided that the team identifies those mistakes and explains precise corrections or improvements. Conversely, a strong Written component does not guarantee a strong Oral component mark if the team cannot explain the work clearly.
 -->
 
-During the Oral component, I will normally display the submitted homework or partial-exam answer on screen. Students explain the submitted work from that displayed version only and may not use written notes, scripts, prepared guides, AI tools, electronic assistance, or any other support material.
+During the Oral component, I will normally display the submitted partial-exam answer on screen. Students explain the submitted work from that displayed version only and may not use written notes, scripts, prepared guides, AI tools, electronic assistance, or any other support material.
 
 **Applicability of criteria.** Not every criterion necessarily applies to every Oral component. When a criterion is not relevant because of the nature of the activity or selected question, it will be marked N/A and excluded from the calculation. The remaining applicable criteria will be weighted equally when calculating the Oral component mark. An N/A is not equivalent to zero.
 
@@ -29,7 +29,7 @@ During the Oral component, I will normally display the submitted homework or par
 
 ## Common instruction verbs
 
-Here, I define a few common verbs used in homework and exam instructions.  
+The following verbs appear in activity and exam instructions.
 
 1. **Define.** State the precise meaning of a term or concept. Your response should be concise, accurate, and free from ambiguity, often including a formal or widely accepted definition.  
 1. **Describe.**  Provide a detailed account of the characteristics or features of a concept, process, or phenomenon. Focus on "what it is" and include relevant details, but avoid analysis or interpretation unless specified.  
