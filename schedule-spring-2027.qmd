@@ -4,6 +4,8 @@ ARF1, Spring 2027. Monday & Thursday, 16:00.
 
 This calendar is under review. Additional activity details and deadlines will be added as they are confirmed. For reference, see the [Fall 2026 schedule](schedule.qmd#sec-schedule).
 
+**Coevaluation.** For Spring 2027, coevaluation applies only to the two partial exams, $E_1$ and $E_2$.
+
 ## <span class="bi bi-battery content-icon icon-muted" aria-hidden="true"></span> Part 1
 
 **Session 1. <span class="bi bi-people content-icon" aria-hidden="true"></span> Monday, January 11 · Class**
@@ -60,7 +62,7 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 13. Thursday, February 25 · Class**
 
 - Topic 2/3: Structural credit risk and market pricing.
-- Graded. The link to complete the coevaluation for $E_1$ will be available on Blackboard. Deadline: Thursday, February 25, 10:00 a.m.
+- Graded. The link to complete the coevaluation for $E_1$ will be available on Blackboard. Deadline: End of class on Thursday, February 25.
 - Bonus points. The wheel of fortune 1/3. This is a class activity.
 
 **Session 14. Monday, March 1 · Class**
@@ -94,7 +96,7 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 22. Thursday, April 8 · Class**
 
 - Topic 3/3: Portfolio and climate credit risk.
-- Graded. The link to complete the coevaluation for $H_2$ and $E_2$ will be available on Blackboard. Deadline: Thursday, April 8, 10:00 a.m.
+- Graded. The link to complete the coevaluation for $E_2$ will be available on Blackboard. Deadline: End of class on Thursday, April 8.
 - Bonus points. The wheel of fortune 2/3. This is a class activity.
 
 **Session 23. Monday, April 12 · Activity**
