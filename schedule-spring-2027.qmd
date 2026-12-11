@@ -8,11 +8,17 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 1. <span class="bi bi-people content-icon" aria-hidden="true"></span> Monday, January 11.**
 
+- Activity. Read the course syllabus (this document).
 - Activity. Welcome and introduction to the course.
+- Activity. Set up your free DataCamp account. Invitations have been sent to your UDEM student email.
+- Activity. Define your team. Teams may have up to four members, or another maximum that I announce based on class enrollment.
+- Bonus points. Group challenge. You must subscribe to the [Ah, ya entendí YouTube channel](https://www.youtube.com/@ahyaentendi) by the end of this class session. We will verify the result in class. If every student in this class has subscribed by that time, I will award +5 bonus points to each student's individual $E_1$ mark.
+- Optional. If you already have a Substack account, you may subscribe to [Ah, ya entendí on Substack](https://ahyaentendi.substack.com/). This is not required. If you do not already have a Substack account, do not create one for this activity.
 
 **Session 2. Thursday, January 14.**
 
-- Activity. Technology.
+- Activity. Read the course syllabus (this document).
+- Activity. How DataCamp, DataLab, and RStudio work.
 
 **Session 3. Monday, January 18.**
 
