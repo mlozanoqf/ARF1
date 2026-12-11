@@ -45,6 +45,8 @@ This calendar is under review. Additional activity details and deadlines will be
 
 - Activity. A2.
 
+**Holiday. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, February 1.**
+
 **Session 7. Thursday, February 4 · Class**
 
 - Required reading. @lozanoARF, chapter 1: *Logistic credit scoring* (3/3).
@@ -107,9 +109,15 @@ This calendar is under review. Additional activity details and deadlines will be
 - Required reading. @Hull11, chapter 24, sections 24.3: *Recovery rates*; 24.4: *Estimating default probabilities from bond yield spreads*; and 24.5: *Comparison of default probability estimates*; and chapter 25, sections 25.1: *Credit default swaps* and 25.2: *Valuation of credit default swaps*.
 - Supplementary video. [Mínima varianza con 5 y 10 industrias](https://www.youtube.com/watch?v=LV6-9AoGK54).
 
+**Holiday. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, March 15.**
+
 **Session 18. Thursday, March 18 · Activity**
 
 - Activity. A4.
+
+**Holy Week break. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, March 22.**
+
+**Holy Week break. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Thursday, March 25.**
 
 **Session 19. Monday, March 29 · Exam**
 
