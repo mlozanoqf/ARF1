@@ -6,7 +6,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 ## <span class="bi bi-battery content-icon icon-muted" aria-hidden="true"></span> Part 1
 
-**Session 1. <span class="bi bi-people content-icon" aria-hidden="true"></span> Monday, January 11.**
+**Session 1. <span class="bi bi-people content-icon" aria-hidden="true"></span> Monday, January 11 · Class**
 
 - Activity. Read the course syllabus (this document).
 - Activity. Welcome and introduction to the course.
@@ -15,99 +15,99 @@ This calendar is under review. Additional activity details and deadlines will be
 - Bonus points. Group challenge. You must subscribe to the [Ah, ya entendí YouTube channel](https://www.youtube.com/@ahyaentendi) by the end of this class session. We will verify the result in class. If every student in this class has subscribed by that time, I will award +5 bonus points to each student's individual $E_1$ mark.
 - Optional. If you already have a Substack account, you may subscribe to [Ah, ya entendí on Substack](https://ahyaentendi.substack.com/). This is not required. If you do not already have a Substack account, do not create one for this activity.
 
-**Session 2. Thursday, January 14.**
+**Session 2. Thursday, January 14 · Class**
 
 - Activity. Read the course syllabus (this document).
 - Activity. How DataCamp, DataLab, and RStudio work.
 
-**Session 3. Monday, January 18.**
+**Session 3. Monday, January 18 · Class**
 
 - Topic 1/3: Credit scoring models.
 
-**Session 4. Thursday, January 21.**
+**Session 4. Thursday, January 21 · Activity**
 
 - Activity. A1.
 
-**Session 5. Monday, January 25.**
+**Session 5. Monday, January 25 · Class**
 
-**Session 6. Thursday, January 28.**
+**Session 6. Thursday, January 28 · Activity**
 
 - Activity. A2.
 
-**Session 7. Thursday, February 4.**
+**Session 7. Thursday, February 4 · Class**
 
-**Session 8. Monday, February 8.**
+**Session 8. Monday, February 8 · Class**
 
-**Session 9. Thursday, February 11.**
+**Session 9. Thursday, February 11 · Class**
 
-**Session 10. Monday, February 15.**
+**Session 10. Monday, February 15 · Exam**
 
 - Graded. Complete the Written component of $E_1$ remotely during the scheduled class period.
 
-**Session 11. Thursday, February 18.**
+**Session 11. Thursday, February 18 · Exam**
 
 - Graded. Team Oral defenses for $E_1$: first of two defense sessions.
 
-**Session 12. Monday, February 22.**
+**Session 12. Monday, February 22 · Exam**
 
 - Graded. Team Oral defenses for $E_1$: second of two defense sessions.
 
 ## <span class="bi bi-battery-half content-icon icon-red" aria-hidden="true"></span> Part 2
 
-**Session 13. Thursday, February 25.**
+**Session 13. Thursday, February 25 · Class**
 
 - Topic 2/3: Structural credit risk and market pricing.
 
-**Session 14. Monday, March 1.**
+**Session 14. Monday, March 1 · Class**
 
-**Session 15. Thursday, March 4.**
+**Session 15. Thursday, March 4 · Class**
 
-**Session 16. Monday, March 8.**
+**Session 16. Monday, March 8 · Activity**
 
 - Activity. A3.
 
-**Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11.**
+**Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11 · Class via Zoom**
 
-**Session 18. Thursday, March 18.**
+**Session 18. Thursday, March 18 · Activity**
 
 - Activity. A4.
 
-**Session 19. Monday, March 29.**
+**Session 19. Monday, March 29 · Exam**
 
 - Graded. Complete the Written component of $E_2$ remotely during the scheduled class period.
 
-**Session 20. Thursday, April 1.**
+**Session 20. Thursday, April 1 · Exam**
 
 - Graded. Team Oral defenses for $E_2$: first of two defense sessions.
 
-**Session 21. Monday, April 5.**
+**Session 21. Monday, April 5 · Exam**
 
 - Graded. Team Oral defenses for $E_2$: second of two defense sessions.
 
 ## <span class="bi bi-battery-half content-icon icon-orange" aria-hidden="true"></span> Part 3
 
-**Session 22. Thursday, April 8.**
+**Session 22. Thursday, April 8 · Class**
 
 - Topic 3/3: Portfolio and climate credit risk.
 
-**Session 23. Monday, April 12.**
+**Session 23. Monday, April 12 · Activity**
 
 - Activity. A5.
 
-**Session 24. Thursday, April 15.**
+**Session 24. Thursday, April 15 · Class**
 
-**Session 25. Monday, April 19.**
+**Session 25. Monday, April 19 · Class**
 
-**Session 26. Thursday, April 22.**
+**Session 26. Thursday, April 22 · Class**
 
-**Session 27. Monday, April 26.**
+**Session 27. Monday, April 26 · Activity**
 
 - Activity. A6.
 
-**Session 28. Thursday, April 29.**
+**Session 28. Thursday, April 29 · Class**
 
-**Session 29. Monday, May 3.**
+**Session 29. Monday, May 3 · Class**
 
-**Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6.**
+**Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6 · Class via Zoom**
 
 - Farewell <span class="bi bi-heart-fill content-icon icon-red" aria-hidden="true"></span>.
