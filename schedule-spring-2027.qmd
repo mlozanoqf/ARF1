@@ -25,6 +25,7 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 3. Monday, January 18 · Class**
 
 - Topic 1/3: Credit scoring models.
+- Required reading. @lozanoARF, chapter 1: *Logistic credit scoring* (1/3).
 - Required. Accept the course policies by completing this [form](https://forms.gle/mHGKXoXmbb1m9HYB9) using your UDEM email account. If you do not complete the form by the end of Friday, January 22, 5 points will be deducted from your individual $E_1$ mark.
 
 **Session 4. Thursday, January 21 · Activity**
@@ -33,16 +34,23 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 5. Monday, January 25 · Class**
 
+- Required reading. @lozanoARF, chapter 1: *Logistic credit scoring* (2/3).
+
 **Session 6. Thursday, January 28 · Activity**
 
 - Activity. A2.
 
 **Session 7. Thursday, February 4 · Class**
 
+- Required reading. @lozanoARF, chapter 1: *Logistic credit scoring* (3/3).
+
 **Session 8. Monday, February 8 · Class**
+
+- Required reading. @lozanoARF, chapter 2: *Tree-based credit scoring* (1/2).
 
 **Session 9. Thursday, February 11 · Class**
 
+- Required reading. @lozanoARF, chapter 2: *Tree-based credit scoring* (2/2).
 - *Reminder: Please complete the Avanza 180 survey.*
 
 **Session 10. Monday, February 15 · Exam**
@@ -62,18 +70,27 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 13. Thursday, February 25 · Class**
 
 - Topic 2/3: Structural credit risk and market pricing.
+- Required reading. @lozanoARF, chapter 3: *The Merton model* (1/2).
 - Graded. The link to complete the coevaluation for $E_1$ will be available on Blackboard. Deadline: End of class on Thursday, February 25.
 - Bonus points. The wheel of fortune 1/3. This is a class activity.
 
 **Session 14. Monday, March 1 · Class**
 
+- Required reading. @lozanoARF, chapter 3: *The Merton model* (2/2).
+- Required reading. @Hull11, chapter 24, sections 24.1: *Credit ratings*; 24.2: *Historical default probabilities*; and 24.6: *Using equity prices to estimate default probabilities*.
+
 **Session 15. Thursday, March 4 · Class**
+
+- Required reading. @lozanoARF, chapter 4: *Credit Spreads and CDS Valuation* (1/2).
 
 **Session 16. Monday, March 8 · Activity**
 
 - Activity. A3.
 
 **Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11 · Class via Zoom**
+
+- Required reading. @lozanoARF, chapter 4: *Credit Spreads and CDS Valuation* (2/2).
+- Required reading. @Hull11, chapter 24, sections 24.3: *Recovery rates*; 24.4: *Estimating default probabilities from bond yield spreads*; and 24.5: *Comparison of default probability estimates*; and chapter 25, sections 25.1: *Credit default swaps* and 25.2: *Valuation of credit default swaps*.
 
 **Session 18. Thursday, March 18 · Activity**
 
@@ -96,6 +113,7 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 22. Thursday, April 8 · Class**
 
 - Topic 3/3: Portfolio and climate credit risk.
+- Required reading. @lozanoARF, chapter 5: *The Gaussian copula model for portfolio credit risk* (1/3).
 - Graded. The link to complete the coevaluation for $E_2$ will be available on Blackboard. Deadline: End of class on Thursday, April 8.
 - Bonus points. The wheel of fortune 2/3. This is a class activity.
 
@@ -105,9 +123,16 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 24. Thursday, April 15 · Class**
 
+- Required reading. @lozanoARF, chapter 5: *The Gaussian copula model for portfolio credit risk* (2/3).
+- Required reading. @Hull11, chapter 24, sections 24.8: *Default correlation* and 24.9: *Credit VaR*.
+
 **Session 25. Monday, April 19 · Class**
 
+- Required reading. @lozanoARF, chapter 5: *The Gaussian copula model for portfolio credit risk* (3/3).
+
 **Session 26. Thursday, April 22 · Class**
+
+- Required reading. @lozanoARF, chapter 6: *Climate Credit Risk* (1/3).
 
 **Session 27. Monday, April 26 · Activity**
 
@@ -115,9 +140,12 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 28. Thursday, April 29 · Class**
 
+- Required reading. @lozanoARF, chapter 6: *Climate Credit Risk* (2/3).
 - *Reminder: Please complete the Avanza 360 survey.*
 
 **Session 29. Monday, May 3 · Class**
+
+- Required reading. @lozanoARF, chapter 6: *Climate Credit Risk* (3/3).
 
 **Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6 · Class via Zoom**
 
