@@ -40,7 +40,7 @@ AI tools can help students understand concepts, generate examples, debug code, c
 - [Gemini](https://gemini.google.com/). General-purpose AI assistant from Google.
 - [GitHub Copilot documentation](https://docs.github.com/en/copilot). Documentation for AI-assisted coding inside development environments.
 
-The AI landscape changes quickly. Students may use other AI tools if they are appropriate, reliable, and consistent with the rules of the activity. Do not upload private, confidential, or sensitive information to external tools unless the activity explicitly allows it and the information is safe to share.
+You may use other AI tools when the instructions permit them. See [Computational tools and AI](tools-data-science.qmd#ai-use-and-assessment) for what you may share with an assistant and when you may use one.
 
 ## Finance, economics, and public data
 

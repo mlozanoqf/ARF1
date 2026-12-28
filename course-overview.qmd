@@ -1,6 +1,6 @@
 # Overview
 
-This section explains what the course is about, what students are expected to learn, how the course works, and the standards of academic integrity and professional responsibility that apply throughout the semester.
+This chapter describes what you will study, how the course works, and the standards of academic integrity and professional responsibility that apply throughout the semester.
 
 
 <!-- ## <span class="bi bi-piggy-bank content-icon" aria-hidden="true"></span> FCF description. -->
@@ -34,7 +34,7 @@ This section explains what the course is about, what students are expected to le
 
 Financial risk management involves identifying, quantifying, monitoring, and mitigating financial risks. In this course, we focus on credit risk and market risk models, with practical implementation using R and Python.
 
-**Credit risk** refers to the potential loss that arises when a borrower fails to meet debt obligations. Managing credit risk requires measuring the probability of default and the potential losses associated with default. While many traditional courses focus mainly on firms, this course also considers credit risk at the individual and country levels. This broader perspective allows students to apply financial and economic analysis across different types of borrowers and institutional contexts.
+**Credit risk** refers to the potential loss that arises when a borrower fails to meet debt obligations. Managing credit risk requires measuring the probability of default and the potential losses associated with default. While many traditional courses focus mainly on firms, this course also considers credit risk at the individual and country levels. This broader perspective allows you to apply financial and economic analysis across different types of borrowers and institutional contexts.
 
 **Market risk** refers to the potential for financial losses caused by adverse movements in market prices, including the prices of stocks, bonds, currencies, commodities, and other financial instruments. This risk is inherent in financial markets, where prices respond to economic indicators, geopolitical events, interest rates, market sentiment, and other sources of uncertainty.
 
@@ -42,7 +42,7 @@ The main textbooks recommended for this course are @Hull11 and @HullRM5, which c
 
 This <span class="bi bi-spotify content-icon" aria-hidden="true"></span> [Spotify podcast](https://open.spotify.com/episode/7hrOh0tvDH3lioOfXtRqsT?si=8142007bc6ab4f56) provides additional context on financial risk.
 
-For the specific sequence of topics, activities, deadlines, and required readings, refer to the course calendar: [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027).
+See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for the sequence of topics, activities, deadlines, and required readings.
 
 
 <!-- IF. <span class="bi bi-gear-wide-connected content-icon" aria-hidden="true"></span> Engineering is a field of science and technology that focuses on the design, construction, and utilization of engines, machines, and structures. Similarly, financial engineering involves the design, modeling, and utilization of various financial techniques and instruments to develop strategies that modify or mitigate specific risk exposures. In this course, you will learn how to create quantitative financial strategies, understand financial instruments like options, and become familiar with tools and techniques used to measure risk in finance, such as value at risk and GARCH models.
@@ -72,43 +72,43 @@ Understanding microeconomics empowers economic agents to make better-informed de
 
 The course has three main objectives:
 
-1. **Understand the course topics.** Students are expected to develop a solid understanding of the models, techniques, and principles covered in the course, especially in financial economics, financial risk management, and quantitative finance.
+1. **Understand the course topics.** Develop a solid understanding of the models, techniques, and principles we study, especially in financial economics, financial risk management, and quantitative finance.
 
-2. **Apply quantitative techniques.** Students will learn how to implement financial models by translating paper-based formulations into functional computer code. Through course activities, students will use computational tools to analyze financial data, generate results, and interpret findings.
+2. **Apply quantitative techniques.** Formulate a question, choose and justify a method, and use computational tools to carry out the analysis. Where AI assistance is permitted, learn to guide the assistant, check that the code implements your intended method, and revise it as needed. You must be able to explain the code in detail, verify and interpret the results, and identify the limitations of your analysis.
 
-3. **Develop professional financial competencies.** The course is designed to strengthen the practical abilities required of financial professionals, practitioners, and junior researchers. These include financial analysis, financial modeling, computational implementation, interpretation of results, and written reporting.
+3. **Develop professional skills in finance.** Practice financial analysis and modeling, communicate your findings in writing and orally, and defend your reasoning in response to questions. These skills are essential for financial professionals and researchers.
 
-The course combines theoretical understanding with practical application. Its purpose is not only to present financial risk concepts, but also to help students use them in a rigorous, reproducible, and professionally relevant way.
+We combine theory and practice so you can apply financial risk concepts to professional problems and produce rigorous, reproducible work.
 
-To achieve these objectives, students are expected to complete several tasks throughout the semester:
+To achieve these objectives, I expect you to do three things throughout the semester:
 
-1. **Read carefully.** Students must study the recommended textbooks, academic papers, course notes, and other resources provided. Reading is a fundamental requirement for understanding the course material.
+1. **Read carefully.** Study the material marked **Required reading** in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). Other readings are optional, even if I recommend them or list them in the references.
 
-2. **Work consistently.** Success in the course requires sustained effort. Students are expected to attend class, participate actively, complete course activities, and engage seriously with the course material.
+2. **Work consistently.** Attend class, participate actively, complete the activities, and give the material your full attention each week.
 
-3. **Ask for assistance when needed.** Students who encounter difficulties or have questions are encouraged to contact me at <tt>`<martin.lozano@udem.edu>`</tt>. I can help clarify concepts, resolve doubts, and support a deeper understanding of the material. However, students are responsible for asking for help in a timely manner.
+3. **Ask for help early.** If you have a question or are struggling, contact me at <tt>`<martin.lozano@udem.edu>`</tt>. I can clarify concepts, answer questions, and help you understand the material in greater depth. It is your responsibility to ask in time.
 
-Learning usually requires repeated attempts, additional inputs, and persistence. Persistence and determination are central to the learning process. Persistence means continuing to work toward a goal despite difficulties, obstacles, or setbacks. It requires motivation, resilience, focus, and sustained effort. By reading carefully, working consistently, and seeking assistance when needed, students increase their chances of understanding the material and succeeding in the course.
+Difficult ideas often take several attempts. When you get stuck, revisit the reading, seek feedback, and try again. Staying focused and working through setbacks will help you build a deeper understanding over time.
 
 ## <span class="bi bi-gear-wide-connected content-icon" aria-hidden="true"></span> Mechanics
 
-The course operates on the assumption that students will approach it with enthusiasm, a positive attitude, and a willingness to engage actively with the material. The following expectations apply throughout the semester:
+I expect you to approach the course with enthusiasm, a positive attitude, and a willingness to participate. Here is what that means in practice:
 
-1. **Active participation.** Students are expected to be proactive and engaged throughout the semester. This includes completing course activities and readings on time. Active participation contributes to a deeper understanding of the subject matter.
+1. **Active participation.** Complete the readings and activities on time so you can contribute to the discussion and deepen your understanding.
 
-2. **Understanding and application.** Students are expected to study the material thoroughly, understand the underlying concepts, and apply them in relevant financial contexts.
+2. **Understanding and application.** Study the material thoroughly and apply the underlying concepts to financial problems.
 
-3. **Course calendar.** The course calendar, provided in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), is the roadmap for the semester. It lists lecture topics, required readings, course activities, deadlines, and exams. Students are responsible for consulting it regularly and following its timeline.
+3. **Course calendar.** [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) lists topics, required readings, activities, deadlines, and exams. You are responsible for checking it regularly and following the timeline.
 
-4. **Time management.** Some tasks may require more than a week to complete. Students must plan ahead and allocate enough time to fulfill their course responsibilities effectively.
+4. **Time management.** Some tasks take more than a week. Plan ahead and set aside enough time to complete them.
 
-**Class time and independent study.** The course includes more material than can be explained, discussed, or practiced fully during scheduled class time. Class sessions are intended to guide learning, clarify difficult concepts, and apply selected parts of the material; they do not replace independent study. Completing the required readings and studying outside class are essential course responsibilities, not optional recommendations. Students are responsible for the required material listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), including material that may not be discussed in full during class. Consistent independent study is critical for achieving the course objectives and learning outcomes.
+**Class time and independent study.** We have more material than we can discuss or practice in class. I use class time to guide your study, clarify difficult concepts, and work through selected applications. **Studying outside class and completing the required readings are course requirements, not optional recommendations.** Both are essential to meeting the course objectives. You are responsible for all material marked **Required reading** in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), even when we do not cover it in full during class.
 
-Students are expected to approach the required material proactively and conscientiously. This means studying in advance and engaging in independent practice. Doing so creates the conditions for meaningful class participation, useful comments, and thoughtful questions.
+Study the required material before class and practice independently as much as you need to. Arriving familiar with a topic lets you ask more precise questions, contribute useful observations, and build on what you already understand.
 
-Conscious and proactive study habits are important because they help students stay on track and avoid falling behind. They also ensure that students are familiar with the topics discussed in class and have a foundation on which to build. Studying and practicing in advance allows students to take better advantage of the learning opportunities provided in the course, deepen their understanding, reinforce key concepts, and gain additional insights.
+Regular practice also helps you stay on track. Falling behind can lead to frustration, loss of interest, lower marks, and even failure.
 
-If a student does not engage in conscious study and practice, or cannot do so because of their current circumstances, they may struggle to keep up with the course requirements and experience frustration. Falling behind can lead to loss of interest, lower grades, and potentially failure. To reduce this risk and improve learning outcomes, students are expected to study the required material in advance and practice independently as much as necessary. This preparation improves class participation and increases the probability of success.
+If your circumstances make it difficult to keep up, let me know early so we can discuss how to approach the work.
 
 In this video, students from [The University of Melbourne](https://www.unimelb.edu.au/) share useful strategies for getting the most out of university lectures.
 
@@ -119,17 +119,19 @@ In this video, students from [The University of Melbourne](https://www.unimelb.e
 ```
 
 
-In accordance with some of the [United Nations Sustainable Development Goals](https://sdgs.un.org/goals), see @UN17, all compulsory readings and activity submissions are available in electronic format. Complementary materials and activities may be incorporated or adjusted during the semester depending on relevant news or events that do not yet exist or are difficult to anticipate at the beginning of the term. If this happens, I will inform students in advance.
+All required readings and activity submissions are available in electronic form, in keeping with the [United Nations Sustainable Development Goals](https://sdgs.un.org/goals) (see @UN17). I may add or adjust supplementary materials and activities in response to news or events we could not anticipate at the start of the semester. I will let you know in advance.
 
-Students should be confident that all course materials and activities are suitable for undergraduate students enrolled in a prestigious university. No intellectual challenge in this course is intended to be impossible to overcome with the appropriate amount of enthusiasm, time, work, determination, and, if necessary, assistance. The course is designed so that students can pass and learn if they invest the required time and work.
+The materials and activities are designed for undergraduates at a university with high academic standards. The challenges are demanding but meant to be manageable. With time, effort, determination, and help when you need it, you can learn the material and pass the course.
 
 ## <span class="bi bi-hand-thumbs-up content-icon" aria-hidden="true"></span> Academic integrity
 
-Individuals with integrity demonstrate moral character and ethical judgment. They choose to do what is right even when facing difficult decisions or temptations. They are trustworthy, reliable, and accountable. Integrity is essential in personal relationships, professional settings, and society because it fosters trust, respect, and fairness.
+Integrity means doing what is right even when the decision is difficult or there is a temptation to do otherwise. Being honest, reliable, and accountable builds trust, respect, and fairness in personal relationships, professional life, and society.
 
 We pledge to uphold the highest standards of honesty and integrity, both for ourselves and for our peers. Violations of academic integrity, including plagiarism and cheating, are strictly prohibited and may result in serious consequences, including failure of a course activity, failure of the course, and additional disciplinary action under current regulations.
 
-Plagiarism means presenting another person's ideas, words, analysis, code, or work as one's own in a way that violates attribution requirements, activity instructions, or academic-integrity standards. This includes copying from textbooks, websites, online sources, generative AI tools, other students, or any other material without proper acknowledgment when attribution is required. Routine use of AI tools is allowed as explained in [Computational tools and AI](tools-data-science.qmd), and it does not need to be declared unless a specific activity explicitly requires it. The academic-integrity problem is not the mere use of AI; it is submitting work that students did not verify, cannot explain, or present as compliant with the instructions when it is not.
+Plagiarism includes presenting another person's ideas, words, analysis, or code as your own without the required acknowledgment. Follow the attribution requirements for all sources you use, including textbooks, websites, and other people's work. Unauthorized collaboration, using prohibited resources, and falsifying evidence are also violations of academic integrity.
+
+When the instructions allow AI assistance, you may incorporate AI-generated code into your work. You do not need to declare routine AI use unless the instructions explicitly require it. You remain responsible for checking the work and explaining it in your own words. See [Computational tools and AI](tools-data-science.qmd).
 
 Please watch the following video from [York St. John University](https://www.yorksj.ac.uk/) on understanding plagiarism.
 
@@ -139,9 +141,9 @@ Please watch the following video from [York St. John University](https://www.yor
 </div>
 ```
 
-I strongly advise against constructing a piece of work by cutting, pasting, or copying material written by others into something submitted as original work. Regardless of any pressure students may feel to complete a course activity, taking this type of shortcut is unacceptable. This also applies to generative AI tools when their output is used as a substitute for understanding, verification, adaptation, or compliance with the activity instructions. Such behavior may have serious consequences.
+**Understanding and academic integrity.** An incorrect answer or an inability to explain your work can lower your mark. Neither, on its own, establishes academic dishonesty. Conversely, being able to explain an answer does not excuse plagiarism, unauthorized assistance, or misrepresenting how you obtained a result.
 
-See the following video to illustrate this point:
+The following video addresses academic integrity:
 
 ```{=html}
 <div class="video-embed">
@@ -149,9 +151,9 @@ See the following video to illustrate this point:
 </div>
 ```
 
-Ethical behavior is implicit in the mechanics and rules of the course, and it will also be discussed explicitly in several course topics. Following the instructions in this syllabus is a basic and concrete way to practice ethical behavior. Ethical concerns are inherent in business, economics, and finance because professionals in these fields frequently manage resources to achieve a range of objectives, not exclusively to maximize profits. Ethical behavior also helps build solid institutions, which is consistent with the [United Nations Sustainable Development Goals](https://sdgs.un.org/goals), @UN17.
+Following the rules in this syllabus is one way to practice ethical decision-making. We will also discuss ethics explicitly in several course topics. In business, economics, and finance, you may manage resources for many purposes beyond maximizing profits. Ethical conduct helps build strong institutions, in line with the [United Nations Sustainable Development Goals](https://sdgs.un.org/goals) (see @UN17).
 
-Managing one's own resources or third-party resources entails a high degree of responsibility. People may face incentives to use unethical strategies to advance their own interests. For this reason, it is necessary to discuss ethics, decision-making, and conflicts of interest in order to raise awareness among young professionals. In the end, following an ethical code as a business practice can strengthen a professional reputation, one of the most important assets students are currently building.
+Managing your own resources or someone else's carries considerable responsibility. You may face incentives to put your interests ahead of your professional duties. Discussing these decisions and conflicts of interest helps you recognize them early in your career. Following a professional code of ethics can strengthen one of the most valuable assets you are already building: your reputation.
 
 Take a look at this video about integrity.
 
@@ -163,33 +165,37 @@ Take a look at this video about integrity.
 
 Integrity is particularly important for finance professionals for the following reasons:
 
-1. **Trust and credibility.** Finance professionals handle sensitive financial information, make critical financial decisions, and often act as stewards of other people's money. Integrity is essential to establish and maintain trust and credibility with clients, investors, and stakeholders. Clients need to trust that their financial advisor or accountant will act in their best interests, provide accurate information, and handle their funds responsibly.
+1. **Trust and credibility.** Clients, investors, and other stakeholders rely on finance professionals to handle sensitive information, make critical decisions, and manage other people's money. Clients need to trust their advisor or accountant to act in their best interests, provide accurate information, and handle funds responsibly.
 
-2. **Ethical responsibility.** Finance professionals have a significant ethical responsibility to act in an ethical and responsible manner. They must adhere to ethical codes of conduct, such as those set by professional organizations, and follow legal and regulatory requirements. Acting with integrity ensures that financial professionals prioritize ethical behavior, avoid conflicts of interest, and make decisions that are in the best interest of their clients or organizations.
+2. **Ethical responsibility.** Follow professional codes of conduct and applicable laws and regulations. Avoid conflicts of interest and make decisions in the best interests of your clients or organization.
 
-3. **Confidentiality and privacy.** Finance professionals often have access to confidential financial information, including personal and sensitive data. Integrity is crucial in maintaining the privacy and confidentiality of this information. Professionals must handle financial data responsibly, protect client information, and maintain the highest standards of confidentiality and data security.
+3. **Confidentiality and privacy.** Handle sensitive financial and personal data responsibly. Protect client information and uphold the highest standards of privacy, confidentiality, and data security.
 
-4. **Risk management.** Financial decisions and transactions involve risks, and integrity plays a critical role in managing these risks. Acting with integrity helps finance professionals accurately assess and communicate risks to clients or stakeholders. It involves being honest about the potential risks involved in investments, disclosing relevant information, and ensuring transparency in financial reporting.
+4. **Risk management.** Assess the risks of financial decisions and transactions accurately. Explain potential investment risks honestly to clients and other stakeholders, disclose relevant information, and report financial results transparently.
 
-5. **Compliance and regulatory requirements.** Finance professionals must adhere to various legal and regulatory requirements in their work. Integrity is essential in complying with these regulations, reporting accurate financial information, and avoiding fraudulent or deceptive practices. Acting with integrity helps professionals maintain compliance with laws such as anti-money laundering regulations, financial reporting standards, and tax laws.
+5. **Compliance and regulatory requirements.** Report financial information accurately, avoid fraud and deception, and comply with applicable laws and standards, including anti-money laundering regulations, financial reporting standards, and tax laws.
 
-6. **Professional reputation.** The finance industry relies heavily on reputation and credibility. Finance professionals with a reputation for integrity are more likely to attract clients, secure partnerships, and build long-term relationships. Conversely, a lack of integrity can quickly damage a professional's reputation and have long-lasting negative consequences.
+6. **Professional reputation.** A reputation for integrity helps you attract clients, secure partnerships, and build lasting relationships. A breach of trust can damage your reputation quickly and for years to come.
 
-7. **Industry ethics and public trust.** The finance industry plays a significant role in the economy and society at large. Maintaining integrity within the industry is crucial for public trust and confidence in the financial system. Finance professionals with integrity contribute to the overall reputation and trustworthiness of the industry, helping to foster a healthy and reliable financial environment.
+7. **Industry ethics and public trust.** The financial system plays a central role in the economy and society. The conduct of individual professionals shapes the industry's reputation and the public's confidence in its reliability.
 
-In summary, integrity is vital for finance professionals because it helps them establish trust, uphold ethical standards, protect confidentiality, manage risks, comply with regulations, maintain a strong professional reputation, and contribute to the overall integrity of the finance industry.
+These responsibilities connect the decisions you make for a single client with the trust the public places in the financial system.
 
 ## <span class="bi bi-flower1 content-icon icon-green" aria-hidden="true"></span> Sustainable finance
 
 I am certified as "carbon literate" by the [UN Climate Change Conference](https://unfccc.int/) and [Coventry University](https://www.coventry.ac.uk/). This certification reflects an understanding of the climate context and a commitment to identifying ways to adjust our behavior, reduce our carbon footprint, and influence our social and professional circles. In my view, learning about sustainable finance is one way to contribute positively to the environment and society.
 
-According to the [European Commission](https://commission.europa.eu/index_en), sustainable finance refers to taking environmental, social, and governance (ESG) considerations into account when making investment decisions in the financial sector. This approach supports long-term investment in sustainable economic activities and projects. Environmental considerations may include climate change mitigation and adaptation, biodiversity preservation, pollution prevention, and the circular economy. Social considerations may include inequality, inclusiveness, labor relations, investment in human capital and communities, and human rights. Governance considerations include the management of public and private institutions, including management structures, employee relations, and executive remuneration, all of which play an important role in decision-making.
+According to the [European Commission](https://commission.europa.eu/index_en), sustainable finance refers to taking environmental, social, and governance (ESG) considerations into account when making investment decisions in the financial sector. This approach supports long-term investment in sustainable economic activities and projects.
 
-In this course, students will be introduced to sustainable finance, climate change, and the green economy. In particular, students will become familiar with basic skills and tools for applying sustainable finance mechanisms to real-world policy and business contexts.
+- **Environmental:** climate change mitigation and adaptation, biodiversity preservation, pollution prevention, and the circular economy.
+- **Social:** inequality, inclusion, labor relations, investment in people and communities, and human rights.
+- **Governance:** how public and private institutions make decisions, including the roles of management structures, employee relations, and executive remuneration.
+
+This course introduces you to sustainable finance, climate change, and the green economy. You will learn basic skills and tools for applying sustainable finance mechanisms to real policy and business decisions.
 
 Learning materials are taken from The One UN Climate Change Learning Partnership [UN CC:Learn](https://unccelearn.org/), a joint initiative of more than 30 multilateral organizations that helps countries pursue climate change action through general climate literacy and applied skills development. [UN CC:Learn](https://unccelearn.org/) provides strategic advice and learning resources to help people, governments, and businesses understand, adapt to, and build resilience to climate change.
 
-See the earth's historic global average surface temperature, according to an analysis by NASA:
+This NASA analysis shows how Earth's average surface temperature has changed over time:
 
 ```{=html}
 <div class="video-embed">

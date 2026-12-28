@@ -1,36 +1,46 @@
 # Evaluation {#sec-evaluation}
 
-Your final grade combines two team partial exams (50%), six individual activities (20%), and one individual final exam (30%).
+Your final grade combines two team partial exams (60%), individual activities (20%), and one individual final exam (20%).
 
 ::: {.evaluation-summary-table}
 | Activity | Calculation | Weight in the final grade |
 |---|---|---:|
-| Two team partial exams | The higher individual partial-exam mark counts for 70% of this block and the lower for 30%. | 50% |
-| Six individual activities | Simple average of your six activity marks. | 20% |
-| Individual final exam | Written component plus any applicable individual bonus points. | 30% |
+| Two team partial exams | The higher individual partial-exam mark counts for 70% of this block and the lower for 30%. | 60% |
+| Individual activities | Average of the marks for all scheduled individual activities, subject to the absence rule below. | 20% |
+| Individual final exam | Written component plus any applicable individual bonus points. | 20% |
 | **Total** | | **100%** |
 :::
 
 Partial grades reported to the Registrar's Office may be administrative indicators while Oral component marks or coevaluations are pending. The calculation below determines your final grade.
 
-I may periodically post an Excel file with team marks on Blackboard. Your individual exam marks may differ from the posted team marks because of bonus points and coevaluation. Please contact me with any questions about your marks.
+I may periodically post an Excel file with team marks on Blackboard. These are the marks before coevaluation and individual bonus points. Please contact me with any questions about your marks.
 
-## Partial exams (50%)
+**Minimum and maximum marks.** After all adjustments, deductions, and bonus points, the minimum mark for any exam or activity is zero. I use exam marks above 100 in the final-grade calculation, but grades reported to the Registrar's Office are capped at 100.
+
+## Partial exams (60%)
 
 Both partial exams, $E_1$ and $E_2$, are completed in teams. The calculation follows this order:
 
-1. **Team exam mark.** Each partial exam combines 20% from the Written component and 80% from the Oral component. Both component marks are initially team marks.
-1. **Individual bonus points.** Applicable bonus points are added to the student's exam mark before coevaluation. Bonus points apply to the next scheduled exam as described in [Activities](course-activities.qmd#sec-activities). Internal exam marks above 100 are used in the final-grade calculation. Grades reported to the Registrar's Office are capped at 100.
-1. **Coevaluation.** There is one coevaluation for $E_1$ and one for $E_2$. Each student's coevaluation score is the average of the scores assigned by their teammates. If the adjusted exam mark and the coevaluation score are both at least 70, the individual exam mark combines 70% of the adjusted exam mark and 30% of the coevaluation score. If either score is below 70, the individual exam mark is the lower of the two. A coevaluation score of zero therefore yields an individual exam mark of zero. If a student does not complete the form, they lose the opportunity to evaluate their teammates. If nobody on the team completes it, the coevaluation adjustment is skipped.
-1. **Partial-exam weighted average.** Once the two individual exam marks are calculated, the higher mark receives 70% of the partial-exam block and the lower mark receives 30%. This is equivalent to 35% and 15% of the final grade, respectively.
+1. **Starting mark.** Each partial exam combines 20% from the Written component and 80% from the Oral component. The team normally shares both marks. If you miss the defense without an officially excused reason or refuse to participate, your Oral component is zero. If the university excuses your absence, I use your makeup defense mark instead. Neither case changes the team's Written component mark or your teammates' marks.
+1. **Ratings received.** Your coevaluation score is the average of the ratings you receive for your contribution to that partial exam. A rating of zero counts in the average. A missing rating does not. Coevaluation can lower your starting mark, but it can never raise it.
+    - If your score is lower than your starting mark, I subtract 30% of the difference from your starting mark.
+    - If your score equals or exceeds your starting mark, your mark stays the same.
+    - If you receive no ratings, I skip this adjustment. You must still evaluate your teammates if you have any.
+1. **Mandatory coevaluation.** If you have teammates and do not complete your coevaluation by the deadline, I deduct 5 points from your individual mark for that partial exam. This deduction is separate from the adjustment for ratings received. If the app fails, follow the procedure in [Team policies](course-policies.qmd#sec-gp).
+1. **Individual bonus points.** I then add your applicable bonus points in full, whether or not coevaluation reduced your mark.
+1. **Partial-exam weighted average.** After the individual adjustments, the higher partial-exam mark counts for 70% of this block and the lower mark for 30%. They therefore account for 42% and 18% of your final grade, respectively.
 
-The coevaluation forms are available on Blackboard. Use your university email account to access them. You will normally receive a copy of your responses by email. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for the deadlines.
+See [Activity mechanics](course-activities.qmd#sec-am) for the coevaluation app and [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for deadlines.
 
 ## Individual activities (20%)
 
-Activities A1 through A6 are completed and graded individually. They may include individual tests, problem-solving exercises, challenges, and other tasks. The instructions for each activity specify how it is graded. Your activity grade is the simple average of the marks for all six activities, with equal weight for each one.
+I average the marks for all individual activities listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). Each activity has the same weight. The instructions for each activity specify how I grade it.
 
-## Final exam (30%)
+**Missed activities.** A missed individual activity counts as zero unless the university officially excuses your absence. For an excused absence, I use the next individual activity's mark in place of the missed mark. That activity counts twice if you miss one activity and three times if you miss two consecutive activities with officially excused absences.
+
+If there is no later activity, I use the mark from the most recent individual activity you completed instead. It counts twice for one excused absence or three times for two consecutive excused absences. The number of marks in the average stays the same.
+
+## Final exam (20%)
 
 The final exam $E_F$ is completed individually and consists of a Written component only. The exam mark includes any applicable individual bonus points. Coevaluation applies only to the partial exams.
 

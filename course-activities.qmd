@@ -1,52 +1,60 @@
 # Activities {#sec-activities}
 
-The course includes graded activities, bonus points opportunities, and optional activities for practice and participation.
+The course includes graded activities, opportunities to earn bonus points, and optional activities for practice and participation.
 
-- **Graded activities** include six individual activities (A1 through A6), two remote partial exams completed in teams ($E_1$ and $E_2$), and one remote final exam completed individually ($E_F$).
-- **Bonus points activities** can increase your individual mark on the next scheduled exam.
+- **Graded activities** include the individual activities listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), two team partial exams ($E_1$ and $E_2$), and one individual final exam ($E_F$).
+- **Bonus points** can increase your individual mark on the exam specified for each opportunity.
 - **Non-graded activities** support learning, participation, or class logistics.
 
 ## <span class="bi bi-check-circle content-icon" aria-hidden="true"></span> Graded activities
 
-**Individual activities (A1 through A6).** These may include individual tests, problem-solving exercises, challenges, and other tasks. Complete each activity on your own. Its instructions specify the format, allowed resources, deadline, and grading criteria. The activity dates are listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027).
+**Individual activities.** These may include tests, problem-solving exercises, challenges, and other tasks. Complete each activity individually. Its instructions specify the format, permitted resources (including whether you may use AI), deadline, and grading criteria. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#sec-evaluation) for how missed activities affect your average.
 
-**Partial exams ($E_1$ and $E_2$).** Each team completes the Written component during the scheduled exam period and defends the same work in a later Oral component session. To qualify for the defense, the team must answer all three required questions in the Written component. Each team prepares an explanation of its submitted work. I will normally display the submitted answer on screen, and I will normally give feedback in front of the class so that other students can learn from it. A team can earn a strong Oral component mark by clearly identifying mistakes in its complete Written component and explaining how it would correct them. A strong Written component can still be followed by a low Oral component mark if the team cannot explain its work.
+**Partial exams ($E_1$ and $E_2$).** Your team must answer all four questions in the Written component to qualify for the Oral defense. Prepare to explain all four answers, including any code, regardless of who prepared them.
 
-**Final exam ($E_F$).** Complete the Written component individually during the scheduled final-exam period. The written exam notebook is the sole graded component of the final exam.
+Your team will defend one answer, selected at random. I will display the submitted answer and normally give feedback in front of the class. You can earn a strong Oral component mark by identifying mistakes and explaining how to correct them. A correct answer can still lead to a low Oral component mark if your team cannot explain it.
+
+**Final exam ($E_F$).** Answer all five questions individually during the scheduled final-exam period. The final exam has only a Written component, which I grade using your exam notebook.
 
 See [Evaluation](evaluation.qmd#sec-evaluation) for grade calculations and [Activity rules and consequences](course-policies.qmd#sec-ap) for the rules that apply. Contact me for clarification if you have difficulty understanding your mistakes or feedback.
 
 ## <span class="bi bi-emoji-heart-eyes content-icon" aria-hidden="true"></span> Bonus points
 
-Bonus points activities are optional and individual. You do not lose points if you do not complete them, but you can earn additional points if you complete them on time. Bonus points apply directly to the next scheduled exam, either a partial exam or the final exam, according to [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027).
+Bonus activities are optional. You do not lose points if you skip them. I add points to your individual mark on the next scheduled exam unless [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) or the activity instructions specify a different exam. For partial exams, I add these points after coevaluation. The individual final exam has no coevaluation.
 
-**DataCamp certifications.** DataCamp bonus activities are based on certifications selected for the course. The specific certifications may change depending on the course topic and semester. There may be between one and three DataCamp certification opportunities during the semester. [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) specifies the certification, deadline, number of bonus points, and exam to which the points apply. It is not necessary to send evidence unless I explicitly request it, because DataCamp records completion automatically.
+**DataCamp certifications.** There may be one to three certification opportunities during the semester. The selection depends on the course topic and semester. [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) lists each certification, its deadline, the number of bonus points, and the exam they apply to. DataCamp records completion automatically, so you do not need to send evidence unless I explicitly request it.
 
-**The wheel of fortune.** I may spin a virtual wheel of fortune during the semester to randomly allocate bonus points to selected students. There are normally three wheel-of-fortune opportunities during the semester: one applied to the first partial exam, one applied to the second partial exam, and one applied to the final exam. Attendance in these sessions is required to claim the bonus points if you are selected by the wheel.
+**The wheel of fortune.** The first two draws take place after $E_1$ and $E_2$, respectively. Each awards points for the partial exam just completed. The third draw takes place during the farewell session, before the final exam, and awards points for $E_F$. The wheel selects students at random. You must be present at the draw to receive the points.
 
-**Exceptional class performance.** In extraordinary cases, I may assign bonus points at my discretion for outstanding performance or participation during class. This is not common and should not be expected as a regular part of the course; for example, I did not use this option during the previous semester.
+**Exceptional class performance.** In extraordinary cases, I may award bonus points at my discretion for outstanding performance or participation in class. These points are not a regular part of the course. I did not award any last semester.
 
-**Others.** Other bonus points opportunities may be listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) or announced during the semester.
+**Other opportunities.** I may list additional ways to earn bonus points in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) or announce them during the semester.
 
 ## <span class="bi bi-boxes content-icon" aria-hidden="true"></span> Non-graded
 
-Non-graded activities are optional learning, participation, or class-logistics activities that may be suggested during the semester. They are intended to support preparation, practice, class interaction, or academic community, but they do not contribute to the final grade.
+These optional activities help you prepare, practice, get to know your classmates, or coordinate class activities. They do not count toward your final grade.
 
-**UN CC:Learn activities.** Students are encouraged to explore [UN CC:Learn](https://unccelearn.org/), the One UN Climate Change Learning Partnership, as an optional non-graded learning activity. UN CC:Learn is a United Nations learning platform developed through collaboration among multilateral organizations, with courses and resources on climate change, green economy, circular economy, climate action, and related topics. These activities are not required and do not affect the course grade. Their purpose is to give students an opportunity to explore current global issues that are increasingly relevant for finance, business, risk management, public policy, and sustainability. Some UN CC:Learn courses address topics closely connected to sustainable finance, climate finance, environmental risk, and the transition toward low-carbon and socially inclusive economies. Students may choose any UN CC:Learn course according to their own interests. If a student completes a course and obtains a certificate, they may keep it as evidence of complementary learning for their CV, LinkedIn profile, or professional portfolio. Course availability, certificate conditions, and possible certificate fees depend on UN CC:Learn and may change over time.
+**UN CC:Learn activities.** I encourage you to explore [UN CC:Learn](https://unccelearn.org/), the One UN Climate Change Learning Partnership. Multilateral organizations developed this United Nations platform to offer courses and resources on climate change, climate action, the green economy, and the circular economy.
 
-**Pet introduction.** Especially during Zoom sessions, students may briefly introduce their pet to the class and tell us its story. This is a playful, optional, non-graded activity intended to help us know each other a little better and make the class environment warmer. All kinds of pets are welcome, but students are not expected to participate if they do not have a pet or prefer not to share.
+Choose any course that interests you. These global issues are increasingly relevant to finance, business, risk management, public policy, and sustainability. Some courses focus on sustainable finance, climate finance, environmental risk, or the transition to low-carbon, socially inclusive economies.
+
+If you complete a course and earn a certificate, you can keep it as evidence of additional study for your CV, LinkedIn profile, or professional portfolio. UN CC:Learn determines course availability, certificate requirements, and any certificate fees. These may change over time.
+
+**Pet introduction.** Especially during Zoom sessions, you are welcome to introduce your pet briefly and tell us its story. It is a fun way to get to know each other and make the class feel more welcoming. All kinds of pets are welcome. There is no expectation to participate if you do not have a pet or prefer not to share.
 
 ## Activity mechanics {#sec-am}
 
 **Schedule and exam duration.** See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for activity dates, partial exams, oral defenses, and coevaluation deadlines. The Written components of $E_1$ and $E_2$ are remote and last 1.5 hours during the scheduled class period. The final exam is remote and lasts 2 hours.
 
-**Exam instructions and DataLab.** Written exam instructions are distributed through Blackboard as Jupyter Notebook (`.ipynb`) files, normally available 5 minutes before the exam starts. Download the notebook and upload it to the workspace specified in the exam instructions. Use the assigned team workspace for partial exams and the designated individual workspace for the final exam.
+**Exam instructions and DataLab.** I post the instructions for each Written component on Blackboard as a Jupyter notebook (`.ipynb`), normally 5 minutes before the exam starts. Download the notebook and upload it to the DataLab workspace specified in the instructions: your assigned team workspace for partial exams or your designated individual workspace for the final exam.
 
-**Coevaluation forms.** After each partial exam, the Google Forms link for that exam will be available on Blackboard. Each form is due at the end of the class session specified in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027).
+**Mandatory coevaluation.** If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess each teammate's contribution after each partial exam. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Team policies](course-policies.qmd#sec-gp) for the penalty and what to do if the app fails.
 
-**Oral defense selection.** The teams that defend in a given session or block are selected by random draw. The question a selected team defends is also drawn at random from its three answered questions. The team decides whether one, several, or all members speak, unless I explicitly state otherwise. The whole team is responsible for understanding the submitted work, and the initial Oral component mark is a team mark.
+**Oral defense schedule.** For each partial exam, defenses take place over two 90-minute sessions or two blocks of a single three-hour class. Be ready from the start of the first session or block. A random draw determines when your team defends. A second draw determines which of the four answers you defend.
 
-**Final exam timing.** The final exam $E_F$ is the last graded activity of the semester. No extra activities are planned after $E_F$ to increase marks or pass the course. The $E_F$ date may be moved earlier for administrative reasons in the case of graduating students.
+**Participation in the defense.** Your team decides how to begin and who speaks first. I will ask individual team members questions and may ask anyone to continue the explanation at any point. See [Activity rules and consequences](course-policies.qmd#sec-ap) for absences, makeup defenses, and refusal to participate.
+
+**Final exam timing.** The final exam $E_F$ is the last graded activity of the semester. No additional activities are planned after $E_F$ to raise your mark or help you pass. For graduating students, the date of $E_F$ may be moved earlier for administrative reasons.
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
 | $H_1$, $H_2$ | DataLab notebook or required evidence completed by the homework deadline. | Homework presentation after the Written component is completed. |

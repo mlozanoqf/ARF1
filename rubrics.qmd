@@ -2,7 +2,7 @@
 
 This section provides the common rubric for partial-exam Oral defenses. Each Written exam question specifies the requirements, expected outputs, and grading criteria for that question. The instructions for each individual activity specify how it is graded. See [Activity rules and consequences](course-policies.qmd#sec-ap) for the rules that apply.
 
-Both components of $E_1$ and $E_2$ are initially graded as team marks. The final exam $E_F$ is completed individually and has only a Written component. See [Evaluation](evaluation.qmd#sec-evaluation) for the grade calculations.
+The Written and Oral components of $E_1$ and $E_2$ normally receive team marks. The final exam $E_F$ is completed individually and has only a Written component. See [Evaluation](evaluation.qmd#sec-evaluation) for the grade calculations.
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
 Team marks for homework assignments and partial exams combine the Written and Oral components as stated in [Evaluation](evaluation.qmd#sec-evaluation). The final exam has only a Written component.
@@ -10,7 +10,11 @@ Team marks for homework assignments and partial exams combine the Written and Or
 
 ## Oral component rubric
 
-The rubric evaluates how well the team understands and explains the Written component it submitted. It produces an initial team Oral component mark even if only one or some team members speak. A team can earn a strong Oral component mark by identifying mistakes in its complete Written component and explaining precise corrections. A strong written submission can still be followed by a low Oral component mark if the team cannot explain it clearly.
+The rubric evaluates how well the team understands and explains its submitted answer. I assess the opening explanation, individual responses to my questions, and how well members continue the explanation when I call on them. These determine the team's Oral component mark.
+
+I use the same rubric for a makeup defense. An incorrect answer is assessed under the rubric, not treated as a refusal to participate. See [Activity rules and consequences](course-policies.qmd#sec-ap) for the rules on absences and refusal to participate.
+
+A team can earn a strong Oral component mark by identifying mistakes in its complete Written component and explaining precise corrections. A strong written submission can still be followed by a low Oral component mark if the team cannot explain it clearly.
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
 The same Oral component rubric applies to homework presentations and partial-exam defenses. It evaluates demonstrated understanding of the complete Written component version submitted by the team, not a separate presentation document or corrected version. The rubric produces an initial team Oral component mark, even if the team decides that only one or some members speak during the presentation or defense. A team may earn a strong Oral component mark even if the complete Written component contains mistakes, provided that the team identifies those mistakes and explains precise corrections or improvements. Conversely, a strong Written component does not guarantee a strong Oral component mark if the team cannot explain the work clearly.
@@ -23,7 +27,7 @@ During the Oral component, I will normally display the submitted partial-exam an
 | Criterion | No evidence or weak (0-10) | Emerging (11-17) | Competent (18-21) | Strong (22-25) |
 |---|---|---|---|---|
 | Understanding of the problem, objectives, or concepts (25 points) | Cannot explain the relevant problem, objectives, or concepts. | Shows limited or unclear understanding of the relevant elements. | Explains the relevant problem, objectives, or concepts with reasonable clarity. | Explains the relevant elements clearly, accurately, and thoughtfully. |
-| Methodology or implementation (25 points) | Cannot explain the relevant methodology, code, or implementation. | Describes the relevant elements with limited understanding. | Explains the relevant methodology, code, or implementation with mostly correct reasoning. | Clearly justifies the relevant methodology or explains the code or implementation with confidence. |
+| Methodology or implementation (25 points) | Cannot explain the relevant method, code, or implementation. | Describes steps but struggles to explain their purpose or effect. | Explains how the relevant steps work and why they are appropriate, with mostly correct reasoning. | Explains the relevant method or code precisely, justifies key decisions, and explains how the results were checked or how changing a decision would affect them. |
 | Results, interpretation, or limitations (25 points) | Cannot explain or interpret the relevant results, conclusions, or limitations. | Gives a superficial or partially incorrect account of the relevant elements. | Explains or interprets the relevant results, conclusions, or limitations with reasonable clarity. | Interprets the relevant elements clearly and precisely, including mistakes or possible improvements when applicable. |
 | Communication, clarity, and defense (25 points) | Presentation is disorganized, unclear, or read without understanding. | Communication is hesitant, incomplete, or difficult to follow. | Presentation is clear enough, structured, and mostly coherent. | Presentation is clear, fluent, professional, and responsive to questions. |
 
@@ -31,18 +35,18 @@ During the Oral component, I will normally display the submitted partial-exam an
 
 The following verbs appear in activity and exam instructions.
 
-1. **Define.** State the precise meaning of a term or concept. Your response should be concise, accurate, and free from ambiguity, often including a formal or widely accepted definition.  
-1. **Describe.**  Provide a detailed account of the characteristics or features of a concept, process, or phenomenon. Focus on "what it is" and include relevant details, but avoid analysis or interpretation unless specified.  
-1. **Explain.**  Clarify the "why" or "how" of a concept or phenomenon. Provide reasoning, causes, or mechanisms to ensure the topic is fully understood, often using examples or logical arguments to support your answer.  
-1. **Replicate.** (e.g., replicate a figure or table). Reproduce a figure, table, or result from provided data or information using appropriate tools and methods. Ensure that the replication matches the original in terms of accuracy, formatting, and presentation.  
-1. **Compare.** Identify and discuss the similarities between two or more items, concepts, or processes. Highlight key points of resemblance and ensure the comparison is structured and focused.  
-1. **Contrast.**  Identify and discuss the differences between two or more items, concepts, or processes. Highlight key points of distinction while maintaining a clear structure in your response.  
-1. **Evaluate.**  Assess the strengths, weaknesses, or implications of a concept, argument, or result. Your answer should include a reasoned judgment supported by evidence or criteria, rather than mere opinion.  
-1. **Analyze.**  Break down a topic or problem into its essential components to examine relationships, patterns, or underlying principles. Your response should include interpretation and insight based on evidence or logical reasoning.  
-1. **Extend.** (e.g., extend an analysis or model)  Go beyond the original scope of an analysis or model by adding new elements, perspectives, or considerations. This could involve applying it to new data, proposing modifications, or exploring additional implications.  
-1. **Estimate.**  Provide an approximate calculation, measurement, or judgment based on available data, information, or assumptions. Clearly state the method or reasoning used to arrive at your estimate and acknowledge its potential limitations.  
-1. **Comment.** Provide a brief but insightful observation or opinion on a topic, issue, or result. Your response should be concise and focused, offering interpretation, critique, or additional perspective without requiring extensive elaboration.
-1. **Discuss.** Explore a topic in depth by presenting a balanced argument or analysis. Your response should include multiple viewpoints, evidence, or examples, and may evaluate or interpret different aspects of the topic. A structured and thorough approach is expected.
+1. **Define.** Give the precise meaning of a term or concept. Be concise and unambiguous. A formal or widely accepted definition is often appropriate.
+1. **Describe.** Give a detailed account of the relevant features of a concept, process, or phenomenon. Focus on what it is. Do not analyze or interpret it unless asked.
+1. **Explain.** Show how something works or why it happens. Describe the reasoning, causes, or mechanisms involved, using examples or logical arguments where helpful.
+1. **Replicate.** Reproduce a figure, table, or result from the data or information provided. Use appropriate tools and methods, and match the original in accuracy, formatting, and presentation.
+1. **Compare.** Identify and discuss the similarities between two or more items, concepts, or processes. Organize your answer around the main points of resemblance.
+1. **Contrast.** Identify and discuss the differences between two or more items, concepts, or processes. Organize your answer around the key distinctions.
+1. **Evaluate.** Assess the strengths, weaknesses, or implications of a concept, argument, or result. Support your judgment with evidence or explicit criteria, rather than opinion alone.
+1. **Analyze.** Break a topic or problem into its essential parts. Examine how they relate, identify patterns or underlying principles, and interpret what you find using evidence or logical reasoning.
+1. **Extend.** Expand an analysis or model beyond its original scope. You might apply it to new data, propose modifications, introduce another perspective, or explore further implications.
+1. **Estimate.** Give an approximate value, measurement, or judgment based on the available data, information, or assumptions. State how you arrived at the estimate and acknowledge its limitations.
+1. **Comment.** Offer a brief, focused observation or opinion about a topic, issue, or result. Provide an interpretation, critique, or additional perspective without going into extensive detail.
+1. **Discuss.** Examine a topic in depth. Present a balanced, well-structured argument or analysis that draws on multiple viewpoints, evidence, or examples. You may also evaluate or interpret different aspects of the topic.
 
 
 <!-- The following list illustrates a typical generic rubric for graded activities. -->
