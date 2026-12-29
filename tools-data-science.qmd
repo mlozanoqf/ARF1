@@ -54,7 +54,7 @@ This principle also applies to spreadsheets and commercial software. If a step t
 
 [DataCamp](https://www.datacamp.com/) provides courses for independent practice. [DataLab](https://www.datacamp.com/datalab) is the online workspace where you run code and combine it with explanations and results in a [Jupyter](https://jupyter.org/) notebook. You can work in a browser without relying on your local installation.
 
-Use DataLab for the Written components of exams. Use the assigned team workspace for partial exams and the designated individual workspace for the final exam. For individual activities, use the tools specified in the instructions. See [Activity mechanics](course-activities.qmd#sec-am) for the notebook workflow.
+In DataLab, you have an individual workbook and a shared team workbook. Use DataLab for the Written component of each exam. For individual activities, follow the instructions on which tools to use. See [Activity mechanics](course-activities.qmd#sec-am) to identify your workbooks and find the `submission` folder for each activity.
 
 You have access to DataCamp and DataLab at no cost during the semester as long as DataCamp continues to offer this arrangement. If you would like to share your experience on social media, follow the [communication guidelines](https://docs.google.com/document/d/1Dv-L036CZWsZCmn9W5p0ikgetlc4GcT-NQ9Rp_HebE0/edit). Sharing is optional. Email me if you cannot access the guidelines.
 

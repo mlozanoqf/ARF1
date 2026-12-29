@@ -46,7 +46,13 @@ If you complete a course and earn a certificate, you can keep it as evidence of 
 
 **Schedule and exam duration.** See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for activity dates, partial exams, oral defenses, and coevaluation deadlines. The Written components of $E_1$ and $E_2$ are remote and last 1.5 hours during the scheduled class period. The final exam is remote and lasts 2 hours.
 
-**Exam instructions and DataLab.** I post the instructions for each Written component on Blackboard as a Jupyter notebook (`.ipynb`), normally 5 minutes before the exam starts. Download the notebook and upload it to the DataLab workspace specified in the instructions: your assigned team workspace for partial exams or your designated individual workspace for the final exam.
+**Your DataLab workbooks.** You have two workbooks for this course. Your individual workbook uses your first name and is for individual activities and the final exam. Your team workbook is named after a classic video game. Use it for team activities, including both partial exams.
+
+If you take two courses with me, your team workbooks have different game names. I add the course code to your first name to distinguish your individual workbooks, as in `Martín_ARF1`.
+
+**Official submissions.** Every workbook has a folder named `submission`. By the deadline, make sure the final version of each document is in that folder in the correct workbook for the course and activity.
+
+**Exam instructions and DataLab.** I post the instructions for each Written component on Blackboard as a Jupyter notebook (`.ipynb`), normally 5 minutes before the exam starts. Download the notebook and upload it to your team workbook for a partial exam or your individual workbook for the final exam.
 
 **Mandatory coevaluation.** If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess each teammate's contribution after each partial exam. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Team policies](course-policies.qmd#sec-gp) for the penalty and what to do if the app fails.
 

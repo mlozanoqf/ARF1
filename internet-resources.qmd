@@ -29,7 +29,7 @@ Because websites, tools, and AI systems change quickly, students should verify t
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Open book covering core Python tools for data science.
 - [Kaggle Learn](https://www.kaggle.com/learn). Short practical courses in Python, data visualization, machine learning, SQL, and related topics.
 - [DataCamp](https://www.datacamp.com/). Course platform used in this class for selected certifications and complementary practice.
-- [DataLab](https://www.datacamp.com/datalab). Cloud notebook platform used in this class for team work, notebooks, and computational activities.
+- [DataLab](https://www.datacamp.com/datalab). Cloud platform for individual and team workbooks, computational activities, and exam notebooks.
 
 ## AI-assisted learning and coding
 
