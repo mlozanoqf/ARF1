@@ -69,12 +69,18 @@ function initPageSectionMenu() {
   var generatedIndex = 0;
   var headings = [];
 
-  Array.prototype.slice.call(main.querySelectorAll("h2, h3, a[id]")).forEach(function (element) {
+  Array.prototype.slice.call(main.querySelectorAll("h2, h3, a[id], .policy-link[id]")).forEach(function (element) {
     var isHeading = element.matches("h2, h3");
     var isAnchor = element.matches("a[id]");
     var id = "";
     var level = "h2";
     var text = "";
+
+    if (element.matches(".policy-link")) {
+      id = element.id;
+      text = cleanText(element).replace(/\.$/, "");
+      level = "h3";
+    }
 
     if (isHeading) {
       if (element.closest("#title-block-header, .cell, .sourceCode, pre, .callout")) {

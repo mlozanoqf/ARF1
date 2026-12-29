@@ -8,9 +8,9 @@ The course includes graded activities, opportunities to earn bonus points, and o
 
 ## <span class="bi bi-check-circle content-icon" aria-hidden="true"></span> Graded activities
 
-**Individual activities.** Go to **Individual Activities** in Canvas for tests, problem-solving exercises, challenges, and other individual tasks. Complete each activity on your own. Its instructions specify the format, permitted resources (including whether you may use AI), deadline, and grading criteria. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#sec-evaluation) for how missed activities affect your average.
+**Individual activities.** Complete tests, problem-solving exercises, challenges, and other individual tasks on your own. Check **Individual Activities** in Canvas for the format, permitted resources (including whether you may use AI), deadline, and grading criteria. Save your work in the `Submissions` folder of your individual DataLab workbook. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#individual-activities-20) for how missed activities affect your average.
 
-**Partial exams ($E_1$ and $E_2$).** Your team must answer all four questions in the Written component to qualify for the Oral defense. Prepare to explain all four answers, including any code, regardless of who prepared them.
+**Partial exams ($E_1$ and $E_2$).** Your team must answer all four questions in the Written component to [qualify for the Oral defense](course-policies.qmd#oral-eligibility). Prepare to explain all four answers, including any code, regardless of who prepared them.
 
 Your team will defend one answer, selected at random. I will display the submitted answer and normally give feedback in front of the class. You can earn a strong Oral component mark by identifying mistakes and explaining how to correct them. A correct answer can still lead to a low Oral component mark if your team cannot explain it.
 
@@ -44,21 +44,21 @@ If you complete a course and earn a certificate, you can keep it as evidence of 
 
 ## Activity mechanics {#sec-am}
 
-**Schedule and exam duration.** See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for activity dates, partial exams, oral defenses, and coevaluation deadlines. The Written components of $E_1$ and $E_2$ are remote and last 1.5 hours during the scheduled class period. The final exam is remote and lasts 2 hours.
+**Instructions and submissions.** In Canvas, open **Individual Activities** or **Exams** to find the instructions for your task. Submit your work in the `Submissions` folder of the correct DataLab workbook, not in Canvas. Check that the final version of each file is there by the deadline. See [DataLab submissions](course-policies.qmd#datalab-submission).
+
+**Schedule and exam duration.** See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for activity dates, partial exams, oral defenses, and coevaluation deadlines. The Written components of $E_1$ and $E_2$ are remote and last 1.5 hours during the scheduled class period. The [final exam](schedule-spring-2027.qmd#final-exam) is remote and lasts 2 hours. I [count you as present](course-policies.qmd#exam-attendance) during each written exam without requiring you to come to campus or join Zoom.
 
 **Your DataLab workbooks.** You have two workbooks for this course. Your individual workbook uses your first name and is for individual activities and the final exam. Your team workbook is named after a classic video game. Use it for team activities, including both partial exams.
 
 If you take two courses with me, your team workbooks have different game names. I add the course code to your first name to distinguish your individual workbooks, as in `Martín_ARF1`.
 
-**Official submissions.** Every workbook has a folder named `submission`. By the deadline, make sure the final version of each document is in that folder in the correct workbook for the course and activity.
-
 **Exam instructions and DataLab.** Under **Exams** in Canvas, I post the instructions for each Written component as a Jupyter notebook (`.ipynb`), normally 5 minutes before the exam starts. Download the notebook and upload it to your team workbook for a partial exam or your individual workbook for the final exam. You will also find the instructions for the Oral defenses under **Exams**.
 
-**Mandatory coevaluation.** If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess each teammate's contribution after each partial exam. In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Team policies](course-policies.qmd#sec-gp) for the penalty and what to do if the app fails.
+**Mandatory coevaluation.** If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess each teammate's contribution after each partial exam. In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Team policies](course-policies.qmd#mandatory-coevaluation) for the penalty and what to do if the app fails.
 
 **Oral defense schedule.** For each partial exam, defenses take place over two 90-minute sessions or two blocks of a single three-hour class. Be ready from the start of the first session or block. A random draw determines when your team defends. A second draw determines which of the four answers you defend.
 
-**Participation in the defense.** Your team decides how to begin and who speaks first. I will ask individual team members questions and may ask anyone to continue the explanation at any point. See [Activity rules and consequences](course-policies.qmd#sec-ap) for absences, makeup defenses, and refusal to participate.
+**Participation in the defense.** Your team decides how to begin and who speaks first. I will ask individual team members questions and may ask anyone to continue the explanation at any point. See [Activity rules and consequences](course-policies.qmd#defense-absence) for absences, makeup defenses, and refusal to participate.
 
 **Final exam timing.** The final exam $E_F$ is the last graded activity of the semester. No additional activities are planned after $E_F$ to raise your mark or help you pass. For graduating students, the date of $E_F$ may be moved earlier for administrative reasons.
 

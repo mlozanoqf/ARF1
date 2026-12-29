@@ -54,7 +54,7 @@ This principle also applies to spreadsheets and commercial software. If a step t
 
 [DataCamp](https://www.datacamp.com/) provides courses for independent practice. [DataLab](https://www.datacamp.com/datalab) is the online workspace where you run code and combine it with explanations and results in a [Jupyter](https://jupyter.org/) notebook. You can work in a browser without relying on your local installation.
 
-In DataLab, you have an individual workbook and a shared team workbook. Use DataLab for the Written component of each exam. For individual activities, follow the instructions on which tools to use. See [Activity mechanics](course-activities.qmd#sec-am) to identify your workbooks and find the `submission` folder for each activity.
+In DataLab, you have an individual workbook and a shared team workbook. Use DataLab for the Written component of each exam. For individual activities, follow the instructions in Canvas on which tools to use. In both cases, save your work in the `Submissions` folder of the [appropriate workbook](course-activities.qmd#sec-am).
 
 You have access to DataCamp and DataLab at no cost during the semester as long as DataCamp continues to offer this arrangement. If you would like to share your experience on social media, follow the [communication guidelines](https://docs.google.com/document/d/1Dv-L036CZWsZCmn9W5p0ikgetlc4GcT-NQ9Rp_HebE0/edit). Sharing is optional. Email me if you cannot access the guidelines.
 
@@ -62,7 +62,7 @@ You have access to DataCamp and DataLab at no cost during the semester as long a
 
 [R](https://www.r-project.org/) [@Rcitation] and [Python](https://www.python.org/downloads/) are free, open-source programming languages. [RStudio](https://posit.co/products/open-source/rstudio/) is a desktop application where you can edit code, run it, inspect data, and view results. R performs the calculations when you run R code in RStudio. Installing RStudio alone does not install R.
 
-Install R, Python, and [RStudio Desktop](https://posit.co/downloads/) on your computer using the official instructions. If DataLab fails during an exam, RStudio is the only permitted alternative and requires my prior approval. See [Activity rules and consequences](course-policies.qmd#sec-ap) for the submission procedure. Contact me before you need the software if you have trouble setting it up.
+Install R, Python, and [RStudio Desktop](https://posit.co/downloads/) on your computer using the official instructions. If DataLab fails during an individual activity or an exam, RStudio is the only permitted alternative and requires my prior approval. Follow the [DataLab failure procedure](course-policies.qmd#datalab-failure). Contact me before you need the software if you have trouble setting it up.
 
 See [Internet resources](internet-resources.qmd#sec-internet-resources) for documentation and self-study materials, and visit the [R Foundation](https://www.r-project.org/foundation/) for background on the R project.
 

@@ -12,7 +12,7 @@ Team marks for homework assignments and partial exams combine the Written and Or
 
 The rubric evaluates how well the team understands and explains its submitted answer. I assess the opening explanation, individual responses to my questions, and how well members continue the explanation when I call on them. These determine the team's Oral component mark.
 
-I use the same rubric for a makeup defense. An incorrect answer is assessed under the rubric, not treated as a refusal to participate. See [Activity rules and consequences](course-policies.qmd#sec-ap) for the rules on absences and refusal to participate.
+I use the same rubric for a makeup defense. An incorrect answer is assessed under the rubric, not treated as a refusal to participate. See [Activity rules and consequences](course-policies.qmd#defense-absence) for the rules on absences and refusal to participate.
 
 A team can earn a strong Oral component mark by identifying mistakes in its complete Written component and explaining precise corrections. A strong written submission can still be followed by a low Oral component mark if the team cannot explain it clearly.
 
@@ -20,16 +20,18 @@ A team can earn a strong Oral component mark by identifying mistakes in its comp
 The same Oral component rubric applies to homework presentations and partial-exam defenses. It evaluates demonstrated understanding of the complete Written component version submitted by the team, not a separate presentation document or corrected version. The rubric produces an initial team Oral component mark, even if the team decides that only one or some members speak during the presentation or defense. A team may earn a strong Oral component mark even if the complete Written component contains mistakes, provided that the team identifies those mistakes and explains precise corrections or improvements. Conversely, a strong Written component does not guarantee a strong Oral component mark if the team cannot explain the work clearly.
 -->
 
-During the Oral component, I will normally display the submitted partial-exam answer on screen. Students explain the submitted work from that displayed version only and may not use written notes, scripts, prepared guides, AI tools, electronic assistance, or any other support material.
+During the Oral component, I will display the submitted partial-exam answer on screen. Students explain the submitted work from that displayed version only and may not use written notes, scripts, prepared guides, AI tools, electronic assistance, or any other support material.
 
 **Applicability of criteria.** Not every criterion necessarily applies to every Oral component. When a criterion is not relevant because of the nature of the activity or selected question, it will be marked N/A and excluded from the calculation. The remaining applicable criteria will be weighted equally when calculating the Oral component mark. An N/A is not equivalent to zero.
 
+::: {.oral-rubric}
 | Criterion | No evidence or weak (0-10) | Emerging (11-17) | Competent (18-21) | Strong (22-25) |
 |---|---|---|---|---|
 | Understanding of the problem, objectives, or concepts (25 points) | Cannot explain the relevant problem, objectives, or concepts. | Shows limited or unclear understanding of the relevant elements. | Explains the relevant problem, objectives, or concepts with reasonable clarity. | Explains the relevant elements clearly, accurately, and thoughtfully. |
 | Methodology or implementation (25 points) | Cannot explain the relevant method, code, or implementation. | Describes steps but struggles to explain their purpose or effect. | Explains how the relevant steps work and why they are appropriate, with mostly correct reasoning. | Explains the relevant method or code precisely, justifies key decisions, and explains how the results were checked or how changing a decision would affect them. |
 | Results, interpretation, or limitations (25 points) | Cannot explain or interpret the relevant results, conclusions, or limitations. | Gives a superficial or partially incorrect account of the relevant elements. | Explains or interprets the relevant results, conclusions, or limitations with reasonable clarity. | Interprets the relevant elements clearly and precisely, including mistakes or possible improvements when applicable. |
 | Communication, clarity, and defense (25 points) | Presentation is disorganized, unclear, or read without understanding. | Communication is hesitant, incomplete, or difficult to follow. | Presentation is clear enough, structured, and mostly coherent. | Presentation is clear, fluent, professional, and responsive to questions. |
+:::
 
 ## Common instruction verbs
 

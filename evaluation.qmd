@@ -3,7 +3,7 @@
 Your final grade combines two team partial exams (60%), individual activities (20%), and one individual final exam (20%).
 
 ::: {.evaluation-summary-table}
-| Activity | Calculation | Weight in the final grade |
+| Activity | Calculation | Weight |
 |---|---|---:|
 | Two team partial exams | The higher individual partial-exam mark counts for 70% of this block and the lower for 30%. | 60% |
 | Individual activities | Average of the marks for all scheduled individual activities, subject to the absence rule below. | 20% |
@@ -26,7 +26,9 @@ Both partial exams, $E_1$ and $E_2$, are completed in teams. The calculation fol
     - If your score is lower than your starting mark, I subtract 30% of the difference from your starting mark.
     - If your score equals or exceeds your starting mark, your mark stays the same.
     - If you receive no ratings, I skip this adjustment. You must still evaluate your teammates if you have any.
-1. **Mandatory coevaluation.** If you have teammates and do not complete your coevaluation by the deadline, I deduct 5 points from your individual mark for that partial exam. This deduction is separate from the adjustment for ratings received. If the app fails, follow the procedure in [Team policies](course-policies.qmd#sec-gp).
+1. **Individual deductions.** After the adjustment for ratings received, I apply the following deductions separately:
+    - **Course policies form.** I deduct 5 points from your individual $E_1$ mark if you miss the [form deadline](schedule-spring-2027.qmd#policies-form).
+    - **Mandatory coevaluation.** If you have teammates, I deduct 5 points from your individual mark for each partial exam whose coevaluation you do not complete on time. If the app fails, follow the [procedure in Team policies](course-policies.qmd#coevaluation-app-failure).
 1. **Individual bonus points.** I then add your applicable bonus points in full, whether or not coevaluation reduced your mark.
 1. **Partial-exam weighted average.** After the individual adjustments, the higher partial-exam mark counts for 70% of this block and the lower mark for 30%. They therefore account for 42% and 18% of your final grade, respectively.
 

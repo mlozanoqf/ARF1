@@ -7,6 +7,13 @@ function initSidebarAccordion() {
   }
 
   var schedulePage = "schedule-spring-2027.html";
+  var scheduleParts = [
+    { id: "sec-schedule-spring-2027", text: "Schedule overview" },
+    { id: "part-1", text: "Part 1" },
+    { id: "part-2", text: "Part 2" },
+    { id: "part-3", text: "Part 3" },
+    { id: "final-exam", text: "Final exam" }
+  ];
 
   function addScheduleSection() {
     var scheduleLink = Array.prototype.slice.call(
@@ -68,11 +75,7 @@ function initSidebarAccordion() {
     section.className = "collapse list-unstyled sidebar-section depth1";
     section.setAttribute("data-schedule-section", "true");
 
-    [
-      { href: "./" + schedulePage + "#part-1", text: "Part 1" },
-      { href: "./" + schedulePage + "#part-2", text: "Part 2" },
-      { href: "./" + schedulePage + "#part-3", text: "Part 3" }
-    ].forEach(function (part) {
+    scheduleParts.forEach(function (part) {
       var item = document.createElement("li");
       item.className = "sidebar-item";
 
@@ -81,8 +84,8 @@ function initSidebarAccordion() {
 
       var link = document.createElement("a");
       link.className = "sidebar-item-text sidebar-link";
-      link.href = part.href;
-      link.setAttribute("data-schedule-part", part.href.split("#")[1]);
+      link.href = "./" + schedulePage + "#" + part.id;
+      link.setAttribute("data-schedule-part", part.id);
 
       var text = document.createElement("span");
       text.className = "chapter-title";
@@ -107,9 +110,7 @@ function initSidebarAccordion() {
         event.preventDefault();
         history.pushState(null, "", destination.hash);
 
-        var localNav = document.querySelector(".page-local-nav");
-        var offset = localNav ? Math.ceil(localNav.getBoundingClientRect().height + 16) : 0;
-        var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        var top = target.getBoundingClientRect().top + window.pageYOffset - localNavOffset();
 
         window.scrollTo({
           top: Math.max(0, top),
@@ -199,14 +200,19 @@ function initSidebarAccordion() {
   }
 
   function currentSchedulePartId() {
-    var currentPart = "part-1";
+    var currentPart = scheduleParts[0].id;
     var threshold = localNavOffset() + 24;
 
-    ["part-1", "part-2", "part-3"].forEach(function (partId) {
-      var target = document.getElementById(partId);
+    // The final section may be too short to reach the top of the viewport.
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+      return scheduleParts[scheduleParts.length - 1].id;
+    }
+
+    scheduleParts.forEach(function (part) {
+      var target = document.getElementById(part.id);
 
       if (target && target.getBoundingClientRect().top <= threshold) {
-        currentPart = partId;
+        currentPart = part.id;
       }
     });
 
