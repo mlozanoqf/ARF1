@@ -22,7 +22,9 @@ For the official rules on team size, team changes, expulsions, and team agreemen
 
 **Class sessions.** We discuss course topics, answer questions, review your progress, and occasionally work on short activities. I expect you to arrive on time and take an active part in the discussion. I recommend using your computer in class so you can open your development environment (IDE), consult the textbook in PDF format, or refer to your own work. Class time is limited, so we use other resources and activities to cover material we cannot explore in depth together.
 
-**Zoom sessions.** Use the class link on Blackboard. We often share a screen or work on an activity. You may keep your camera on or off unless I explicitly ask otherwise for a particular session or activity. Unless I tell you otherwise, I will record Zoom classes and make the recordings available to you. Keep in mind that any of us may experience interruptions to our internet connection.
+**Course Materials.** This section of Canvas contains the syllabus, readings, general course resources, and the Zoom link for class sessions.
+
+**Zoom sessions.** We often share a screen or work on an activity. You may keep your camera on or off unless I explicitly ask otherwise for a particular session or activity. Unless I tell you otherwise, I will record Zoom classes and make the recordings available to you. Keep in mind that any of us may experience interruptions to our internet connection.
 
 For attendance and tardiness rules, see [Attendance and tardiness policies](<course-policies.qmd#sec-tp>).
 
@@ -44,7 +46,7 @@ Please watch Prof. Fleisch's advice for both online and in-person classes:
 
 To arrange a meeting, email me at <tt>`<martin.lozano@udem.edu>`</tt>. This gives us a written record and gives me time to check my schedule. If the times I suggest do not work for you, let me know. I can suggest alternatives until we find a time that works for both of us. If you need more time, we can extend the meeting or schedule another one.
 
-**Zoom link for meetings:** [https://us02web.zoom.us/j/9209945512](https://us02web.zoom.us/j/9209945512). You or your team may ask me to record the meeting, and I can share the recording with you for future reference. For class sessions, use the separate link on Blackboard.
+**Zoom link for meetings:** [https://us02web.zoom.us/j/9209945512](https://us02web.zoom.us/j/9209945512). You or your team may ask me to record the meeting, and I can share the recording with you for future reference. For class sessions, use the separate link under **Course Materials** in Canvas.
 
 ## <span class="bi bi-laptop content-icon" aria-hidden="true"></span> Study tools and materials
 

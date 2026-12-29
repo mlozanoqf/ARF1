@@ -4,11 +4,13 @@ ARF1, Spring 2027. Monday & Thursday, 16:00.
 
 This calendar is under review. Additional activity details and deadlines will be added as they are confirmed.
 
+{{< include includes/generated/_spring-2027-local.md >}}
+
 **Reading categories.** Only items labeled **Required reading** are compulsory readings. All materials labeled **Supplementary** are optional.
 
-**Course activities.** A1 through A6 are completed and graded individually. See [Evaluation](evaluation.qmd#sec-evaluation) for how these marks count toward your final grade.
+**Course activities.** A1 through A6 are completed and graded individually. Find the instructions under **Individual Activities** in Canvas. See [Evaluation](evaluation.qmd#sec-evaluation) for how these marks count toward your final grade.
 
-**Mandatory coevaluation.** If you have teammates, you must complete a coevaluation for each partial exam, $E_1$ and $E_2$. Missing a deadline costs you 5 points on your individual mark for that exam. See [Team policies](course-policies.qmd#sec-gp).
+**Mandatory coevaluation.** If you have teammates, you must complete a coevaluation for each partial exam, $E_1$ and $E_2$. Use the links below or find them under **Exams** in Canvas. Missing a deadline costs you 5 points on your individual mark for that exam. See [Team policies](course-policies.qmd#sec-gp).
 
 ## <span class="bi bi-battery content-icon icon-muted" aria-hidden="true"></span> Part 1
 
@@ -190,4 +192,4 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Final exam, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Date and time to be announced.**
 
-- Graded. Answer all five questions individually in the Written component of $E_F$. Instructions will be available on Blackboard.
+- Graded. Answer all five questions individually in the Written component of $E_F$. Instructions will be available under **Exams** in Canvas.

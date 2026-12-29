@@ -100,3 +100,9 @@ $metadataHtml = @"
 
 New-Item -ItemType Directory -Path $outputDirectory -Force | Out-Null
 [System.IO.File]::WriteAllText($outputPath, $metadataHtml, $utf8NoBom)
+
+# Keep the temporary schedule reference local. Fresh checkouts render an empty include.
+$localSchedule = Join-Path $outputDirectory "_spring-2027-local.md"
+if (-not (Test-Path -LiteralPath $localSchedule)) {
+  [System.IO.File]::WriteAllText($localSchedule, "", $utf8NoBom)
+}

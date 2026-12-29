@@ -13,7 +13,7 @@ Your final grade combines two team partial exams (60%), individual activities (2
 
 Partial grades reported to the Registrar's Office may be administrative indicators while Oral component marks or coevaluations are pending. The calculation below determines your final grade.
 
-I may periodically post an Excel file with team marks on Blackboard. These are the marks before coevaluation and individual bonus points. Please contact me with any questions about your marks.
+Under **Exams** in Canvas, I may periodically update an Excel file showing your team's marks to date. These are team marks before coevaluation and individual bonus points, not your individual grades. Please contact me with any questions about your marks.
 
 **Minimum and maximum marks.** After all adjustments, deductions, and bonus points, the minimum mark for any exam or activity is zero. I use exam marks above 100 in the final-grade calculation, but grades reported to the Registrar's Office are capped at 100.
 
@@ -49,7 +49,7 @@ This section explains the final-grade calculation used in the course. Partial gr
 -->
 
 <!-- Previous reusable wording for syllabi where H1 is reported as a team mark:
-For transparency, I may periodically upload an Excel file to Blackboard with team-level marks during the semester. This file is intended as a reference for team marks, not as a complete record of each student's individual mark after bonus points and coevaluations. Students may contact me if they have questions about their marks or need clarification.
+For transparency, I may periodically upload an Excel file to Canvas with team-level marks during the semester. This file is intended as a reference for team marks, not as a complete record of each student's individual mark after bonus points and coevaluations. Students may contact me if they have questions about their marks or need clarification.
 -->
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:

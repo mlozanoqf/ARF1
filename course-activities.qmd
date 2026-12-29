@@ -8,7 +8,7 @@ The course includes graded activities, opportunities to earn bonus points, and o
 
 ## <span class="bi bi-check-circle content-icon" aria-hidden="true"></span> Graded activities
 
-**Individual activities.** These may include tests, problem-solving exercises, challenges, and other tasks. Complete each activity individually. Its instructions specify the format, permitted resources (including whether you may use AI), deadline, and grading criteria. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#sec-evaluation) for how missed activities affect your average.
+**Individual activities.** Go to **Individual Activities** in Canvas for tests, problem-solving exercises, challenges, and other individual tasks. Complete each activity on your own. Its instructions specify the format, permitted resources (including whether you may use AI), deadline, and grading criteria. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#sec-evaluation) for how missed activities affect your average.
 
 **Partial exams ($E_1$ and $E_2$).** Your team must answer all four questions in the Written component to qualify for the Oral defense. Prepare to explain all four answers, including any code, regardless of who prepared them.
 
@@ -52,9 +52,9 @@ If you take two courses with me, your team workbooks have different game names. 
 
 **Official submissions.** Every workbook has a folder named `submission`. By the deadline, make sure the final version of each document is in that folder in the correct workbook for the course and activity.
 
-**Exam instructions and DataLab.** I post the instructions for each Written component on Blackboard as a Jupyter notebook (`.ipynb`), normally 5 minutes before the exam starts. Download the notebook and upload it to your team workbook for a partial exam or your individual workbook for the final exam.
+**Exam instructions and DataLab.** Under **Exams** in Canvas, I post the instructions for each Written component as a Jupyter notebook (`.ipynb`), normally 5 minutes before the exam starts. Download the notebook and upload it to your team workbook for a partial exam or your individual workbook for the final exam. You will also find the instructions for the Oral defenses under **Exams**.
 
-**Mandatory coevaluation.** If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess each teammate's contribution after each partial exam. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Team policies](course-policies.qmd#sec-gp) for the penalty and what to do if the app fails.
+**Mandatory coevaluation.** If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess each teammate's contribution after each partial exam. In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Team policies](course-policies.qmd#sec-gp) for the penalty and what to do if the app fails.
 
 **Oral defense schedule.** For each partial exam, defenses take place over two 90-minute sessions or two blocks of a single three-hour class. Be ready from the start of the first session or block. A random draw determines when your team defends. A second draw determines which of the four answers you defend.
 
@@ -75,7 +75,7 @@ The team marks are calculated as explained in [Evaluation](evaluation.qmd#sec-ev
 -->
 
 <!-- Previous reusable wording for syllabi where H1 has coevaluation:
-**Activity files and coevaluation links.** Homework instructions will be available in Blackboard with sufficient advance notice as Jupyter Notebook (`.ipynb`) files. Each team must download the notebook and upload it to the correct team workspace in DataLab. Exam instructions are also distributed through Blackboard as Jupyter Notebook files; they normally become available 5 minutes before the scheduled start of the exam so teams can download the file, upload it to DataLab, and work in the correct team workspace during the exam period. After $E_1$ and $E_2$, a Google Forms link will appear in Blackboard for the corresponding coevaluation: one for $H_1$ and $E_1$, and one for $H_2$ and $E_2$. The coevaluation deadline depends on when the oral defenses for that partial exam are completed and will be stated in Blackboard or [Schedule](schedule.qmd#sec-schedule).
+**Activity files and coevaluation links.** Homework instructions will be available on Canvas with sufficient advance notice as Jupyter Notebook (`.ipynb`) files. Each team must download the notebook and upload it to the correct team workspace in DataLab. Exam instructions are also distributed through Canvas as Jupyter Notebook files; they normally become available 5 minutes before the scheduled start of the exam so teams can download the file, upload it to DataLab, and work in the correct team workspace during the exam period. After $E_1$ and $E_2$, a Google Forms link will appear on Canvas for the corresponding coevaluation: one for $H_1$ and $E_1$, and one for $H_2$ and $E_2$. The coevaluation deadline depends on when the oral defenses for that partial exam are completed and will be stated on Canvas or [Schedule](schedule.qmd#sec-schedule).
 -->
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
