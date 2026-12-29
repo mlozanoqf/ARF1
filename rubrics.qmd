@@ -10,28 +10,32 @@ Team marks for homework assignments and partial exams combine the Written and Or
 
 ## Oral component rubric
 
-The rubric evaluates how well the team understands and explains its submitted answer. I assess the opening explanation, individual responses to my questions, and how well members continue the explanation when I call on them. These determine the team's Oral component mark.
+The following rubric applies to the Oral component of both partial exams. Each criterion is worth a maximum of 25 points, for a total of 100 points. I assign one of the five scores shown below to each applicable criterion based on the team's demonstrated performance.
 
-I use the same rubric for a makeup defense. An incorrect answer is assessed under the rubric, not treated as a refusal to participate. See [Activity rules and consequences](course-policies.qmd#defense-absence) for the rules on absences and refusal to participate.
+::: {.oral-rubric}
+| Criterion | No evidence (0) | Weak (10) | Emerging (15) | Competent (20) | Strong (25) |
+|--------------------|-------------|--------------|----------------|-----------------|--------------------|
+| **1. Understanding** [(25 points)]{.criterion-weight} Does the team understand the problem and the underlying concepts? | Demonstrates no relevant understanding. | Identifies some elements but shows fundamental misconceptions. | Understands the basic ideas but leaves important gaps. | Demonstrates a sound understanding of the problem and relevant concepts, with minor gaps. | Demonstrates a thorough and accurate understanding of the problem and relevant concepts. |
+| **2. Methodology and code** [(25 points)]{.criterion-weight} Does the team understand how and why its approach works? | Cannot explain the method, procedure, or code. | Identifies isolated steps but cannot explain their purpose. | Describes the main steps but struggles to explain why they are necessary or how they work. | Explains the relevant steps, code, or methodological decisions with mostly correct reasoning. | Explains the approach in detail, justifies key decisions, and understands how changes would affect the analysis. |
+| **3. Interpretation** [(25 points)]{.criterion-weight} Does the team understand what its results mean? | Cannot interpret the results. | Provides substantially incorrect interpretations. | Provides a basic interpretation but overlooks important implications, errors, or limitations. | Interprets the results correctly and recognizes relevant errors or limitations. | Provides a precise and insightful interpretation, recognizes relevant limitations, and explains how to address any errors. |
+| **4. Communication and defense** [(25 points)]{.criterion-weight} Can the team explain its work clearly and respond to questions? | Provides no meaningful explanation or response. | Gives fragmented or confusing explanations that are difficult to follow. | Communicates the main ideas but struggles to organize the explanation or address questions directly. | Provides a clear, structured explanation and responds adequately to questions. | Communicates clearly, precisely, and professionally, responds directly to questions, and adapts the explanation when challenged. |
+:::
 
-A team can earn a strong Oral component mark by identifying mistakes in its complete Written component and explaining precise corrections. A strong written submission can still be followed by a low Oral component mark if the team cannot explain it clearly.
+**Scoring.** Each applicable criterion receives exactly 0, 10, 15, 20, or 25 points. Intermediate scores are not assigned.
+
+**Applicability of criteria.** If a criterion is not relevant to the selected question, it will be marked N/A and excluded from the calculation. The remaining applicable criteria will be weighted equally, and the Oral component mark will be expressed on a scale of 0 to 100. An N/A is not equivalent to zero.
+
+**Assessment of understanding.** The rubric evaluates demonstrated understanding rather than the correctness of the Written component alone. A team may earn an excellent Oral component mark by accurately identifying its mistakes in a complete Written component and explaining how to correct them. Conversely, a correct written answer does not guarantee a strong Oral component mark.
+
+I assess the team's opening explanation, individual responses to my questions, and how well members continue the explanation when I call on them. These determine the team's Oral component mark.
+
+I use the same rubric for a makeup defense. An incorrect answer is assessed under the rubric, not treated as a refusal to participate. See [Oral defenses](course-policies.qmd#defense-absence) for the rules on absences and refusal to participate.
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark:
 The same Oral component rubric applies to homework presentations and partial-exam defenses. It evaluates demonstrated understanding of the complete Written component version submitted by the team, not a separate presentation document or corrected version. The rubric produces an initial team Oral component mark, even if the team decides that only one or some members speak during the presentation or defense. A team may earn a strong Oral component mark even if the complete Written component contains mistakes, provided that the team identifies those mistakes and explains precise corrections or improvements. Conversely, a strong Written component does not guarantee a strong Oral component mark if the team cannot explain the work clearly.
 -->
 
 During the Oral component, I will display the submitted partial-exam answer on screen. Students explain the submitted work from that displayed version only and may not use written notes, scripts, prepared guides, AI tools, electronic assistance, or any other support material.
-
-**Applicability of criteria.** Not every criterion necessarily applies to every Oral component. When a criterion is not relevant because of the nature of the activity or selected question, it will be marked N/A and excluded from the calculation. The remaining applicable criteria will be weighted equally when calculating the Oral component mark. An N/A is not equivalent to zero.
-
-::: {.oral-rubric}
-| Criterion | No evidence or weak (0-10) | Emerging (11-17) | Competent (18-21) | Strong (22-25) |
-|---|---|---|---|---|
-| Understanding of the problem, objectives, or concepts (25 points) | Cannot explain the relevant problem, objectives, or concepts. | Shows limited or unclear understanding of the relevant elements. | Explains the relevant problem, objectives, or concepts with reasonable clarity. | Explains the relevant elements clearly, accurately, and thoughtfully. |
-| Methodology or implementation (25 points) | Cannot explain the relevant method, code, or implementation. | Describes steps but struggles to explain their purpose or effect. | Explains how the relevant steps work and why they are appropriate, with mostly correct reasoning. | Explains the relevant method or code precisely, justifies key decisions, and explains how the results were checked or how changing a decision would affect them. |
-| Results, interpretation, or limitations (25 points) | Cannot explain or interpret the relevant results, conclusions, or limitations. | Gives a superficial or partially incorrect account of the relevant elements. | Explains or interprets the relevant results, conclusions, or limitations with reasonable clarity. | Interprets the relevant elements clearly and precisely, including mistakes or possible improvements when applicable. |
-| Communication, clarity, and defense (25 points) | Presentation is disorganized, unclear, or read without understanding. | Communication is hesitant, incomplete, or difficult to follow. | Presentation is clear enough, structured, and mostly coherent. | Presentation is clear, fluent, professional, and responsive to questions. |
-:::
 
 ## Common instruction verbs
 

@@ -10,34 +10,34 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Course activities.** A1 through A6 are completed and graded individually. Find the instructions under **Individual Activities** in Canvas. Save your work in the [`Submissions` folder](course-policies.qmd#datalab-submission) of your individual DataLab workbook. See [Evaluation](evaluation.qmd#individual-activities-20) for how these marks count toward your final grade.
 
-**Mandatory coevaluation.** If you have teammates, you must complete a coevaluation for each partial exam, $E_1$ and $E_2$. Use the links below or find them under **Exams** in Canvas. Missing a deadline costs you 5 points on your individual mark for that exam. See [Team policies](course-policies.qmd#mandatory-coevaluation).
+**Mandatory coevaluation.** If you have teammates, you must complete a coevaluation for each partial exam, $E_1$ and $E_2$. Use the links below or find them under **Exams** in Canvas. Missing a deadline costs you 5 points on your individual mark for that exam. See [Coevaluation](course-policies.qmd#coevaluation).
 
 ## <span class="bi bi-battery content-icon icon-muted" aria-hidden="true"></span> Part 1
 
 **Session 1. <span class="bi bi-people content-icon" aria-hidden="true"></span> Monday, January 11 · Class**
 
 - Activity. Read the course syllabus (this document).
-- Activity. Welcome and introduction to the course.
+- Activity. [Welcome](welcome.qmd) and introduction to the course.
 - Activity. Set up your free DataCamp account. Invitations have been sent to your UDEM student email.
-- Activity. Form your team of one to four students.
+- Activity. [Form your team](course-policies.qmd#sec-gp) of one to four students.
 - Bonus points. Class challenge. Everyone earns +5 points on their individual $E_1$ mark only if every student in the class has subscribed to the [Ah, ya entendí YouTube channel](https://www.youtube.com/@ahyaentendi) by the end of this session. We will check together in class. If the class does not meet the goal, no one earns the bonus and no one loses points.
 - Optional. If you already have a Substack account, you may subscribe to [Ah, ya entendí on Substack](https://ahyaentendi.substack.com/). This is not required. If you do not already have a Substack account, do not create one for this activity.
 
 **Session 2. Thursday, January 14 · Class**
 
 - Activity. Read the course syllabus (this document).
-- Activity. How DataCamp, DataLab, and RStudio work.
+- Activity. How [DataCamp, DataLab, and RStudio](tools-data-science.qmd#course-software) work.
 
 **Session 3. Monday, January 18 · Class**
 
 - Topic 1/3: Credit scoring models.
 - Required reading. @lozanoARF, chapter 1: *Logistic credit scoring* (1/3).
 - Supplementary reading. @HullRM5, chapter 1: *Introduction*.
-- [Required.]{#policies-form} Accept the course policies by completing this [form](https://forms.gle/mHGKXoXmbb1m9HYB9) using your UDEM email account. If you do not complete the form by the end of Friday, January 22, 5 points will be deducted from your individual $E_1$ mark.
+- [Required.]{#policies-form} Accept the [course policies](course-policies.qmd#policy-acceptance) by completing this [form](https://forms.gle/mHGKXoXmbb1m9HYB9) using your UDEM email account. If you do not complete the form by the end of Friday, January 22, 5 points will be deducted from your individual $E_1$ mark.
 
 **Session 4. Thursday, January 21 · Activity**
 
-- Activity. A1.
+- [Individual activity](course-activities.qmd#individual-activities). A1.
 
 **Session 5. Monday, January 25 · Class**
 
@@ -47,7 +47,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 6. Thursday, January 28 · Activity**
 
-- Activity. A2.
+- [Individual activity](course-activities.qmd#individual-activities). A2.
 
 **Holiday. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, February 1.**
 
@@ -72,15 +72,16 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 10. Monday, February 15 · Exam**
 
-- Graded. Complete the Written component of $E_1$ remotely during the scheduled class period. Your team must answer all four questions.
+- Graded. Complete the [Written component](course-activities.qmd#sec-am) of $E_1$ remotely during the scheduled class period. Your team must [answer all four questions](course-policies.qmd#oral-eligibility).
 
 **Session 11. Thursday, February 18 · Exam**
 
-- Graded. Team Oral defenses for $E_1$: first of two defense sessions.
+- Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_1$: first of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
 
 **Session 12. Monday, February 22 · Exam**
 
-- Graded. Team Oral defenses for $E_1$: second of two defense sessions.
+- Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_1$: second of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
+- *Reminder: If you have teammates, your $E_1$ coevaluation is due [at the end of the next class](#coevaluation-e1).*
 
 ## <span class="bi bi-battery-half content-icon icon-red" aria-hidden="true"></span> Part 2
 
@@ -88,8 +89,8 @@ This calendar is under review. Additional activity details and deadlines will be
 
 - Topic 2/3: Structural credit risk and market pricing.
 - Required reading. @lozanoARF, chapter 3: *The Merton model* (1/2).
-- Graded. Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_1$. Deadline: Thursday, February 25, at the end of class (17:30).
-- Bonus points. The wheel of fortune 1/3. Points from this in-class draw apply to $E_1$.
+- [Graded.]{#coevaluation-e1} Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_1$. Deadline: Thursday, February 25, at the end of class (17:30). [Coevaluation rules](course-policies.qmd#coevaluation).
+- Bonus points. [The wheel of fortune](course-activities.qmd#wheel-of-fortune) 1/3. Points from this in-class draw apply to $E_1$.
 
 **Session 14. Monday, March 1 · Class**
 
@@ -105,7 +106,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 16. Monday, March 8 · Activity**
 
-- Activity. A3.
+- [Individual activity](course-activities.qmd#individual-activities). A3.
 
 **Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11 · Class via Zoom**
 
@@ -117,7 +118,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 18. Thursday, March 18 · Activity**
 
-- Activity. A4.
+- [Individual activity](course-activities.qmd#individual-activities). A4.
 
 **Holy Week break. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, March 22.**
 
@@ -125,15 +126,16 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 19. Monday, March 29 · Exam**
 
-- Graded. Complete the Written component of $E_2$ remotely during the scheduled class period. Your team must answer all four questions.
+- Graded. Complete the [Written component](course-activities.qmd#sec-am) of $E_2$ remotely during the scheduled class period. Your team must [answer all four questions](course-policies.qmd#oral-eligibility).
 
 **Session 20. Thursday, April 1 · Exam**
 
-- Graded. Team Oral defenses for $E_2$: first of two defense sessions.
+- Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_2$: first of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
 
 **Session 21. Monday, April 5 · Exam**
 
-- Graded. Team Oral defenses for $E_2$: second of two defense sessions.
+- Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_2$: second of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
+- *Reminder: If you have teammates, your $E_2$ coevaluation is due [at the end of the next class](#coevaluation-e2).*
 
 ## <span class="bi bi-battery-half content-icon icon-orange" aria-hidden="true"></span> Part 3
 
@@ -141,12 +143,12 @@ This calendar is under review. Additional activity details and deadlines will be
 
 - Topic 3/3: Portfolio and climate credit risk.
 - Required reading. @lozanoARF, chapter 5: *The Gaussian copula model for portfolio credit risk* (1/3).
-- Graded. Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_2$. Deadline: Thursday, April 8, at the end of class (17:30).
-- Bonus points. The wheel of fortune 2/3. Points from this in-class draw apply to $E_2$.
+- [Graded.]{#coevaluation-e2} Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_2$. Deadline: Thursday, April 8, at the end of class (17:30). [Coevaluation rules](course-policies.qmd#coevaluation).
+- Bonus points. [The wheel of fortune](course-activities.qmd#wheel-of-fortune) 2/3. Points from this in-class draw apply to $E_2$.
 
 **Session 23. Monday, April 12 · Activity**
 
-- Activity. A5.
+- [Individual activity](course-activities.qmd#individual-activities). A5.
 
 **Session 24. Thursday, April 15 · Class**
 
@@ -169,7 +171,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 27. Monday, April 26 · Activity**
 
-- Activity. A6.
+- [Individual activity](course-activities.qmd#individual-activities). A6.
 
 **Session 28. Thursday, April 29 · Class**
 
@@ -180,16 +182,16 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 29. Monday, May 3 · Class**
 
 - Required reading. @lozanoARF, chapter 6: *Climate Credit Risk* (3/3).
-- Bonus points. **Data Analyst Certification.** Complete this DataCamp certification before 10:00 a.m. to earn +10 points on your individual $E_F$ mark. DataCamp also offers a **Data Analyst Associate** certification, but that version does not satisfy this activity. It is not necessary to send evidence because DataCamp automatically records whether the required certification was completed on time.
+- Bonus points. **Data Analyst Certification.** Complete this [DataCamp certification](course-activities.qmd#datacamp-certifications) before 10:00 a.m. to earn +10 points on your individual $E_F$ mark. DataCamp also offers a **Data Analyst Associate** certification, but that version does not satisfy this activity. It is not necessary to send evidence because DataCamp automatically records whether the required certification was completed on time.
 
 **Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6 · Class via Zoom**
 
 - Activity. $E_F$ review.
-- Bonus points. The wheel of fortune 3/3. Points from this farewell draw apply to the upcoming final exam, $E_F$.
+- Bonus points. [The wheel of fortune](course-activities.qmd#wheel-of-fortune) 3/3. Points from this farewell draw apply to the upcoming final exam, $E_F$.
 - Farewell <span class="bi bi-heart-fill content-icon icon-red" aria-hidden="true"></span>.
 
 ## <span id="the-end" class="bi bi-battery-full content-icon icon-green" aria-hidden="true"></span> Final exam {#final-exam}
 
 **Remote. Date and time to be announced.**
 
-- Graded. Answer all five questions individually in the Written component of $E_F$. Instructions will be available under **Exams** in Canvas.
+- Graded. Answer [all five questions](course-policies.qmd#required-questions) individually in the [Written component](course-activities.qmd#exam-instructions) of $E_F$. Instructions will be available under **Exams** in Canvas.

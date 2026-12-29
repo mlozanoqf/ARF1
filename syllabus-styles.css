@@ -56,15 +56,51 @@ body.quarto-light {
 }
 
 .oral-rubric {
-  overflow-x: auto;
+  container-type: inline-size;
 }
 
 .oral-rubric table {
+  line-height: 1.4;
   overflow-wrap: anywhere;
 }
 
-/* Keep every performance level with its criterion on small screens. */
-@media (max-width: 767px) {
+.oral-rubric .criterion-weight {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--syllabus-muted);
+  font-size: 0.92em;
+}
+
+@container (min-width: 56rem) {
+  .oral-rubric table {
+    font-size: 0.92rem;
+    table-layout: fixed;
+  }
+
+  .oral-rubric th,
+  .oral-rubric td {
+    padding-inline: 0.4rem;
+  }
+
+  .oral-rubric th {
+    position: sticky;
+    top: 2.9rem;
+    background: var(--syllabus-soft-surface);
+    vertical-align: bottom;
+  }
+
+  .oral-rubric td {
+    vertical-align: top;
+    padding-block: 0.85rem;
+  }
+
+  .oral-rubric td:first-child {
+    background: var(--syllabus-soft-surface);
+  }
+}
+
+/* Use the available reading width, which also depends on the sidebar. */
+@container (width < 56rem) {
   .oral-rubric .has-levels,
   .oral-rubric .has-levels tbody,
   .oral-rubric .has-levels tr,
@@ -73,8 +109,7 @@ body.quarto-light {
     width: 100%;
   }
 
-  .oral-rubric .has-levels thead,
-  .evaluation-summary-table thead {
+  .oral-rubric .has-levels thead {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -85,7 +120,17 @@ body.quarto-light {
   .oral-rubric .has-levels td:first-child {
     background: var(--syllabus-soft-surface);
     border-left: 3px solid var(--syllabus-accent);
-    font-weight: 700;
+    padding: 0.75rem;
+  }
+
+  .oral-rubric .criterion-weight {
+    display: inline;
+  }
+
+  .oral-rubric .criterion-weight::after {
+    content: "";
+    display: block;
+    margin-bottom: 0.25rem;
   }
 
   .oral-rubric .has-levels td[data-level]::before {
@@ -93,6 +138,16 @@ body.quarto-light {
     display: block;
     color: var(--syllabus-muted);
     font-weight: 700;
+  }
+}
+
+@media (max-width: 767px) {
+  .evaluation-summary-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 
   .evaluation-summary-table table,
@@ -331,6 +386,20 @@ body:has(.homepage-contact) #quarto-header .quarto-page-breadcrumbs {
 
 .page-section-link-h3 {
   padding-left: 1.75rem;
+}
+
+/* Distinguish the policy topics from the individual rules beneath them. */
+main:has(.policy-link) .page-section-link {
+  color: var(--bs-body-color);
+}
+
+main:has(.policy-link) .page-section-link-h2 {
+  font-weight: 700;
+}
+
+main:has(.policy-link) .page-section-link:is(:hover, :focus) {
+  background: var(--syllabus-accent-soft);
+  color: var(--syllabus-active-link);
 }
 
 .video-embed {

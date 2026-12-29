@@ -3,9 +3,11 @@
 {{< include includes/contact-links.html >}}
 
 ::: {.home-panel}
-This syllabus is your official guide to the course, from the first day through the final exam. It describes the course objectives, learning outcomes, rules, grading method, activities, and schedule. It also includes recommendations, resources, and references to help you plan your work.
+This syllabus is your official guide to the course, from the first day through the final exam. Start with [Overview](course-overview.qmd) for the course objectives and learning outcomes. Then check [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for upcoming classes, readings, and deadlines. Only readings marked **Required reading** are compulsory.
 
-All students must follow the rules, requirements, and procedures in this syllabus, whether or not they have read it in full. Only readings marked **Required reading** in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) are compulsory.
+See [Activities](course-activities.qmd#sec-activities) for what you will do individually and as a team, and [Evaluation](evaluation.qmd#sec-evaluation) for how I calculate your grade. This syllabus also includes recommendations, resources, and references to help you plan your work.
+
+All students must follow the rules, requirements, and procedures in this syllabus, whether or not they have read it in full. You can find the official rules in [Policies](course-policies.qmd#sec-policies).
 
 Please read the syllabus carefully and return to it regularly so you know what to expect throughout the semester. In my experience, reading the syllabus is positively correlated with students' performance.
 :::
