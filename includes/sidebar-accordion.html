@@ -39,41 +39,24 @@ function initSidebarAccordion() {
     }
 
     var sectionId = "quarto-sidebar-section-schedule";
-    var sectionTrigger = document.createElement("a");
-    sectionTrigger.className = "sidebar-item-text sidebar-link text-start collapsed";
-    sectionTrigger.setAttribute("data-bs-toggle", "collapse");
-    sectionTrigger.setAttribute("data-bs-target", "#" + sectionId);
-    sectionTrigger.setAttribute("role", "navigation");
-    sectionTrigger.setAttribute("aria-expanded", "false");
-
-    var triggerText = document.createElement("span");
-    triggerText.className = "menu-text";
-    triggerText.textContent = scheduleLink.textContent.trim();
-    sectionTrigger.appendChild(triggerText);
+    scheduleLink.classList.remove("active");
+    scheduleLink.removeAttribute("aria-current");
 
     var toggle = document.createElement("a");
     toggle.className = "sidebar-item-toggle text-start collapsed";
     toggle.setAttribute("data-bs-toggle", "collapse");
     toggle.setAttribute("data-bs-target", "#" + sectionId);
-    toggle.setAttribute("role", "navigation");
     toggle.setAttribute("aria-expanded", "false");
-    toggle.setAttribute("aria-label", "Toggle section");
 
     var toggleIcon = document.createElement("i");
     toggleIcon.className = "bi bi-chevron-right ms-2";
     toggle.appendChild(toggleIcon);
 
-    while (container.firstChild) {
-      container.removeChild(container.firstChild);
-    }
-
-    container.appendChild(sectionTrigger);
     container.appendChild(toggle);
 
     var section = document.createElement("ul");
     section.id = sectionId;
     section.className = "collapse list-unstyled sidebar-section depth1";
-    section.setAttribute("data-schedule-section", "true");
 
     scheduleParts.forEach(function (part) {
       var item = document.createElement("li");
@@ -148,6 +131,37 @@ function initSidebarAccordion() {
 
   if (sections.length === 0) {
     return;
+  }
+
+  function configureSectionHeader(section) {
+    var header = section.previousElementSibling;
+    var title = header.querySelector("a.sidebar-link");
+    var toggle = header.querySelector(".sidebar-item-toggle");
+    var firstChapter = section.querySelector("a.sidebar-link[href]");
+
+    // Quarto normally makes both the title and the chevron collapse controls.
+    // Keep the original Schedule link; other titles open their first chapter.
+    if (title && firstChapter && !title.hasAttribute("href")) {
+      title.setAttribute("href", firstChapter.getAttribute("href"));
+      title.removeAttribute("data-bs-toggle");
+      title.removeAttribute("data-bs-target");
+      title.removeAttribute("aria-expanded");
+      title.removeAttribute("role");
+      title.classList.remove("collapsed");
+    }
+
+    if (toggle && title) {
+      toggle.setAttribute("role", "button");
+      toggle.setAttribute("tabindex", "0");
+      toggle.setAttribute("aria-controls", section.id);
+      toggle.setAttribute("aria-label", "Toggle " + title.textContent.trim());
+      toggle.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          toggle.click();
+        }
+      });
+    }
   }
 
   function syncTriggers(section, isOpen) {
@@ -239,29 +253,29 @@ function initSidebarAccordion() {
   function markCurrentSection() {
     var currentPage = pageNameFromUrl(window.location.href);
 
-    sections.forEach(function (section) {
-      var sectionItem = section.closest("li.sidebar-item-section");
-      var isCurrent = Array.prototype.slice.call(section.querySelectorAll("a.sidebar-link[href]")).some(function (link) {
+    var currentSection = sections.find(function (section) {
+      return Array.prototype.slice.call(section.querySelectorAll("a.sidebar-link[href]")).some(function (link) {
         return pageNameFromUrl(link.getAttribute("href")) === currentPage;
       });
+    });
 
-      if (sectionItem) {
-        sectionItem.classList.toggle("sidebar-section-current", isCurrent);
-      }
-
-      if (isCurrent && section.getAttribute("data-schedule-section") === "true") {
-        section.classList.add("show");
-        syncTriggers(section, true);
-      }
+    setCurrentSection(currentSection);
+    sections.forEach(function (section) {
+      var isCurrent = section === currentSection;
+      section.classList.toggle("show", isCurrent);
+      syncTriggers(section, isCurrent);
     });
   }
 
+  sections.forEach(configureSectionHeader);
   markCurrentSection();
   syncActiveSchedulePart();
-  window.addEventListener("pageshow", markCurrentSection);
-  window.addEventListener("load", markCurrentSection);
-  window.setTimeout(markCurrentSection, 250);
-  window.setTimeout(markCurrentSection, 1000);
+  window.addEventListener("pageshow", function (event) {
+    if (event.persisted) {
+      markCurrentSection();
+    }
+    syncActiveSchedulePart();
+  });
   window.addEventListener("hashchange", syncActiveSchedulePart);
 
   var scheduleScrollFrame = null;
@@ -276,28 +290,6 @@ function initSidebarAccordion() {
       syncActiveSchedulePart();
     });
   }, { passive: true });
-
-  sidebar.querySelectorAll("[data-bs-target]").forEach(function (trigger) {
-    var target = trigger.getAttribute("data-bs-target");
-
-    if (!target || target.indexOf("#quarto-sidebar-section-") !== 0) {
-      return;
-    }
-
-    var section = sidebar.querySelector(target);
-
-    if (!section) {
-      return;
-    }
-
-    trigger.addEventListener("click", function () {
-      setCurrentSection(section);
-
-      if (!section.classList.contains("show")) {
-        closeOtherSections(section);
-      }
-    });
-  });
 
   sections.forEach(function (section) {
     section.addEventListener("show.bs.collapse", function () {
