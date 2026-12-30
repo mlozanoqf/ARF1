@@ -21,8 +21,8 @@ Under **Exams** in Canvas, I may periodically update an Excel file showing your 
 
 Both partial exams, $E_1$ and $E_2$, are completed in teams. You can [estimate your individual mark](#exam-calculator) using the steps below:
 
-1. **Starting mark.** Each partial exam combines 20% from the Written component and 80% from the Oral component. The team normally shares both marks. If you miss the defense without an officially excused reason or refuse to participate, your Oral component is zero. If the university excuses your absence, I use your makeup defense mark instead. Neither case changes the team's Written component mark or your teammates' marks.
-1. **Ratings received.** Your coevaluation score $C$ is the average of the ratings your teammates give you for your contribution to that partial exam. A zero counts in the average. A missing rating does not.
+1. **Starting mark.** Each partial exam combines 20% from the Written component and 80% from the Oral component. The team normally shares both marks. A zero on the Written component does not prevent your team from earning up to 100 on the [Oral component](rubrics.qmd#oral-component-rubric). If you miss the defense without an officially excused reason or refuse to participate, your Oral component is zero. If the university excuses your absence, I use your makeup defense mark instead. Neither case changes the team's Written component mark or your teammates' marks.
+1. **Ratings received.** Your coevaluation score $C$ is the average of the ratings your teammates give you for your [contribution to that partial exam](course-policies.qmd#coevaluation-guide). A zero counts in the average. A missing rating does not.
 
     If your score is below your starting mark $G$, I deduct a percentage of the difference. That percentage is 100 minus your score. For example, a score of 80 means I deduct 20% of the difference, not 20% of your starting mark. The lower your score, the larger the deduction.
 
@@ -57,7 +57,7 @@ If there is no later activity, I use the mark from the most recent individual ac
 
 ## Final exam (20%)
 
-The final exam $E_F$ is completed individually and consists of a Written component only. The exam mark includes any applicable individual bonus points. Coevaluation applies only to the partial exams.
+The final exam $E_F$ is cumulative. It covers all three parts of the course and consists of an individual Written component only. The exam mark includes any applicable individual bonus points. Coevaluation applies only to the partial exams.
 
 ## Final grade {#final-grade}
 

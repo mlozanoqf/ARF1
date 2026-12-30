@@ -4,17 +4,20 @@ document.addEventListener("DOMContentLoaded", function () {
     link.setAttribute("href", "./index.html");
   });
 
-  // Repeat the actual column headings beside each score on narrow screens.
-  document.querySelectorAll(".oral-rubric table").forEach(function (table) {
-    var headings = table.querySelectorAll("thead th");
-    table.querySelectorAll("tbody tr").forEach(function (row) {
-      Array.from(row.cells).forEach(function (cell, index) {
-        if (index && headings[index]) {
-          cell.dataset.level = headings[index].textContent.trim();
-        }
+  // Quarto's tab links have no href. Bootstrap removes tabindex on activation.
+  document.querySelectorAll('.oral-rubric [role="tablist"]').forEach(function (list) {
+    list.setAttribute("aria-label", "Oral defense criteria");
+    function updateTabs() {
+      list.querySelectorAll('[role="tab"]').forEach(function (tab) {
+        tab.tabIndex = tab.classList.contains("active") ? 0 : -1;
+        tab.removeAttribute("aria-current");
       });
+    }
+    list.addEventListener("shown.bs.tab", function (event) {
+      updateTabs();
+      event.target.focus({ preventScroll: true });
     });
-    table.classList.add("has-levels");
+    updateTabs();
   });
 });
 </script>

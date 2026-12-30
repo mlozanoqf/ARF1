@@ -72,7 +72,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 10. Monday, February 15 · Exam**
 
-- Graded. Complete the [Written component](course-activities.qmd#sec-am) of $E_1$ remotely during the scheduled class period. Your team must [answer all four questions](course-policies.qmd#oral-eligibility).
+- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ remotely during the scheduled class period. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
 
 **Session 11. Thursday, February 18 · Exam**
 
@@ -126,7 +126,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 19. Monday, March 29 · Exam**
 
-- Graded. Complete the [Written component](course-activities.qmd#sec-am) of $E_2$ remotely during the scheduled class period. Your team must [answer all four questions](course-policies.qmd#oral-eligibility).
+- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ remotely during the scheduled class period. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
 
 **Session 20. Thursday, April 1 · Exam**
 
@@ -194,4 +194,4 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Remote. Date and time to be announced.**
 
-- Graded. Answer [all five questions](course-policies.qmd#required-questions) individually in the [Written component](course-activities.qmd#exam-instructions) of $E_F$. Instructions will be available under **Exams** in Canvas.
+- Graded. $E_F$ is cumulative, individual, and [written only](course-activities.qmd#exam-instructions). It covers all three parts of the course. Instructions will be available under **Exams** in Canvas.

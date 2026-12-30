@@ -264,85 +264,118 @@ body.quarto-light {
   container-type: inline-size;
 }
 
+.oral-rubric .nav-tabs {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.25rem;
+  border: 0;
+}
+
+.oral-rubric .nav-tabs .nav-link {
+  display: grid;
+  place-items: center;
+  padding: 0.5rem 0.3rem;
+  margin: 0;
+  height: 100%;
+  min-height: 2.8rem;
+  color: var(--syllabus-link);
+  border: 0;
+  border-bottom: 3px solid var(--syllabus-rule);
+  border-radius: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.oral-rubric .nav-tabs .nav-link:hover {
+  background: var(--syllabus-soft-surface);
+}
+
+.oral-rubric .nav-tabs .nav-link.active {
+  background: var(--syllabus-accent-soft);
+  border-color: var(--syllabus-accent);
+}
+
+.oral-rubric .nav-link:focus-visible {
+  outline: 2px solid var(--syllabus-link);
+  outline-offset: -2px;
+}
+
+.oral-rubric .tab-content {
+  border: 0;
+  padding: 0.95rem 0 0;
+}
+
+.oral-rubric .tab-pane > p {
+  margin-bottom: 0.75rem;
+}
+
 .oral-rubric table {
+  table-layout: fixed;
+  width: 100%;
   line-height: 1.4;
+  font-size: 0.94rem;
   overflow-wrap: anywhere;
 }
 
-.oral-rubric .criterion-weight {
-  display: block;
-  margin-bottom: 0.4rem;
-  color: var(--syllabus-muted);
-  font-size: 0.92em;
+.oral-rubric colgroup {
+  display: none;
 }
 
-@container (min-width: 56rem) {
-  .oral-rubric table {
-    font-size: 0.92rem;
-    table-layout: fixed;
+.oral-rubric th,
+.oral-rubric td {
+  padding: 0.65rem 0.6rem;
+  vertical-align: top;
+  border-color: var(--syllabus-rule);
+}
+
+.oral-rubric th {
+  background: var(--syllabus-soft-surface);
+  font-size: 0.88rem;
+}
+
+.oral-rubric th:first-child {
+  width: 28%;
+}
+
+.oral-rubric .rubric-points {
+  display: inline-block;
+  min-width: 1.8rem;
+  color: var(--syllabus-link);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@container (max-width: 40rem) {
+  .oral-rubric .nav-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .oral-rubric th,
   .oral-rubric td {
-    padding-inline: 0.4rem;
+    padding-inline: 0.3rem;
   }
 
-  .oral-rubric th {
-    position: sticky;
-    top: 2.9rem;
-    background: var(--syllabus-soft-surface);
-    vertical-align: bottom;
+  .oral-rubric th:first-child {
+    width: 35%;
   }
 
-  .oral-rubric td {
-    vertical-align: top;
-    padding-block: 0.85rem;
-  }
-
-  .oral-rubric td:first-child {
-    background: var(--syllabus-soft-surface);
+  .oral-rubric .rubric-points {
+    display: block;
   }
 }
 
-/* Use the available reading width, which also depends on the sidebar. */
-@container (width < 56rem) {
-  .oral-rubric .has-levels,
-  .oral-rubric .has-levels tbody,
-  .oral-rubric .has-levels tr,
-  .oral-rubric .has-levels td {
+@media print {
+  .oral-rubric .nav-tabs {
+    display: none !important;
+  }
+
+  .oral-rubric .tab-content > .tab-pane {
     display: block;
-    width: 100%;
-  }
-
-  .oral-rubric .has-levels thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-  }
-
-  .oral-rubric .has-levels td:first-child {
-    background: var(--syllabus-soft-surface);
-    border-left: 3px solid var(--syllabus-accent);
-    padding: 0.75rem;
-  }
-
-  .oral-rubric .criterion-weight {
-    display: inline;
-  }
-
-  .oral-rubric .criterion-weight::after {
-    content: "";
-    display: block;
-    margin-bottom: 0.25rem;
-  }
-
-  .oral-rubric .has-levels td[data-level]::before {
-    content: attr(data-level);
-    display: block;
-    color: var(--syllabus-muted);
-    font-weight: 700;
+    opacity: 1;
+    break-inside: avoid;
   }
 }
 

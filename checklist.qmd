@@ -6,25 +6,34 @@ Use this checklist throughout the semester to give yourself the best chance of d
 
 1. [**Read the syllabus carefully.**]{#read-syllabus} Know the course requirements and complete the readings marked **Required reading** in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). Not reading the syllabus is not an acceptable excuse for missing deadlines, requirements, or policies. Quoting Yoda <span class="bi bi-stars content-icon" aria-hidden="true"></span>: *read the syllabus you must.*
 2. **Accept the course policies.** Complete the [form in Schedule](schedule-spring-2027.qmd#policies-form) using your UDEM email account. Missing this deadline costs you 5 points on $E_1$.
-3. **Understand the evaluation method.** Check how [missed individual activities](evaluation.qmd#individual-activities-20) affect your average. The higher partial-exam mark carries more weight in the partial-exam block, and the Oral component carries 80% of each partial exam. The written final exam is individual. See [Evaluation](evaluation.qmd#sec-evaluation).
+3. **Check your DataLab workbooks.** Find the `Submissions` folder in [both workbooks](course-activities.qmd#datalab-workbooks). Use your individual workbook for individual activities and the final exam, and your team workbook for both partial exams.
+4. **Understand the evaluation method.** The Oral component counts for 80% of each partial exam. The higher partial-exam mark carries more weight. Check how [missed individual activities](evaluation.qmd#individual-activities-20) affect your average.
 
 ## Weekly study habits
 
-4. **Maintain academic quality standards.** Course sessions and activities are planned in advance. Read, prepare, and make steady progress every week. Strong performance usually comes from starting early, keeping good notes, and revising your work carefully.
-5. **Check your understanding.** Use course materials, DataCamp, documentation, AI tools, and office hours to learn and practice. Before you consider your work complete, ask yourself: Can I explain what the code does, why each step matters, and how I checked the results without relying on an assistant's explanation?
-6. **Recover from mistakes.** If you do poorly on an activity, do not stop at the first failed attempt. Review your notes, feedback, and solutions discussed in class. Redo the activity on your own, identify what you missed, and then contact me if you need clarification.
+5. **Maintain academic quality standards.** Course sessions and activities are planned in advance. Read, prepare, and make steady progress every week. Strong performance usually comes from starting early, keeping good notes, and revising your work carefully.
+6. **Check your understanding.** Use course materials, DataCamp, documentation, AI tools, and office hours to learn and practice. Before you consider your work complete, ask yourself: Can I explain what the code does, why each step matters, and how I checked the results without relying on an assistant's explanation?
+7. **Verify each submission.** Check the instructions in Canvas, then open the files in the correct [DataLab folder](course-policies.qmd#datalab-submission) before the deadline. Confirm that the final version and all required evidence are there.
+8. **Recover from mistakes.** If you do poorly on an activity, do not stop at the first failed attempt. Review your notes, feedback, and solutions discussed in class. Redo the activity on your own, identify what you missed, and then contact me if you need clarification.
 
 ## Partial exams
 
-7. **Prepare as a team.** Contribute to your team's partial exams and practice [explaining all four answers](course-policies.qmd#oral-defenses), not just the parts you worked on. Be ready to take over from a teammate at any point. Keep internal agreements and contribution records when they may matter later.
-8. **Complete both coevaluations.** If you have teammates, assess their contributions after each partial exam. Check the deadlines for [$E_1$](schedule-spring-2027.qmd#coevaluation-e1) and [$E_2$](schedule-spring-2027.qmd#coevaluation-e2) in Schedule. Missing a deadline costs you 5 points on that partial exam. If the app fails, [contact me before the deadline](course-policies.qmd#coevaluation-app-failure).
+9. **Prepare as a team.** Contribute to your team's partial exams. Keep internal agreements and contribution records when they may matter later.
+10. **Practice the [Oral defense](course-policies.qmd#oral-defenses).** Review the [rubric](rubrics.qmd#oral-component-rubric). Practice explaining all four questions without notes or other aids, including any your team left blank. Be ready to take over from a teammate at any point.
+11. **Complete both coevaluations.** If you have teammates, use the [contribution guide](course-policies.qmd#coevaluation-guide) after each partial exam. Check the deadlines for [$E_1$](schedule-spring-2027.qmd#coevaluation-e1) and [$E_2$](schedule-spring-2027.qmd#coevaluation-e2) in Schedule. Missing a deadline costs you 5 points on that partial exam. If the app fails, [contact me before the deadline](course-policies.qmd#coevaluation-app-failure).
+12. **Check your individual mark.** Use the [partial exam calculator](evaluation.qmd#exam-calculator) to see how the ratings you receive, deductions, and bonus points affect your mark. Leave the coevaluation field blank only if you received no ratings. A zero is a rating.
+
+## Final exam and course grade
+
+13. **Review all three parts of the course.** The [final exam](schedule-spring-2027.qmd#final-exam) is cumulative, individual, and written only.
+14. **Estimate your final grade.** Enter your individual exam marks and your individual activities average in the [final grade calculator](evaluation.qmd#final-grade). Use your adjusted exam marks, even if they exceed 100. Do not add bonus points a second time.
 
 ## Help and well-being
 
-9. **Ask for help early.** If you are confused, stuck, or unsure how to improve, contact me before the problem grows. If my reply to an email or another request takes longer than expected, please send me a follow-up email.
-10. **Take care of your well-being.** This course can be challenging, and frustration is normal. Your mental and emotional well-being matters. If you are struggling, reach out early to me, university support services, or both. At the same time, course policies and deadlines apply equally to everyone and cannot be adjusted case by case.
-11. **Stay in touch.** If you would like to share a concern, ask a question, or clarify a situation, email me at <martin.lozano@udem.edu>.
-12. **Return to [item 1](#read-syllabus).** Seriously: read the syllabus carefully and return to it during the semester.
+15. **Ask for help early.** If you are confused, stuck, or unsure how to improve, contact me before the problem grows. If my reply to an email or another request takes longer than expected, please send me a follow-up email.
+16. **Take care of your well-being.** This course can be challenging, and frustration is normal. Your mental and emotional well-being matters. If you are struggling, reach out early to me, university support services, or both. At the same time, course policies and deadlines apply equally to everyone and cannot be adjusted case by case.
+17. **Stay in touch.** If you would like to share a concern, ask a question, or clarify a situation, email me at <martin.lozano@udem.edu>.
+18. **Return to [item 1](#read-syllabus).** Seriously: read the syllabus carefully and return to it during the semester.
 
 Prof. Dan Fleisch describes an effective way to ask for help in college classes.
 
