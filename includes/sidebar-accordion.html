@@ -139,8 +139,23 @@ function initSidebarAccordion() {
     var toggle = header.querySelector(".sidebar-item-toggle");
     var firstChapter = section.querySelector("a.sidebar-link[href]");
 
-    // Quarto normally makes both the title and the chevron collapse controls.
-    // Keep the original Schedule link; other titles open their first chapter.
+    // Newer Quarto versions put the label and chevron in one button.
+    // Move the label (including its aria-labelledby target) into a sibling link.
+    if (!title && toggle && toggle.matches("button.sidebar-link") && firstChapter) {
+      var label = toggle.querySelector(".menu-text");
+      if (!label) {
+        return;
+      }
+
+      title = document.createElement("a");
+      title.className = "sidebar-item-text sidebar-link text-start";
+      title.appendChild(label);
+      header.insertBefore(title, toggle);
+      toggle.classList.remove("sidebar-item-text", "sidebar-link");
+      toggle.classList.add("ps-2");
+    }
+
+    // Older Quarto versions already use a separate anchor. Keep Schedule's own URL.
     if (title && firstChapter && !title.hasAttribute("href")) {
       title.setAttribute("href", firstChapter.getAttribute("href"));
       title.removeAttribute("data-bs-toggle");
@@ -151,10 +166,14 @@ function initSidebarAccordion() {
     }
 
     if (toggle && title) {
-      toggle.setAttribute("role", "button");
-      toggle.setAttribute("tabindex", "0");
       toggle.setAttribute("aria-controls", section.id);
       toggle.setAttribute("aria-label", "Toggle " + title.textContent.trim());
+      if (toggle.matches("button")) {
+        return;
+      }
+
+      toggle.setAttribute("role", "button");
+      toggle.setAttribute("tabindex", "0");
       toggle.addEventListener("keydown", function (event) {
         if (event.key === "Enter" || event.key === " ") {
           event.preventDefault();
