@@ -1,6 +1,6 @@
 # Activities {#sec-activities}
 
-The course includes graded activities, opportunities to earn bonus points, and optional activities for practice and participation.
+The course includes graded activities and optional activities for practice and participation. You may also have opportunities to earn bonus points.
 
 - **Graded activities** include the individual activities listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027), two team partial exams ($E_1$ and $E_2$), and one individual final exam ($E_F$).
 - **Bonus points** can increase your individual mark on the exam specified for each opportunity.
@@ -8,7 +8,7 @@ The course includes graded activities, opportunities to earn bonus points, and o
 
 ## <span class="bi bi-check-circle content-icon" aria-hidden="true"></span> Graded activities
 
-[**Individual activities.**]{#individual-activities} Complete tests, problem-solving exercises, challenges, and other individual tasks on your own. Check **Individual Activities** in Canvas for the format, permitted resources (including whether you may use AI), deadline, and grading criteria. Save your work in the [`Submissions` folder](course-policies.qmd#datalab-submission) of your individual DataLab workbook. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#individual-activities-20) for how [missed activities](course-policies.qmd#missed-activities) affect your average.
+[**Individual activities.**]{#individual-activities} Complete each activity on your own. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates. In Canvas, open **Individual Activities** for the instructions, format, permitted resources (including whether you may use AI), deadline, and grading criteria. See [Evaluation](evaluation.qmd#individual-activities-20) for how [missed activities](course-policies.qmd#missed-activities) affect your average.
 
 **Partial exams ($E_1$ and $E_2$).** Neither partial exam is cumulative. $E_1$ covers only Part 1, and $E_2$ covers only Part 2. Each exam has four written questions and a team [Oral defense](course-policies.qmd#oral-defenses). Every member must be ready to explain the approach and any code for all four questions, not just the ones they worked on.
 
@@ -22,9 +22,11 @@ See [Evaluation](evaluation.qmd#sec-evaluation) for grade calculations and [Poli
 
 ### Canvas and DataLab
 
-**Instructions and submissions.** In Canvas, open **Individual Activities** or **Exams** to find the instructions for your task. Submit your work in the `Submissions` folder of the correct DataLab workbook, not in Canvas. Check that the final version of each file is there by the deadline. See [DataLab submissions and deadlines](course-policies.qmd#datalab-submission).
+**Where to submit individual activities.** Follow the instructions in Canvas. You will usually work in DataLab. If you take a quiz or test directly in Canvas, submit your answers there. No separate DataLab submission is required.
 
-[**Your DataLab workbooks.**]{#datalab-workbooks} You have two workbooks for this course. Your individual workbook uses your first name and is for individual activities and the final exam. Your team workbook is named after a classic video game. Use it for team activities, including both partial exams.
+**DataLab submissions.** For activities that use DataLab and for the Written components of both partial exams and the final exam, save your final files in the `Submissions` folder of the correct workbook. Check that the files are there by the deadline. See [Submissions and deadlines](course-policies.qmd#datalab-submission).
+
+[**Your DataLab workbooks.**]{#datalab-workbooks} You have two workbooks for this course. Your individual workbook uses your first name. Use it for individual activities assigned in DataLab and for the final exam. Your team workbook is named after a classic video game. Use it for team activities, including both partial exams.
 
 If you take two courses with me, your team workbooks have different game names. I add the course code to your first name to distinguish your individual workbooks, as in `Martín_ARF1`.
 
@@ -46,15 +48,7 @@ If you take two courses with me, your team workbooks have different game names. 
 
 ## <span class="bi bi-emoji-heart-eyes content-icon" aria-hidden="true"></span> Bonus points
 
-Bonus activities are optional. You do not lose points if you skip them. I add points to your individual mark on the next scheduled exam unless [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) or the activity instructions specify a different exam. For partial exams, I add these points after coevaluation. The individual final exam has no coevaluation.
-
-[**DataCamp certifications.**]{#datacamp-certifications} There may be one to three certification opportunities during the semester. The selection depends on the course topic and semester. [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) lists each certification, its deadline, the number of bonus points, and the exam they apply to. DataCamp records completion automatically, so you do not need to send evidence unless I explicitly request it.
-
-[**The wheel of fortune.**]{#wheel-of-fortune} The first two draws take place after $E_1$ and $E_2$, respectively. Each awards points for the partial exam just completed. The third draw takes place during the farewell session, before the final exam, and awards points for $E_F$. The wheel selects students at random. You must be present at the draw to receive the points.
-
-**Exceptional class performance.** I may award bonus points at my discretion for outstanding performance or participation in class. I rarely award these points, so you should not count on them.
-
-**Other opportunities.** I may list additional ways to earn bonus points in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) or announce them during the semester.
+You can skip any bonus activity without losing points. Check [Schedule](schedule-spring-2027.qmd#bonus-opportunities) for available activities, deadlines, points, and the exam each bonus applies to. Detailed instructions are in Canvas. See [Evaluation](evaluation.qmd#sec-evaluation) for how bonus points affect your individual exam marks.
 
 ## <span class="bi bi-boxes content-icon" aria-hidden="true"></span> Non-graded
 

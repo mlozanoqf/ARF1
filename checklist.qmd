@@ -6,13 +6,13 @@ Use this checklist throughout the semester to give yourself the best chance of d
 
 1. [**Read the syllabus carefully.**]{#read-syllabus} Know the course requirements and complete the readings marked **Required reading** in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). Not reading the syllabus is not an acceptable excuse for missing deadlines, requirements, or policies. Quoting Yoda <span class="bi bi-stars content-icon" aria-hidden="true"></span>: *read the syllabus you must.*
 2. **Accept the course policies.** Complete the [form in Schedule](schedule-spring-2027.qmd#policies-form) using your UDEM email account. Missing this deadline costs you 5 points on $E_1$.
-3. **Find your DataLab workbooks.** Locate the `Submissions` folder in [both workbooks](course-activities.qmd#datalab-workbooks). Use your individual workbook for individual activities and the final exam, and your team workbook for both partial exams.
-4. **Test your backup setup.** I recommend rendering a short Markdown document to PDF in [RStudio](tools-data-science.qmd#desktop-ide) before your first graded activity. If DataLab fails, RStudio is the only alternative. Get my approval first and [email me the PDF before the deadline](course-policies.qmd#datalab-failure).
+3. **Find your DataLab workbooks.** Locate the `Submissions` folder in [both workbooks](course-activities.qmd#datalab-workbooks). Use your team workbook for both partial exams. Use your individual workbook for the final exam and any individual activities assigned in DataLab.
+4. **Test your backup setup.** I recommend rendering a short Markdown document to PDF in [RStudio](tools-data-science.qmd#desktop-ide) before your first graded activity. If DataLab fails when it is required, RStudio is the only alternative. Get my approval first and [email me the PDF before the deadline](course-policies.qmd#datalab-failure).
 
 ## Weekly study habits
 
 5. **Study and check your understanding every week.** Sessions and activities are planned in advance. Start early, do the readings, keep good notes, and revise your work carefully. Use course materials, DataCamp, documentation, AI tools, and [meetings with me](learning-resources.qmd#email-and-meetings) to practice. Can you explain what your code does, why each step matters, and how you checked the results without relying on an assistant's explanation?
-6. **Verify each submission.** Check the instructions in Canvas, then open the files in the correct [DataLab folder](course-policies.qmd#datalab-submission) before the deadline. Confirm that the final version and all required evidence are there.
+6. **Verify each submission.** Check the submission instructions in Canvas. For a quiz or test in Canvas, confirm that you submitted your answers there. For DataLab submissions, open the files in the correct [DataLab folder](course-policies.qmd#datalab-submission) before the deadline and confirm that the final version and all required evidence are there.
 7. **Learn from mistakes.** If you do poorly on an activity, review your notes, feedback, and the solutions discussed in class. Redo the activity on your own, identify what you missed, and contact me if you need clarification.
 
 ## Partial exams

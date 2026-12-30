@@ -28,7 +28,7 @@ Websites, tools, and AI systems change quickly. Check that a resource is current
 - [Forecasting: Principles and Practice, 3rd edition](https://otexts.com/fpp3/). Open textbook for forecasting with R.
 - [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/). Open book covering core Python tools for data science.
 - [Kaggle Learn](https://www.kaggle.com/learn). Short practical courses in Python, data visualization, machine learning, SQL, and related topics.
-- [DataCamp](https://www.datacamp.com/). Course platform used in this class for selected certifications and complementary practice.
+- [DataCamp](https://www.datacamp.com/). Interactive courses and exercises for independent practice.
 - [DataLab](https://www.datacamp.com/datalab). Cloud platform for individual and team workbooks, computational activities, and exam notebooks.
 
 ## AI-assisted learning and coding

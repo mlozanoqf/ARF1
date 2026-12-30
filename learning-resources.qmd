@@ -52,7 +52,7 @@ To arrange a meeting, email me at <martin.lozano@udem.edu>. This gives us a writ
 
 **DataCamp.** You have full access to DataCamp at no cost during the semester as long as DataCamp continues to offer this arrangement. Its interactive courses cover Python, R, SQL, and other tools for data analysis, machine learning, and statistics. You can write and run code directly in your browser, work through guided exercises, and get immediate feedback.
 
-See [DataLab submissions and deadlines](course-policies.qmd#datalab-submission) for file formats, the official folder, backups, and what to do if DataLab fails.
+See [Submissions and deadlines](course-policies.qmd#datalab-submission) for file formats, the official folder, backups, and what to do if DataLab fails.
 
 **AI-assisted learning.** You can use AI to study unfamiliar concepts, work through code, compare methods, and get feedback on your reasoning. To prepare for a defense, ask an assistant to challenge your explanation, then practice answering without its help. See [Computational tools and AI](tools-data-science.qmd#generative-ai-tools-and-virtual-assistants) for study strategies and the limits on AI use during assessments.
 
