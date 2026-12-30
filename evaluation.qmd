@@ -11,7 +11,7 @@ Your final grade combines two team partial exams (60%), individual activities (2
 | **Total** | | **100%** |
 :::
 
-Partial grades reported to the Registrar's Office may be administrative indicators while Oral component marks or coevaluations are pending. The calculation below determines your final grade.
+**Grades reported to the Registrar's Office.** I report your individual mark for $E_1$ as your first partial grade and your individual mark for $E_2$ as your second. For each exam, I combine the Written component (20%) and the Oral component (80%), apply any coevaluation adjustment and individual deductions, then add the bonus points you earned for that exam during the period. Individual activities and the 70/30 weighting of the two exams count only toward your final course grade.
 
 Under **Exams** in Canvas, I may periodically update an Excel file showing your team's marks to date. These are team marks before coevaluation and individual bonus points, not your individual grades. Please contact me with any questions about your marks.
 
