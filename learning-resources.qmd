@@ -6,7 +6,7 @@ I encourage you to use a range of resources throughout the semester. Reading, di
 
 ## <span class="bi bi-people content-icon" aria-hidden="true"></span> Learning in class and with your team
 
-**Professor.** I draw on my postgraduate studies and my experience in teaching and research to help you work through difficult topics. If you need help, contact me at <tt>`<martin.lozano@udem.edu>`</tt> and put my suggestions into practice.
+**Professor.** I draw on my postgraduate studies and my experience in teaching and research to help you work through difficult topics. If you need help, contact me at <martin.lozano@udem.edu> and put my suggestions into practice.
 
 Please watch the video about professors:
 
@@ -40,17 +40,17 @@ Please watch Prof. Fleisch's advice for both online and in-person classes:
 
 ## <span class="bi bi-envelope content-icon" aria-hidden="true"></span> Email and meetings
 
-**Email.** You can write to me at <tt>`<martin.lozano@udem.edu>`</tt> at any time. I also send important course information by email, so check that my messages are not going to your spam folder. If you are still waiting for a reply to an email or another request, please send me a follow-up email.
+**Email.** You can write to me at <martin.lozano@udem.edu> at any time. I also send important course information by email, so check that my messages are not going to your spam folder. If you are still waiting for a reply to an email or another request, please send me a follow-up email.
 
 **Meetings.** Whether your class meets in person or online, you can schedule a 30-minute Zoom meeting with me, individually or as a team, for extra help or to discuss another concern.
 
-To arrange a meeting, email me at <tt>`<martin.lozano@udem.edu>`</tt>. This gives us a written record and gives me time to check my schedule. If the times I suggest do not work for you, let me know. I can suggest alternatives until we find a time that works for both of us. If you need more time, we can extend the meeting or schedule another one.
+To arrange a meeting, email me at <martin.lozano@udem.edu>. This gives us a written record and gives me time to check my schedule. If the times I suggest do not work for you, let me know. I can suggest alternatives until we find a time that works for both of us. If you need more time, we can extend the meeting or schedule another one.
 
 **Zoom link for meetings:** [https://us02web.zoom.us/j/9209945512](https://us02web.zoom.us/j/9209945512). You or your team may ask me to record the meeting, and I can share the recording with you for future reference. For class sessions, use the separate link under **Course Materials** in Canvas.
 
 ## <span class="bi bi-laptop content-icon" aria-hidden="true"></span> Study tools and materials
 
-**DataCamp.** As my student, you have free, full access to DataCamp this semester. Its interactive courses cover Python, R, SQL, and other tools for data analysis, machine learning, and statistics. You can write and run code directly in your browser, work through guided exercises, and get immediate feedback.
+**DataCamp.** You have full access to DataCamp at no cost during the semester as long as DataCamp continues to offer this arrangement. Its interactive courses cover Python, R, SQL, and other tools for data analysis, machine learning, and statistics. You can write and run code directly in your browser, work through guided exercises, and get immediate feedback.
 
 See [DataLab submissions and deadlines](course-policies.qmd#datalab-submission) for file formats, the official folder, backups, and what to do if DataLab fails.
 

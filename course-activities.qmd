@@ -10,7 +10,7 @@ The course includes graded activities, opportunities to earn bonus points, and o
 
 [**Individual activities.**]{#individual-activities} Complete tests, problem-solving exercises, challenges, and other individual tasks on your own. Check **Individual Activities** in Canvas for the format, permitted resources (including whether you may use AI), deadline, and grading criteria. Save your work in the [`Submissions` folder](course-policies.qmd#datalab-submission) of your individual DataLab workbook. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates and [Evaluation](evaluation.qmd#individual-activities-20) for how [missed activities](course-policies.qmd#missed-activities) affect your average.
 
-**Partial exams ($E_1$ and $E_2$).** Each partial exam has four written questions and a team [Oral defense](course-policies.qmd#oral-defenses). Every member must be ready to explain the approach and any code for all four questions, not just the ones they worked on.
+**Partial exams ($E_1$ and $E_2$).** Neither partial exam is cumulative. $E_1$ covers only Part 1, and $E_2$ covers only Part 2. Each exam has four written questions and a team [Oral defense](course-policies.qmd#oral-defenses). Every member must be ready to explain the approach and any code for all four questions, not just the ones they worked on.
 
 I display the selected question and your team's answer, if available. If you left it blank, explain how you would solve it. You can earn a strong [Oral component mark](rubrics.qmd#oral-component-rubric) by identifying mistakes and explaining how to correct them. A correct answer can still lead to a low Oral component mark if your team cannot explain it. I normally give feedback in front of the class.
 
@@ -42,7 +42,7 @@ If you take two courses with me, your team workbooks have different game names. 
 
 **Participation in the defense.** Your team decides how to begin and who speaks first. I will ask individual team members questions and may ask anyone to continue the explanation at any point. See [Oral defenses](course-policies.qmd#defense-absence) for absences, makeup defenses, and refusal to participate.
 
-[**Mandatory coevaluation.**]{#coevaluation-app} If you have teammates, use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess [each teammate's contribution](course-policies.qmd#coevaluation-guide) after each partial exam. In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Complete one coevaluation for $E_1$ and another for $E_2$. Each is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Coevaluation](course-policies.qmd#coevaluation) for the penalty and what to do if the app fails.
+[**Mandatory coevaluation.**]{#coevaluation-app} After each partial exam you take with [teammates](course-policies.qmd#exam-team), use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess [each teammate's contribution](course-policies.qmd#coevaluation-guide). In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Each coevaluation is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Coevaluation](course-policies.qmd#coevaluation) for the penalty and what to do if the app fails.
 
 ## <span class="bi bi-emoji-heart-eyes content-icon" aria-hidden="true"></span> Bonus points
 
@@ -52,7 +52,7 @@ Bonus activities are optional. You do not lose points if you skip them. I add po
 
 [**The wheel of fortune.**]{#wheel-of-fortune} The first two draws take place after $E_1$ and $E_2$, respectively. Each awards points for the partial exam just completed. The third draw takes place during the farewell session, before the final exam, and awards points for $E_F$. The wheel selects students at random. You must be present at the draw to receive the points.
 
-**Exceptional class performance.** In extraordinary cases, I may award bonus points at my discretion for outstanding performance or participation in class. These points are not a regular part of the course. I did not award any last semester.
+**Exceptional class performance.** I may award bonus points at my discretion for outstanding performance or participation in class. I rarely award these points, so you should not count on them.
 
 **Other opportunities.** I may list additional ways to earn bonus points in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) or announce them during the semester.
 

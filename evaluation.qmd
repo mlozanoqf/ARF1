@@ -37,7 +37,7 @@ Both partial exams, $E_1$ and $E_2$, are completed in teams. You can [estimate y
     - If you receive **no ratings**, I skip this adjustment and keep your starting mark. You must still evaluate your teammates if you have any.
 1. **Individual deductions.** After the adjustment for ratings received, I apply the following deductions separately:
     - **Course policies form.** I deduct 5 points from your individual $E_1$ mark if you miss the [form deadline](schedule-spring-2027.qmd#policies-form).
-    - **Mandatory coevaluation.** If you have teammates, I deduct 5 points from your individual mark for each partial exam whose coevaluation you do not complete on time. If the app fails, follow the [procedure in Coevaluation](course-policies.qmd#coevaluation-app-failure).
+    - **Mandatory coevaluation.** If you took the exam with [teammates](course-policies.qmd#exam-team) and do not complete the coevaluation on time, I deduct 5 points from your individual mark for that exam. If the app fails, follow the [procedure in Coevaluation](course-policies.qmd#coevaluation-app-failure).
 1. **Individual bonus points.** I then add your applicable bonus points in full, whether or not coevaluation reduced your mark.
 1. **Partial-exam weighted average.** After the individual adjustments, the higher partial-exam mark counts for 70% of this block and the lower mark for 30%. They therefore account for 42% and 18% of your final grade, respectively.
 
@@ -51,9 +51,9 @@ See [Activity mechanics](course-activities.qmd#coevaluation-app) for the coevalu
 
 I average the marks for all individual activities listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). Each activity has the same weight. The instructions for each activity specify how I grade it.
 
-**Missed activities.** A missed individual activity counts as zero unless the university officially excuses your absence. For an excused absence, I use the next individual activity's mark in place of the missed mark. That activity counts twice if you miss one activity and three times if you miss two consecutive activities with officially excused absences.
+**Missed activities.** A missed individual activity counts as zero unless the university officially excuses your absence. For each activity you miss with an officially excused absence, I use the mark from the next individual activity you complete. That mark counts once for the activity itself and once more for each excused absence it covers. For example, after two consecutive excused absences, the next mark counts three times.
 
-If there is no later activity, I use the mark from the most recent individual activity you completed instead. It counts twice for one excused absence or three times for two consecutive excused absences. The number of marks in the average stays the same.
+If you complete no further activities, I use the mark from the most recent individual activity you completed, following the same rule. The number of marks in the average stays the same. If you complete no individual activities during the semester, your individual activities average is zero.
 
 ## Final exam (20%)
 

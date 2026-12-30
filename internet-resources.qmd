@@ -2,7 +2,7 @@
 
 This section is a curated starting point, not an exhaustive directory. I prioritize official documentation, stable open textbooks, institutional data sources, and active technical communities. These resources are useful for learning, checking syntax, finding data, improving code, and understanding methods, but the course instructions and policies always take priority.
 
-Because websites, tools, and AI systems change quickly, students should verify that a resource is current before relying on it. When using AI tools or internet resources, students remain responsible for checking the output, understanding the work, and following the rules stated in this syllabus.
+Websites, tools, and AI systems change quickly. Check that a resource is current before relying on it. When you use AI tools or online resources, you are responsible for verifying the output, understanding the work, and following the rules in this syllabus.
 
 ## Core software and documentation
 
@@ -33,7 +33,7 @@ Because websites, tools, and AI systems change quickly, students should verify t
 
 ## AI-assisted learning and coding
 
-AI tools can help students understand concepts, generate examples, debug code, compare approaches, and prepare explanations. They should be treated as assistants, not authorities. Students should verify calculations, test code, check references, and be prepared to explain their work without AI support during the Oral component.
+AI tools can help you understand concepts, generate examples, debug code, compare approaches, and prepare explanations. Treat them as assistants, not authorities. Verify calculations, test code, check references, and be ready to explain your work without AI support during the Oral component.
 
 - [ChatGPT](https://chatgpt.com/). General-purpose AI assistant.
 - [Claude](https://claude.ai/). General-purpose AI assistant.
@@ -51,7 +51,7 @@ The following sources are useful starting points for financial, economic, macroe
 - [IMF Data](https://www.imf.org/en/Data). International macroeconomic and financial data.
 - [OECD Data](https://www.oecd.org/en/data.html). Economic and social data from the OECD.
 - [BIS Statistics](https://www.bis.org/statistics/). International banking, financial, credit, derivatives, and payments statistics.
-- [Banco de Mexico SIE](https://www.banxico.org.mx/SieInternet/). Economic and financial data from Mexico's central bank.
+- [Banco de México SIE](https://www.banxico.org.mx/SieInternet/). Economic and financial data from Mexico's central bank.
 - [INEGI Datos](https://www.inegi.org.mx/datos/). Official statistical data for Mexico.
 - [BEA Data](https://www.bea.gov/data). U.S. national, international, regional, and industry economic accounts.
 - [BLS Data](https://www.bls.gov/data/). U.S. labor, price, productivity, and employment data.
@@ -68,7 +68,7 @@ The following sources are useful starting points for financial, economic, macroe
 - [BIS publications](https://www.bis.org/publ/). Research and policy publications from the Bank for International Settlements.
 - [Federal Reserve Economic Research](https://www.federalreserve.gov/econres.htm). Research and publications from the Federal Reserve Board.
 
-For news and market context, students may also consult reputable financial journalism such as Reuters, Bloomberg, the Financial Times, The Wall Street Journal, or The Economist. Some sources may require institutional or personal access. News is useful for context, but it is not a substitute for data, methods, and course materials.
+For news and market context, you can also consult reputable financial journalism such as Reuters, Bloomberg, the Financial Times, The Wall Street Journal, or The Economist. Some sources may require institutional or personal access. News is useful for context, but it is not a substitute for data, methods, and course materials.
 
 ## Technical communities
 

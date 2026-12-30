@@ -26,7 +26,7 @@ You can use AI from your first encounter with a method through your preparation 
 
 **While working,** ask for explanations at the level of detail you need. Run the code in stages and inspect intermediate results. If you cannot follow a step, ask for a simpler implementation and compare the two. Check important claims against the course materials, the documentation, or a calculation you can verify independently. Asking an assistant to confirm its own answer is not an independent check.
 
-**When preparing to explain your work,** try reversing the roles. Ask the assistant to question you about your decisions, wait for your answer, and challenge any gaps in your reasoning. Then close the conversation and explain the analysis from the notebook alone. If you get stuck, return to that step, consult the available resources, or [meet with me](learning-resources.qmd#sec-resources).
+**When preparing to explain your work,** try reversing the roles. Ask the assistant to question you about your decisions, wait for your answer, and challenge any gaps in your reasoning. Then close the conversation and explain the analysis from the notebook alone. If you get stuck, return to that step, consult the available resources, or [meet with me](learning-resources.qmd#email-and-meetings).
 
 ## <span class="bi bi-chat-left-text content-icon" aria-hidden="true"></span> AI use and assessment
 

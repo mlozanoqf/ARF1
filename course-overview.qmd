@@ -32,13 +32,19 @@ This chapter describes what you will study, how the course works, and the standa
 
 ## <span class="bi bi-credit-card content-icon" aria-hidden="true"></span> Course description
 
-Financial risk management involves identifying, quantifying, monitoring, and mitigating financial risks. In this course, we focus on credit risk and market risk models, with practical implementation using R and Python.
+Financial risk management involves identifying, measuring, monitoring, and mitigating financial risks. In this course, you use R and Python to model credit risk and examine how financial markets price it.
 
-**Credit risk** refers to the potential loss that arises when a borrower fails to meet debt obligations. Managing credit risk requires measuring the probability of default and the potential losses associated with default. While many traditional courses focus mainly on firms, this course also considers credit risk at the individual and country levels. This broader perspective allows you to apply financial and economic analysis across different types of borrowers and institutional contexts.
+**Credit risk** is the possibility of a loss when a borrower fails to meet a debt obligation. You will study how to estimate the probability of default and the losses that could follow. We consider individuals, firms, and countries so you can apply financial and economic analysis to different borrowers and institutional settings.
 
-**Market risk** refers to the potential for financial losses caused by adverse movements in market prices, including the prices of stocks, bonds, currencies, commodities, and other financial instruments. This risk is inherent in financial markets, where prices respond to economic indicators, geopolitical events, interest rates, market sentiment, and other sources of uncertainty.
+**Market risk** is the possibility of losses from adverse changes in the prices of stocks, bonds, currencies, commodities, and other financial instruments. Prices respond to interest rates, economic indicators, geopolitical events, and market sentiment. We use equity prices and bond yield spreads to explore what market prices tell us about credit risk.
 
-The main textbooks recommended for this course are @Hull11 and @HullRM5, which cover influential credit risk models used in the financial industry. Additional references include @drake2010basics, @crouhy2014essentials, and @brealey2020principles, which provide broader discussions of risk in financial markets. The course also uses @lozanoARF, which bridges theoretical model analysis and practical computational modeling using R. Complementary references include @hull2020machine and @james2013introduction.
+**Primary textbook.** My book, [*Credit Risk Modeling with R*](https://mlozanoqf.github.io/tutorial_arf/) [@lozanoARF], connects the models you study with their implementation in R. Its six chapters follow the three parts of the course:
+
+- **Part 1 (chapters 1 and 2).** Build credit scoring models using logistic regression and tree-based machine learning methods.
+- **Part 2 (chapters 3 and 4).** Use the Merton model to estimate default risk, interpret credit spreads, and value credit default swaps.
+- **Part 3 (chapters 5 and 6).** Model dependence between defaults in a credit portfolio using a Gaussian copula and examine how climate risk affects credit risk.
+
+**Other readings.** Selected sections of @Hull11 are also required. For supplementary reading, @HullRM5 covers risk management in financial institutions. @drake2010basics, @crouhy2014essentials, and @brealey2020principles offer broader perspectives on financial risk. For more on machine learning and statistical methods, see @hull2020machine and @james2013introduction.
 
 This <span class="bi bi-spotify content-icon" aria-hidden="true"></span> [Spotify podcast](https://open.spotify.com/episode/7hrOh0tvDH3lioOfXtRqsT?si=8142007bc6ab4f56) provides additional context on financial risk.
 
@@ -86,7 +92,7 @@ To achieve these objectives, I expect you to do three things throughout the seme
 
 2. **Work consistently.** Attend class, participate actively, complete the activities, and give the material your full attention each week.
 
-3. **Ask for help early.** If you have a question or are struggling, contact me at <tt>`<martin.lozano@udem.edu>`</tt>. I can clarify concepts, answer questions, and help you understand the material in greater depth. It is your responsibility to ask in time.
+3. **Ask for help early.** If you have a question or are struggling, contact me at <martin.lozano@udem.edu>. I can clarify concepts, answer questions, and help you understand the material in greater depth. It is your responsibility to ask in time.
 
 Difficult ideas often take several attempts. When you get stuck, revisit the reading, seek feedback, and try again. Staying focused and working through setbacks will help you build a deeper understanding over time.
 

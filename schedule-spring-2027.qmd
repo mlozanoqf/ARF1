@@ -10,7 +10,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Course activities.** A1 through A6 are completed and graded individually. Find the instructions under **Individual Activities** in Canvas. Save your work in the [`Submissions` folder](course-policies.qmd#datalab-submission) of your individual DataLab workbook. See [Evaluation](evaluation.qmd#individual-activities-20) for how these marks count toward your final grade.
 
-**Mandatory coevaluation.** If you have teammates, you must complete a coevaluation for each partial exam, $E_1$ and $E_2$. Use the links below or find them under **Exams** in Canvas. Missing a deadline costs you 5 points on your individual mark for that exam. See [Coevaluation](course-policies.qmd#coevaluation).
+**Mandatory coevaluation.** You must complete a coevaluation for each partial exam you take with [teammates](course-policies.qmd#exam-team). Use the links below or find them under **Exams** in Canvas. Missing a deadline costs you 5 points on your individual mark for that exam. See [Coevaluation](course-policies.qmd#coevaluation).
 
 ## <span class="bi bi-battery content-icon icon-muted" aria-hidden="true"></span> Part 1
 
@@ -72,7 +72,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 10. Monday, February 15 · Exam**
 
-- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ remotely during the scheduled class period. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
+- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ remotely during the scheduled class period. $E_1$ covers only Part 1. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
 
 **Session 11. Thursday, February 18 · Exam**
 
@@ -81,7 +81,7 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 12. Monday, February 22 · Exam**
 
 - Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_1$: second of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
-- *Reminder: If you have teammates, your $E_1$ coevaluation is due [at the end of the next class](#coevaluation-e1).*
+- *Reminder: If you took $E_1$ with teammates, your coevaluation is due [at the end of the next class](#coevaluation-e1).*
 
 ## <span class="bi bi-battery-half content-icon icon-red" aria-hidden="true"></span> Part 2
 
@@ -89,7 +89,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 - Topic 2/3: Structural credit risk and market pricing.
 - Required reading. @lozanoARF, chapter 3: *The Merton model* (1/2).
-- [Graded.]{#coevaluation-e1} Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_1$. Deadline: Thursday, February 25, at the end of class (17:30). [Coevaluation rules](course-policies.qmd#coevaluation).
+- [Graded.]{#coevaluation-e1} If you took $E_1$ with teammates, complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/). Deadline: Thursday, February 25, at the end of class (17:30). [Coevaluation rules](course-policies.qmd#coevaluation).
 - Bonus points. [The wheel of fortune](course-activities.qmd#wheel-of-fortune) 1/3. Points from this in-class draw apply to $E_1$.
 
 **Session 14. Monday, March 1 · Class**
@@ -126,7 +126,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Session 19. Monday, March 29 · Exam**
 
-- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ remotely during the scheduled class period. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
+- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ remotely during the scheduled class period. $E_2$ covers only Part 2. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
 
 **Session 20. Thursday, April 1 · Exam**
 
@@ -135,7 +135,7 @@ This calendar is under review. Additional activity details and deadlines will be
 **Session 21. Monday, April 5 · Exam**
 
 - Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_2$: second of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
-- *Reminder: If you have teammates, your $E_2$ coevaluation is due [at the end of the next class](#coevaluation-e2).*
+- *Reminder: If you took $E_2$ with teammates, your coevaluation is due [at the end of the next class](#coevaluation-e2).*
 
 ## <span class="bi bi-battery-half content-icon icon-orange" aria-hidden="true"></span> Part 3
 
@@ -143,7 +143,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 - Topic 3/3: Portfolio and climate credit risk.
 - Required reading. @lozanoARF, chapter 5: *The Gaussian copula model for portfolio credit risk* (1/3).
-- [Graded.]{#coevaluation-e2} Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_2$. Deadline: Thursday, April 8, at the end of class (17:30). [Coevaluation rules](course-policies.qmd#coevaluation).
+- [Graded.]{#coevaluation-e2} If you took $E_2$ with teammates, complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/). Deadline: Thursday, April 8, at the end of class (17:30). [Coevaluation rules](course-policies.qmd#coevaluation).
 - Bonus points. [The wheel of fortune](course-activities.qmd#wheel-of-fortune) 2/3. Points from this in-class draw apply to $E_2$.
 
 **Session 23. Monday, April 12 · Activity**

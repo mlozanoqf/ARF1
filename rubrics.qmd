@@ -1,6 +1,6 @@
 # Rubrics {#sec-rubrics}
 
-This section provides the common rubric for partial-exam Oral defenses. Each Written exam question specifies the requirements, expected outputs, and grading criteria for that question. The instructions for each individual activity specify how it is graded. See [Activity rules and consequences](course-policies.qmd#sec-ap) for the rules that apply.
+I grade each Written exam question and individual activity on the work you submit by the deadline. The instructions for each question or activity specify its requirements, expected outputs, and grading criteria. See [Missing or incomplete work](course-policies.qmd#invalid-work) and [Activity rules and consequences](course-policies.qmd#sec-ap).
 
 The Written and Oral components of $E_1$ and $E_2$ normally receive team marks. The final exam $E_F$ is completed individually and has only a Written component. See [Evaluation](evaluation.qmd#sec-evaluation) for the grade calculations.
 
@@ -40,7 +40,9 @@ I use the same four criteria for both partial-exam defenses. Each is worth up to
 
 ### Interpretation
 
-**Does the team understand what its results mean?**
+**Can the team interpret the results and explain their implications?**
+
+If the question calls for results but your team obtained none, explain what results you would expect, how you would interpret them, and what they would imply.
 
 | Points / Level | Performance description |
 |:------------------|:--------------------------------------------------|
@@ -66,7 +68,7 @@ I use the same four criteria for both partial-exam defenses. Each is worth up to
 
 **Scoring.** Each applicable criterion receives exactly 0, 10, 15, 20, or 25 points. Intermediate scores are not assigned.
 
-**Applicability of criteria.** If a criterion is not relevant to the selected question, it will be marked N/A and excluded from the calculation. The remaining applicable criteria will be weighted equally, and the Oral component mark will be expressed on a scale of 0 to 100. An N/A is not equivalent to zero.
+**Applicability of criteria.** I mark a criterion N/A only when it is irrelevant to the selected question, not because your team left the question blank or obtained no results. I exclude any N/A criterion, weight the remaining criteria equally, and express the Oral component mark on a scale of 0 to 100. N/A is not the same as zero.
 
 **Assessment of understanding.** I grade the defense independently of the Written component. A correct written answer does not guarantee a strong defense. If your answer is incorrect or incomplete, identify the errors or gaps and explain how to correct them. If there is no usable answer, explain how you would solve the question. The same criteria apply in every case.
 
