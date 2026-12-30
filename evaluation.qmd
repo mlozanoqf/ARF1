@@ -8,7 +8,7 @@ Your final grade combines two team partial exams (60%), individual activities (2
 | Two team partial exams | The higher individual partial-exam mark counts for 70% of this block and the lower for 30%. | 60% |
 | Individual activities | Average of the marks for all scheduled individual activities, subject to the absence rule below. | 20% |
 | Individual final exam | Written component plus any applicable individual bonus points. | 20% |
-| **Total** | | **100%** |
+| **Total** | [Final grade calculator](#final-grade) | **100%** |
 :::
 
 **Grades reported to the Registrar's Office.** I report your individual mark for $E_1$ as your first partial grade and your individual mark for $E_2$ as your second. For each exam, I combine the Written component (20%) and the Oral component (80%), apply any coevaluation adjustment and individual deductions, then add the bonus points you earned for that exam during the period. Individual activities and the 70/30 weighting of the two exams count only toward your final course grade.
@@ -19,20 +19,31 @@ Under **Exams** in Canvas, I may periodically update an Excel file showing your 
 
 ## Partial exams (60%)
 
-Both partial exams, $E_1$ and $E_2$, are completed in teams. The calculation follows this order:
+Both partial exams, $E_1$ and $E_2$, are completed in teams. You can [estimate your individual mark](#exam-calculator) using the steps below:
 
 1. **Starting mark.** Each partial exam combines 20% from the Written component and 80% from the Oral component. The team normally shares both marks. If you miss the defense without an officially excused reason or refuse to participate, your Oral component is zero. If the university excuses your absence, I use your makeup defense mark instead. Neither case changes the team's Written component mark or your teammates' marks.
-1. **Ratings received.** Your coevaluation score is the average of the ratings you receive for your contribution to that partial exam. A rating of zero counts in the average. A missing rating does not. Coevaluation can lower your starting mark, but it can never raise it.
-    - If your score is lower than your starting mark, I subtract 30% of the difference from your starting mark.
-    - If your score equals or exceeds your starting mark, your mark stays the same.
-    - If you receive no ratings, I skip this adjustment. You must still evaluate your teammates if you have any.
+1. **Ratings received.** Your coevaluation score $C$ is the average of the ratings your teammates give you for your contribution to that partial exam. A zero counts in the average. A missing rating does not.
+
+    If your score is below your starting mark $G$, I deduct a percentage of the difference. That percentage is 100 minus your score. For example, a score of 80 means I deduct 20% of the difference, not 20% of your starting mark. The lower your score, the larger the deduction.
+
+    Your individual mark after coevaluation, $I$, is:
+
+    $$
+    I = G - \max(G-C,0)\left(1-\frac{C}{100}\right)
+    $$
+
+    - If $C$ equals or exceeds $G$, your mark stays the same. Coevaluation can never raise your mark.
+    - If $C$ is zero, your mark is zero before individual deductions and bonus points.
+    - If you receive **no ratings**, I skip this adjustment and keep your starting mark. You must still evaluate your teammates if you have any.
 1. **Individual deductions.** After the adjustment for ratings received, I apply the following deductions separately:
     - **Course policies form.** I deduct 5 points from your individual $E_1$ mark if you miss the [form deadline](schedule-spring-2027.qmd#policies-form).
     - **Mandatory coevaluation.** If you have teammates, I deduct 5 points from your individual mark for each partial exam whose coevaluation you do not complete on time. If the app fails, follow the [procedure in Coevaluation](course-policies.qmd#coevaluation-app-failure).
 1. **Individual bonus points.** I then add your applicable bonus points in full, whether or not coevaluation reduced your mark.
 1. **Partial-exam weighted average.** After the individual adjustments, the higher partial-exam mark counts for 70% of this block and the lower mark for 30%. They therefore account for 42% and 18% of your final grade, respectively.
 
-**Coevaluation example.** Suppose your starting mark is 90 and your teammates' ratings average 70. The difference is 20 points. I subtract 30% of that difference (6 points), bringing your mark to 84. If you have no deductions and earn 5 bonus points, your individual mark for this exam is **89**.
+**Coevaluation example.** A Written component mark of 50 and an Oral component mark of 95 give you a starting mark of 86. If your teammates' ratings average 60, I deduct 40% of the 26-point difference, or 10.4 points. That leaves 75.6. With no individual deductions and 5 bonus points, your exam mark is **80.6**.
+
+{{< include includes/_exam-calculator.md >}}
 
 See [Activity mechanics](course-activities.qmd#coevaluation-app) for the coevaluation app and [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for deadlines.
 
@@ -47,6 +58,14 @@ If there is no later activity, I use the mark from the most recent individual ac
 ## Final exam (20%)
 
 The final exam $E_F$ is completed individually and consists of a Written component only. The exam mark includes any applicable individual bonus points. Coevaluation applies only to the partial exams.
+
+## Final grade {#final-grade}
+
+Use your individual exam marks **after all adjustments**, including deductions and bonus points. If an exam mark exceeds 100, enter the full mark, not the capped grade reported to the Registrar's Office. For individual activities, enter your average after applying the [absence rule](#individual-activities-20).
+
+{{< include includes/_final-grade-calculator.md >}}
+
+{{< include includes/_grade-calculators.md >}}
 
 <!-- Previous reusable wording for syllabi where H1 has a team Oral component mark and coevaluation:
 This section explains the final-grade calculation used in the course. Partial grades reported to the Registrar's Office during the semester may be administrative indicators when Oral components or coevaluations are still pending. Those partial reports do not replace the final-grade calculation described here. Individual marks may differ within a team because coevaluations and individual bonus points are applied separately to each student.
