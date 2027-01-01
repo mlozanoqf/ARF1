@@ -202,4 +202,4 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" /> [Written exam via Zoom][arf1-zoom]. Date and time to be announced.**
 
-- Graded. $E_F$ is cumulative, individual, and [written only](course-activities.qmd#exam-instructions). It covers all three parts of the course. You can take it from any location during the scheduled exam period. Instructions will be available under **Exams** in Canvas.
+- Graded. $E_F$ is cumulative, individual, and [written only](course-activities.qmd#exam-instructions). See the [final exam structure](course-activities.qmd#final-exam-structure) for how the five questions cover the three parts of the course. You can take it from any location during the scheduled exam period. Instructions will be available under **Exams** in Canvas.

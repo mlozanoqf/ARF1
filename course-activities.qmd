@@ -10,11 +10,18 @@ The course includes graded activities and optional activities for practice and p
 
 [**Individual activities.**]{#individual-activities} Complete each activity on your own. See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for dates. In Canvas, open **Individual Activities** for the instructions, format, permitted resources (including whether you may use AI), deadline, and grading criteria. See [Evaluation](evaluation.qmd#individual-activities-20) for how [missed activities](course-policies.qmd#missed-activities) affect your average.
 
-**Partial exams ($E_1$ and $E_2$).** Neither partial exam is cumulative. $E_1$ covers only Part 1, and $E_2$ covers only Part 2. Each exam has four written questions and a team [Oral defense](course-policies.qmd#oral-defenses). Every member must be ready to explain the approach and any code for all four questions, not just the ones they worked on.
+**Partial exams ($E_1$ and $E_2$).** Neither partial exam is cumulative. $E_1$ covers only Part 1, and $E_2$ covers only Part 2. Each exam has four questions, each worth **25% of the Written component**. For the team [Oral defense](course-policies.qmd#oral-defenses), every member must be ready to explain the approach and any code for all four questions, not just the ones they worked on.
 
 I display the selected question and your team's answer, if available. If you left it blank, explain how you would solve it. You can earn a strong [Oral component mark](rubrics.qmd#oral-component-rubric) by identifying mistakes and explaining how to correct them. A correct answer can still lead to a low Oral component mark if your team cannot explain it. I normally give feedback in front of the class.
 
-**Final exam ($E_F$).** The final exam is cumulative and covers all three parts of the course. It consists of five written questions. You work individually, and I grade your exam notebook. There is no Oral component.
+[**Final exam ($E_F$).**]{#final-exam-structure} The final exam is cumulative and covers all three parts of the course. You work individually, and I grade your exam notebook. There is no Oral component. Each of the five written questions is worth **20% of the final exam**.
+
+| Question | Content |
+|:---------|:-----------------------------------------------------------|
+| Q1 | An adaptation of a question from the first partial exam, $E_1$. |
+| Q2 | An adaptation of a question from the second partial exam, $E_2$. |
+| Q3 and Q4 | Two questions on the new material introduced in Part 3. |
+| Q5 | I choose a question on material from any of the three parts of the course. |
 
 See [Evaluation](evaluation.qmd#sec-evaluation) for grade calculations and [Policies](course-policies.qmd#sec-ap) for the rules that apply. Contact me for clarification if you have difficulty understanding your mistakes or feedback.
 
