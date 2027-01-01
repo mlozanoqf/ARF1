@@ -4,7 +4,7 @@
 **Room:** 2103\
 **Canvas:** 12742.202721-Admón de riesgo financiero\
 **Zoom for classes and exams:** [https://us02web.zoom.us/j/89910234792?pwd=rnROV0akU7PfCbbizRAeqMaqw8j7i4.1][arf1-zoom]{#class-zoom style="overflow-wrap: anywhere;"}\
-The full link includes the passcode.
+The full link includes the passcode. For individual or team meetings with me, use the separate Zoom link in [Learning resources and support](learning-resources.qmd#email-and-meetings).
 
 [arf1-zoom]: https://us02web.zoom.us/j/89910234792?pwd=rnROV0akU7PfCbbizRAeqMaqw8j7i4.1
 
