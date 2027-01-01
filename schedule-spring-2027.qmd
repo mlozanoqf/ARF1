@@ -89,6 +89,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 **Session 12. Monday, February 22 · Exam**
 
 - Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_1$: second of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
+- Bonus points. **Individual DataCamp Skill Track:** Complete [Applied Finance in R](https://www.datacamp.com/tracks/applied-finance-in-r) in full before class starts at 16:00 to earn +5 points on your individual $E_2$ mark. This bonus is not shared with your team.
 - *Reminder: If you took $E_1$ with teammates, your coevaluation is due [at the end of the next class](#coevaluation-e1).*
 
 ## <span class="bi bi-battery-half content-icon icon-red" aria-hidden="true"></span> Part 2
@@ -143,6 +144,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 **Session 21. Monday, April 5 · Exam**
 
 - Graded. Team [Oral defenses](course-policies.qmd#oral-defenses) for $E_2$: second of two defense sessions. [Rubric](rubrics.qmd#oral-component-rubric).
+- Bonus points. **Individual DataCamp Skill Track:** Complete [Supervised Machine Learning in R](https://www.datacamp.com/tracks/supervised-machine-learning-in-r) in full before class starts at 16:00 to earn +5 points on your individual $E_F$ mark. This bonus is not shared with your team.
 - *Reminder: If you took $E_2$ with teammates, your coevaluation is due [at the end of the next class](#coevaluation-e2).*
 
 ## <span class="bi bi-battery-half content-icon icon-orange" aria-hidden="true"></span> Part 3
@@ -190,7 +192,6 @@ Additional activity details and deadlines will be added as they are confirmed.
 **Session 29. Monday, May 3 · Class**
 
 - Required reading. @lozanoARF, chapter 6: *Climate Credit Risk* (3/3).
-- Bonus points. [**DataCamp certification.**]{#datacamp-certifications} Complete **Data Analyst** before 10:00 a.m. to earn +10 points on your individual $E_F$ mark. **Data Analyst Associate** does not qualify. DataCamp records completion automatically. You do not need to send evidence unless I explicitly request it. Depending on the course and semester, I may offer one to three certification opportunities. Only certifications listed in this schedule qualify.
 
 **Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6 · [Class via Zoom][arf1-zoom]**
 
