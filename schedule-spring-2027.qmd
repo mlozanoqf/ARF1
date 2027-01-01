@@ -1,6 +1,12 @@
 # Spring 2027 schedule (draft) {#sec-schedule-spring-2027}
 
-ARF1, Spring 2027. Monday & Thursday, 16:00–17:30. All times are local to Monterrey.
+**ARF1, Spring 2027.** Monday & Thursday, 16:00–17:30. All times are local to Monterrey.\
+**Room:** 2103\
+**Canvas:** 12742.202721-Admón de riesgo financiero\
+**Zoom for classes and exams:** [https://us02web.zoom.us/j/89910234792?pwd=rnROV0akU7PfCbbizRAeqMaqw8j7i4.1][arf1-zoom]{#class-zoom style="overflow-wrap: anywhere;"}\
+The full link includes the passcode.
+
+[arf1-zoom]: https://us02web.zoom.us/j/89910234792?pwd=rnROV0akU7PfCbbizRAeqMaqw8j7i4.1
 
 This calendar is under review. Additional activity details and deadlines will be added as they are confirmed.
 
@@ -72,9 +78,9 @@ This calendar is under review. Additional activity details and deadlines will be
 - Supplementary video. [Cartera óptima con rendimiento objetivo](https://www.youtube.com/watch?v=D00PcnSUFbs).
 - *Reminder: Please complete the Avanza 180 survey.*
 
-**Session 10. Monday, February 15 · Exam**
+**Session 10, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Monday, February 15 · [Written exam via Zoom][arf1-zoom]**
 
-- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ remotely during the scheduled class period. $E_1$ covers only Part 1. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
+- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ from any location during the scheduled class period. $E_1$ covers only Part 1. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
 
 **Session 11. Thursday, February 18 · Exam**
 
@@ -110,7 +116,7 @@ This calendar is under review. Additional activity details and deadlines will be
 
 - [Individual activity](course-activities.qmd#individual-activities). A3.
 
-**Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11 · Class via Zoom**
+**Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11 · [Class via Zoom][arf1-zoom]**
 
 - Required reading. @lozanoARF, chapter 4: *Credit Spreads and CDS Valuation* (2/2).
 - Required reading. @Hull11, chapter 24, sections 24.3: *Recovery rates*; 24.4: *Estimating default probabilities from bond yield spreads*; and 24.5: *Comparison of default probability estimates*; and chapter 25, sections 25.1: *Credit default swaps* and 25.2: *Valuation of credit default swaps*.
@@ -126,9 +132,9 @@ This calendar is under review. Additional activity details and deadlines will be
 
 **Holy Week break. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Thursday, March 25.**
 
-**Session 19. Monday, March 29 · Exam**
+**Session 19, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Monday, March 29 · [Written exam via Zoom][arf1-zoom]**
 
-- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ remotely during the scheduled class period. $E_2$ covers only Part 2. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
+- Graded. Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ from any location during the scheduled class period. $E_2$ covers only Part 2. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
 
 **Session 20. Thursday, April 1 · Exam**
 
@@ -186,7 +192,7 @@ This calendar is under review. Additional activity details and deadlines will be
 - Required reading. @lozanoARF, chapter 6: *Climate Credit Risk* (3/3).
 - Bonus points. [**DataCamp certification.**]{#datacamp-certifications} Complete **Data Analyst** before 10:00 a.m. to earn +10 points on your individual $E_F$ mark. **Data Analyst Associate** does not qualify. DataCamp records completion automatically. You do not need to send evidence unless I explicitly request it. Depending on the course and semester, I may offer one to three certification opportunities. Only certifications listed in this schedule qualify.
 
-**Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6 · Class via Zoom**
+**Session 30, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, May 6 · [Class via Zoom][arf1-zoom]**
 
 - Activity. $E_F$ review.
 - Bonus points. **The wheel of fortune 3/3.** If the wheel selects you at random and you are present on Zoom for the farewell draw, you earn points on the upcoming final exam, $E_F$.
@@ -194,6 +200,6 @@ This calendar is under review. Additional activity details and deadlines will be
 
 ## <span id="the-end" class="bi bi-battery-full content-icon icon-green" aria-hidden="true"></span> Final exam {#final-exam}
 
-**Remote. Date and time to be announced.**
+**<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" /> [Written exam via Zoom][arf1-zoom]. Date and time to be announced.**
 
-- Graded. $E_F$ is cumulative, individual, and [written only](course-activities.qmd#exam-instructions). It covers all three parts of the course. Instructions will be available under **Exams** in Canvas.
+- Graded. $E_F$ is cumulative, individual, and [written only](course-activities.qmd#exam-instructions). It covers all three parts of the course. You can take it from any location during the scheduled exam period. Instructions will be available under **Exams** in Canvas.
