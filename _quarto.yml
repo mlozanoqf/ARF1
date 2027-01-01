@@ -10,11 +10,10 @@ course:
   code: ARF1
   title: Administración de riesgos financieros ARF1.
   term: Spring 2027
-  status: Under review
 
 book:
   title: "{{< meta course.title >}}"
-  subtitle: "Course syllabus. {{< meta course.term >}}. {{< meta course.status >}}."
+  subtitle: "Course syllabus. {{< meta course.term >}}."
   date: today
   date-format: "MMMM D, YYYY"
   author: Dr. Martín Lozano

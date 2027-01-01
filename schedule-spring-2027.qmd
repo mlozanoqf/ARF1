@@ -1,4 +1,4 @@
-# Spring 2027 schedule (draft) {#sec-schedule-spring-2027}
+# Schedule {#sec-schedule-spring-2027}
 
 **ARF1, Spring 2027.** Monday & Thursday, 16:00–17:30. All times are local to Monterrey.\
 **Room:** 2103\
@@ -8,7 +8,7 @@ The full link includes the passcode.
 
 [arf1-zoom]: https://us02web.zoom.us/j/89910234792?pwd=rnROV0akU7PfCbbizRAeqMaqw8j7i4.1
 
-This calendar is under review. Additional activity details and deadlines will be added as they are confirmed.
+Additional activity details and deadlines will be added as they are confirmed.
 
 {{< include includes/generated/_spring-2027-local.md >}}
 
