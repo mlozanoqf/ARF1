@@ -13,7 +13,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Reading categories.** Only items labeled **Required reading** are compulsory readings. All materials labeled **Supplementary** are optional.
 
-**Individual activities.** A1 through A6 each have a separate class session. All six carry equal weight, and their [average counts for 20%](evaluation.qmd#individual-activities-20) of your final grade. Check **Individual Activities** in Canvas for instructions, including where to complete and submit each activity.
+**Individual activities.** A1 through A6 each have a separate class session. Plan to be on campus, as some tasks may require your physical presence. Check **Individual Activities** in Canvas for instructions, including where to complete and submit each activity. All six carry equal weight, and their [average counts for 20%](evaluation.qmd#individual-activities-20) of your final grade.
 
 **Written partial exams.** Each exam takes the full 90-minute session. There is no individual activity after the exam.
 
@@ -48,7 +48,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 4. Thursday, January 21 · Activity**
 
-- [Individual activity](course-activities.qmd#individual-activities). A1.
+- [Individual activity](course-activities.qmd#individual-activities). **A1.** Plan to be on campus.
 
 **Session 5. Monday, January 25 · Class**
 
@@ -58,7 +58,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 6. Thursday, January 28 · Activity**
 
-- [Individual activity](course-activities.qmd#individual-activities). A2.
+- [Individual activity](course-activities.qmd#individual-activities). **A2.** Plan to be on campus.
 
 **Holiday. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, February 1.**
 
@@ -83,7 +83,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 10. Monday, February 15 · Remote written exam**
 
-- **16:00–17:30.** Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ remotely with your team. $E_1$ covers only Part 1. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
+- **16:00–17:30.** Complete the [Written component](course-activities.qmd#exam-instructions) of $E_1$ remotely with your team. $E_1$ covers only Part 1. For the [Oral defense](course-policies.qmd#oral-defenses), be ready to explain all four questions. Your team will defend one or two selected at random.
 
 **Session 11. Thursday, February 18 · Exam**
 
@@ -122,7 +122,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 16. Monday, March 8 · Activity**
 
-- [Individual activity](course-activities.qmd#individual-activities). A3.
+- [Individual activity](course-activities.qmd#individual-activities). **A3.** Plan to be on campus.
 
 **Session 17, <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/zoom.svg" alt="zoom" class="schedule-zoom-icon" height="24" width="24" style="vertical-align: middle; filter: invert(27%) sepia(51%) saturate(2878%) hue-rotate(346deg) brightness(104%) contrast(97%);" />. Thursday, March 11 · [Class via Zoom][arf1-zoom]**
 
@@ -135,7 +135,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 18. Thursday, March 18 · Activity**
 
-- [Individual activity](course-activities.qmd#individual-activities). A4.
+- [Individual activity](course-activities.qmd#individual-activities). **A4.** Plan to be on campus.
 
 **Holy Week break. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, March 22.**
 
@@ -143,7 +143,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 19. Monday, March 29 · Remote written exam**
 
-- **16:00–17:30.** Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ remotely with your team. $E_2$ covers only Part 2. Prepare for the [Oral defense](course-policies.qmd#oral-defenses) of any of the four questions.
+- **16:00–17:30.** Complete the [Written component](course-activities.qmd#exam-instructions) of $E_2$ remotely with your team. $E_2$ covers only Part 2. For the [Oral defense](course-policies.qmd#oral-defenses), be ready to explain all four questions. Your team will defend one or two selected at random.
 
 **Session 20. Thursday, April 1 · Exam**
 
@@ -166,7 +166,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 23. Monday, April 12 · Activity**
 
-- [Individual activity](course-activities.qmd#individual-activities). A5.
+- [Individual activity](course-activities.qmd#individual-activities). **A5.** Plan to be on campus.
 
 **Session 24. Thursday, April 15 · Class**
 
@@ -189,7 +189,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 **Session 27. Monday, April 26 · Activity**
 
-- [Individual activity](course-activities.qmd#individual-activities). A6.
+- [Individual activity](course-activities.qmd#individual-activities). **A6.** Plan to be on campus.
 
 **Session 28. Thursday, April 29 · Class**
 

@@ -12,7 +12,7 @@ The course includes graded activities and optional activities for practice and p
 
 **Partial exams ($E_1$ and $E_2$).** Neither partial exam is cumulative. $E_1$ covers only Part 1, and $E_2$ covers only Part 2. Each exam has four questions, each worth **25% of the Written component**. For the team [Oral defense](course-policies.qmd#oral-defenses), every member must be ready to explain the approach and any code for all four questions, not just the ones they worked on.
 
-I display the selected question and your team's answer, if available. If you left it blank, explain how you would solve it. You can earn a strong [Oral component mark](rubrics.qmd#oral-component-rubric) by identifying mistakes and explaining how to correct them. A correct answer can still lead to a low Oral component mark if your team cannot explain it. I normally give feedback in front of the class.
+I display each selected question and your team's answer, if available. If you left it blank, explain how you would solve it. You can earn a strong [Oral component mark](rubrics.qmd#oral-component-rubric) by identifying mistakes and explaining how to correct them. A correct answer can still lead to a low Oral component mark if your team cannot explain it. I normally give feedback in front of the class.
 
 [**Final exam ($E_F$).**]{#final-exam-structure} The final exam is cumulative and covers all three parts of the course. You work individually, and I grade your exam notebook. There is no Oral component. Each of the five written questions is worth **20% of the final exam**.
 
@@ -51,7 +51,7 @@ If you take two courses with me, your team workbooks have different game names. 
 
 ### Oral defenses and coevaluation
 
-**Oral defense schedule.** For each partial exam, defenses take place over two 90-minute sessions or two blocks of a single three-hour class. Be ready from the start of the first session or block. A random draw determines when your team defends. A second draw selects one of the four questions, including any your team left unanswered.
+**Oral defense schedule.** For each partial exam, defenses take place over two 90-minute sessions or two blocks of a single three-hour class. Be ready from the start of the first session or block. I decide whether each team will defend one or two questions, taking class size into account. One random draw determines the order of the teams. A separate draw selects the questions for each team from all four exam questions, including any left unanswered.
 
 **Participation in the defense.** Your team decides how to begin and who speaks first. I will ask individual team members questions and may ask anyone to continue the explanation at any point. See [Oral defenses](course-policies.qmd#defense-absence) for absences, makeup defenses, and refusal to participate.
 

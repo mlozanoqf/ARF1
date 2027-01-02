@@ -68,7 +68,7 @@ If the question calls for results but your team obtained none, explain what resu
 
 **Scoring.** Each applicable criterion receives exactly 0, 10, 15, 20, or 25 points. Intermediate scores are not assigned.
 
-**Applicability of criteria.** I mark a criterion N/A only when it is irrelevant to the selected question, not because your team left the question blank or obtained no results. I exclude any N/A criterion, weight the remaining criteria equally, and express the Oral component mark on a scale of 0 to 100. N/A is not the same as zero.
+**Applicability of criteria.** I mark a criterion N/A only if it does not apply to any of the questions selected for your defense, not because your team left a question blank or obtained no results. I exclude any N/A criterion, weight the remaining criteria equally, and express the Oral component mark on a scale of 0 to 100. N/A is not the same as zero.
 
 **Assessment of understanding.** I grade the defense independently of the Written component. A correct written answer does not guarantee a strong defense. If your answer is incorrect or incomplete, identify the errors or gaps and explain how to correct them. If there is no usable answer, explain how you would solve the question. The same criteria apply in every case.
 
@@ -78,7 +78,7 @@ I use the same rubric for a makeup defense. An incorrect answer is assessed unde
 The same Oral component rubric applies to homework presentations and partial-exam defenses. It evaluates demonstrated understanding of the complete Written component version submitted by the team, not a separate presentation document or corrected version. The rubric produces an initial team Oral component mark, even if the team decides that only one or some members speak during the presentation or defense. A team may earn a strong Oral component mark even if the complete Written component contains mistakes, provided that the team identifies those mistakes and explains precise corrections or improvements. Conversely, a strong Written component does not guarantee a strong Oral component mark if the team cannot explain the work clearly.
 -->
 
-During the defense, you may consult only the selected question and any submitted answer I display on screen. No notes, scripts, prepared guides, AI tools, electronic assistance, or other support materials are allowed. See [What to explain](course-policies.qmd#required-questions).
+For each selected question, you may consult only the question and any submitted answer I display on screen. No notes, scripts, prepared guides, AI tools, electronic assistance, or other support materials are allowed. See [What to explain](course-policies.qmd#required-questions).
 
 ## Common instruction verbs
 
