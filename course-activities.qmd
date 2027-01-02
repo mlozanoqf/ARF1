@@ -51,7 +51,7 @@ If you take two courses with me, your team workbooks have different game names. 
 
 **Participation in the defense.** Your team decides how to begin and who speaks first. I will ask individual team members questions and may ask anyone to continue the explanation at any point. See [Oral defenses](course-policies.qmd#defense-absence) for absences, makeup defenses, and refusal to participate.
 
-[**Mandatory coevaluation.**]{#coevaluation-app} After each partial exam you take with [teammates](course-policies.qmd#exam-team), use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess [each teammate's contribution](course-policies.qmd#coevaluation-guide). In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Each coevaluation is due by the end of the class session listed in [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027). See [Coevaluation](course-policies.qmd#coevaluation) for the penalty and what to do if the app fails.
+[**Mandatory coevaluation.**]{#coevaluation-app} After each partial exam you take with [teammates](course-policies.qmd#exam-team), use the [coevaluation app](https://coevaluaciones.mlozanoqf.chatgpt.site/) to assess [each teammate's contribution](course-policies.qmd#coevaluation-guide). In Canvas, you will find the coevaluation link alongside each partial exam under **Exams**. Check the deadlines for [$E_1$](schedule-spring-2027.qmd#coevaluation-e1) and [$E_2$](schedule-spring-2027.qmd#coevaluation-e2) in Schedule. See [Coevaluation](course-policies.qmd#coevaluation) for the penalty and what to do if the app fails.
 
 ## <span class="bi bi-emoji-heart-eyes content-icon" aria-hidden="true"></span> Bonus points
 
