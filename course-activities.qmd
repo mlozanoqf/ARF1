@@ -41,7 +41,7 @@ If you take two courses with me, your team workbooks have different game names. 
 
 ### Written exams
 
-**Schedule and exam duration.** See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for activity dates, partial exams, oral defenses, and coevaluation deadlines. The Written component of each partial exam takes place remotely during the first 90 minutes of class. The [final exam](schedule-spring-2027.qmd#final-exam) is remote and lasts 2 hours.
+**Schedule and exam duration.** See [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) for activity dates, partial exams, oral defenses, and coevaluation deadlines. The Written component of each partial exam takes place during the first 90 minutes of class. The [final exam](schedule-spring-2027.qmd#final-exam) lasts 2 hours. You may take all written exams from any location. You do not need to come to campus.
 
 **Individual activities after a partial exam.** In a 90-minute class, the exam takes the entire session. Only three-hour classes can include an individual activity after the exam. If [Schedule](schedule-spring-2027.qmd#sec-schedule-spring-2027) lists one, start working on your own at the indicated time. The activity covers the same topics as the exam, but its mark counts only toward your [individual activities average](evaluation.qmd#individual-activities-20). Your class ends when you finish the activity.
 
