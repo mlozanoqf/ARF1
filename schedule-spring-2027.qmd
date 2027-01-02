@@ -97,6 +97,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 - Topic 2/3: Structural credit risk and market pricing.
 - Required reading. @lozanoARF, chapter 3: *The Merton model* (1/2).
+- Supplementary video. [Valuación neutral al riesgo: Fundamentos](https://www.youtube.com/watch?v=M5Dr8LePhtU).
 - [Graded.]{#coevaluation-e1} Complete the [mandatory coevaluation](https://coevaluaciones.mlozanoqf.chatgpt.site/) for $E_1$. **Deadline: Friday, February 26, at 10:00 a.m.** [Coevaluation rules](course-policies.qmd#coevaluation).
 - Bonus points. [**The wheel of fortune 1/3.**]{#wheel-of-fortune} If the wheel selects you at random and you are present for the draw in class, you earn points on your individual $E_1$ mark, not on the next exam.
 
@@ -104,11 +105,14 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 - Required reading. @lozanoARF, chapter 3: *The Merton model* (2/2).
 - Required reading. @Hull11, chapter 24, sections 24.1: *Credit ratings*; 24.2: *Historical default probabilities*; and 24.6: *Using equity prices to estimate default probabilities*.
+- Supplementary video. [Valuación neutral al riesgo: ¿Cuánto vale una acción si la empresa tiene deuda?](https://www.youtube.com/watch?v=mn5IPTEyFxQ).
+- Supplementary video. [Valuación neutral al riesgo: Opción de compra europea](https://www.youtube.com/watch?v=e5hRs7t4fGU).
 - Supplementary video. [Estrategias de cobertura y especulación usando opciones financieras](https://www.youtube.com/watch?v=O3aSF-748v8).
 
 **Session 15. Thursday, March 4 · Class**
 
 - Required reading. @lozanoARF, chapter 4: *Credit Spreads and CDS Valuation* (1/2).
+- Supplementary video. [Valuación neutral al riesgo: Bono cupón cero libre de riesgo](https://www.youtube.com/watch?v=ETduovo8lE8).
 - Supplementary essay. Lozano (2026), [*Portafolio y existencia, asignar pesos bajo incertidumbre*](https://ahyaentendi.substack.com/p/portafolio-y-existencia-asignar-pesos).
 - Supplementary video. [Mínima varianza global: pesos, riesgo y rendimiento](https://www.youtube.com/watch?v=0C81uTt6i18).
 
@@ -120,6 +124,7 @@ Additional activity details and deadlines will be added as they are confirmed.
 
 - Required reading. @lozanoARF, chapter 4: *Credit Spreads and CDS Valuation* (2/2).
 - Required reading. @Hull11, chapter 24, sections 24.3: *Recovery rates*; 24.4: *Estimating default probabilities from bond yield spreads*; and 24.5: *Comparison of default probability estimates*; and chapter 25, sections 25.1: *Credit default swaps* and 25.2: *Valuation of credit default swaps*.
+- Supplementary video. [Valuación neutral al riesgo: Bono con riesgo de incumplimiento](https://www.youtube.com/watch?v=RqXKpXu4M6E).
 - Supplementary video. [Mínima varianza con 5 y 10 industrias](https://www.youtube.com/watch?v=LV6-9AoGK54).
 
 **Holiday. <span class="bi bi-umbrella content-icon" aria-hidden="true"></span> Monday, March 15.**
